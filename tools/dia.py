@@ -189,6 +189,15 @@ def main():
         if d.pop('_tmp', False):
             (carpeta / (d['archivo'] + '.tmp')).rename(carpeta / d['archivo'])
 
+    # Separa los pines que caen casi en el mismo sitio, para que se lean los dos números
+    puestos = []
+    for d in fotos:
+        if 'x' not in d:
+            continue
+        while any(abs(d['x'] - x) < 3.2 and abs(d['y'] - y) < 5 for x, y in puestos):
+            d['x'] = round(d['x'] + 3.2, 1)
+        puestos.append((d['x'], d['y']))
+
     est_km = {'pie': round(km.get('pie', 0), 1), 'bici': round(km.get('bici', 0), 1)}
     veh = round(km.get('vehiculo', 0), 1)
     print('# --- pegar en entrada.yml ---')
