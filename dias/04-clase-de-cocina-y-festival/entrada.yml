@@ -1,15 +1,14 @@
-# Día 10 · 27 dic · Traslado a Ninh Bình
-dia: 10
-fecha: 2026-12-27
-lugar: Ninh Bình
+# Día 4 · 22 dic · Clase de cocina y festival
+dia: 4
+fecha: 2026-12-22
+lugar: Hội An
 publicado: false
 extracto: ""
 # tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
 # mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
-alojamiento: "Nep's Homestay"
 estadisticas:
   pasos: 0
   km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 0}
+  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
 fotos: []
 cuerpo: []

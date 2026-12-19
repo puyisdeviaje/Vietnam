@@ -1,15 +1,14 @@
-# Día 4 · 21 dic · Traslado a Da Nang / Hội An
-dia: 4
-fecha: 2026-12-21
-lugar: Hội An
+# Día 2 · 20 dic · Hanói
+dia: 2
+fecha: 2026-12-20
+lugar: Hanói
 publicado: false
 extracto: ""
 # tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
 # mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
-alojamiento: "Full Moon Apartments"
 estadisticas:
   pasos: 0
   km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 0}
+  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
 fotos: []
 cuerpo: []

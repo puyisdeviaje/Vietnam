@@ -1,12 +1,12 @@
-# Día 2 · 19 dic · Llegada a Hanói
-dia: 2
-fecha: 2026-12-19
-lugar: Hanói
+# Día 15 · 2 ene · Bahía de Ha Long
+dia: 15
+fecha: 2027-01-02
+lugar: Bahía de Ha Long
 publicado: false
 extracto: ""
 # tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
 # mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
-alojamiento: "Moda Pick Hotel"
+alojamiento: "Crucero por la bahía de Ha Long"
 estadisticas:
   pasos: 0
   km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}

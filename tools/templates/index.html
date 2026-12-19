@@ -11,6 +11,13 @@
   </div>
 
   <ol class="calendario">
+    <li class="casilla casilla--viajeros">
+      <a href="viajeros/" aria-label="Los viajeros">
+        {% if site.viajeros.foto %}<img src="{{ site.viajeros.foto }}" alt="" loading="eager">{% endif %}
+        <span class="cifras__titulo">Los viajeros</span>
+        <span class="cifras__sub">{{ site.viajeros.personas | length }} puyis →</span>
+      </a>
+    </li>
     {% for c in calendario %}
     <li class="casilla{% if not c.entrada %} casilla--futura{% endif %}">
       {% if c.entrada %}<a href="{{ c.entrada.ruta_url }}" aria-label="Día {{ c.dia }}: {{ c.titulo }}">{% else %}<div>{% endif %}

@@ -136,6 +136,14 @@ def construir(destino: Path, vista: bool):
         og_url=base + 'estadisticas/')
     (destino / 'estadisticas' / 'index.html').write_text(html, encoding='utf-8')
 
+    # Los viajeros
+    (destino / 'viajeros').mkdir(parents=True, exist_ok=True)
+    html = env.get_template('viajeros.html').render(
+        **comun, raiz='../', titulo_pagina=f"Los viajeros — {site['titulo']}",
+        descripcion='Quiénes somos', og_imagen=base + 'assets/img/compartir.jpg',
+        og_url=base + 'viajeros/')
+    (destino / 'viajeros' / 'index.html').write_text(html, encoding='utf-8')
+
     # Días
     for i, e in enumerate(entradas):
         salida = destino / e['ruta_url']

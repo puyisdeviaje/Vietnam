@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block contenido %}
+<main class="viajeros">
+  <header class="inicio__cab">
+    <a class="inicio__volver" href="../">← {{ site.pais }}</a>
+    <span class="cabecera__marca">Puyis de viaje</span>
+  </header>
+  <h1 class="viajeros__titulo">Los viajeros</h1>
+  {% if site.viajeros.foto %}<img class="viajeros__foto" src="../{{ site.viajeros.foto }}" alt="Los cuatro viajeros">{% endif %}
+  <ul class="viajeros__lista">
+    {% for p in site.viajeros.personas %}
+    <li><h2>{{ p.nombre }}</h2><p>{{ p.linea }}</p></li>
+    {% endfor %}
+  </ul>
+</main>
+{% endblock %}

@@ -2,7 +2,7 @@
 titulo: Puyis en Vietnam
 pais: Vietnam
 fechas: 18 dic 2026 — 5 ene 2027
-dias_totales: 19
+dias_totales: 18
 intro: >-
   19 días, de Barcelona a Vietnam y vuelta, contados cada noche con el mapa de lo que
   hemos recorrido y las fotos del día.
@@ -27,26 +27,35 @@ contadores:
   - {clave: alojamientos, nombre: Alojamientos}
   - {clave: grab, nombre: Viajes en Grab}
 
-# Los 19 días de la cuadrícula 4×5 (la casilla 20 muestra los kilómetros totales).
+# Los 18 días de la cuadrícula 4×5 (casilla 1: los viajeros; casilla 20: el viaje en números).
+# El día 1 junta el 18 y el 19 de diciembre (viaje de ida).
 # foto: imagen de la casilla hasta que se publica el día (fotos de Pexels).
 # fija: true → la casilla mantiene esa foto aunque el día esté publicado (vuelos).
 calendario:
-  - {dia: 1, fecha: "18", mes: dic, titulo: "Salida desde Barcelona", foto: assets/img/dias/01.jpg, fija: true}
-  - {dia: 2, fecha: "19", mes: dic, titulo: "Llegada a Hanói", foto: assets/img/dias/02.jpg}
-  - {dia: 3, fecha: "20", mes: dic, titulo: "Hanói", foto: assets/img/dias/03.jpg}
-  - {dia: 4, fecha: "21", mes: dic, titulo: "Traslado a Da Nang / Hội An", foto: assets/img/dias/04.jpg}
-  - {dia: 5, fecha: "22", mes: dic, titulo: "Clase de cocina y festival", foto: assets/img/dias/05.jpg}
-  - {dia: 6, fecha: "23", mes: dic, titulo: "Hội An en bici", foto: assets/img/dias/06.jpg}
-  - {dia: 7, fecha: "24", mes: dic, titulo: "Traslado a Phong Nha", foto: assets/img/dias/07.jpg}
-  - {dia: 8, fecha: "25", mes: dic, titulo: "Phong Nha", foto: assets/img/dias/08.jpg}
-  - {dia: 9, fecha: "26", mes: dic, titulo: "Phong Nha", foto: assets/img/dias/09.jpg}
-  - {dia: 10, fecha: "27", mes: dic, titulo: "Traslado a Ninh Bình", foto: assets/img/dias/10.jpg}
-  - {dia: 11, fecha: "28", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/11.jpg}
-  - {dia: 12, fecha: "29", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/12.jpg}
-  - {dia: 13, fecha: "30", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/13.jpg}
-  - {dia: 14, fecha: "31", mes: dic, titulo: "Nochevieja en Hanói", foto: assets/img/dias/14.jpg}
-  - {dia: 15, fecha: "1", mes: ene, titulo: "Año Nuevo en Hanói", foto: assets/img/dias/15.jpg}
-  - {dia: 16, fecha: "2", mes: ene, titulo: "Bahía de Ha Long", foto: assets/img/dias/16.jpg}
-  - {dia: 17, fecha: "3", mes: ene, titulo: "Bahía de Ha Long", foto: assets/img/dias/17.jpg}
-  - {dia: 18, fecha: "4", mes: ene, titulo: "Vuelo de vuelta", foto: assets/img/dias/18.jpg, fija: true}
-  - {dia: 19, fecha: "5", mes: ene, titulo: "Llegada a casa", foto: assets/img/dias/19.jpg, fija: true}
+  - {dia: 1, fecha: "18·19", mes: dic, titulo: "Rumbo a Hanói", foto: assets/img/dias/01.jpg, fija: true}
+  - {dia: 2, fecha: "20", mes: dic, titulo: "Hanói", foto: assets/img/dias/03.jpg}
+  - {dia: 3, fecha: "21", mes: dic, titulo: "Traslado a Da Nang / Hội An", foto: assets/img/dias/04.jpg}
+  - {dia: 4, fecha: "22", mes: dic, titulo: "Clase de cocina y festival", foto: assets/img/dias/05.jpg}
+  - {dia: 5, fecha: "23", mes: dic, titulo: "Hội An en bici", foto: assets/img/dias/06.jpg}
+  - {dia: 6, fecha: "24", mes: dic, titulo: "Traslado a Phong Nha", foto: assets/img/dias/07.jpg}
+  - {dia: 7, fecha: "25", mes: dic, titulo: "Phong Nha", foto: assets/img/dias/08.jpg}
+  - {dia: 8, fecha: "26", mes: dic, titulo: "Phong Nha", foto: assets/img/dias/09.jpg}
+  - {dia: 9, fecha: "27", mes: dic, titulo: "Traslado a Ninh Bình", foto: assets/img/dias/10.jpg}
+  - {dia: 10, fecha: "28", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/11.jpg}
+  - {dia: 11, fecha: "29", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/12.jpg}
+  - {dia: 12, fecha: "30", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/13.jpg}
+  - {dia: 13, fecha: "31", mes: dic, titulo: "Nochevieja en Hanói", foto: assets/img/dias/14.jpg}
+  - {dia: 14, fecha: "1", mes: ene, titulo: "Año Nuevo en Hanói", foto: assets/img/dias/15.jpg}
+  - {dia: 15, fecha: "2", mes: ene, titulo: "Bahía de Ha Long", foto: assets/img/dias/16.jpg}
+  - {dia: 16, fecha: "3", mes: ene, titulo: "Bahía de Ha Long", foto: assets/img/dias/17.jpg}
+  - {dia: 17, fecha: "4", mes: ene, titulo: "Vuelo de vuelta", foto: assets/img/dias/18.jpg, fija: true}
+  - {dia: 18, fecha: "5", mes: ene, titulo: "Llegada a casa", foto: assets/img/dias/19.jpg, fija: true}
+
+# Casilla 1 de la portada y página /viajeros/
+viajeros:
+  foto: ""            # foto de los cuatro (assets/img/viajeros.jpg); vacía → casilla de color
+  personas:
+    - {nombre: "Papá", linea: "Conductor oficial (aunque en los selfies espejados parezca que conduce Estela) y el que escribe este blog."}
+    - {nombre: "Estela", linea: "La otra mitad del equipo, y en las fotos del coche, la que conduce. O eso creen algunos."}
+    - {nombre: "Irene", linea: "Fotógrafa oficial con la cámara retro y amiga de los osos gigantes del aeropuerto."}
+    - {nombre: "Hugo", linea: "Experto en outfit de aeropuerto. Obviamente."}

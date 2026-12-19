@@ -79,6 +79,19 @@ a:hover{color:var(--acento-hover)}
 .cifras__num{font-family:var(--display);font-weight:800;font-size:clamp(22px,7vw,48px);line-height:1}
 .cifras__txt{font-size:clamp(10px,2.7vw,14px);font-weight:700;line-height:1.15;margin-top:2px}
 .cifras__sub{font-size:clamp(9px,2.4vw,12px);font-weight:500;margin-top:4px;opacity:.8}
+.casilla--viajeros{background:#1f6f6b}
+.casilla--viajeros>a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:8px;color:#fff}
+.casilla--viajeros>a::after{display:none}
+.casilla--viajeros img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.casilla--viajeros span{position:relative}
+.casilla--viajeros>a:hover{background:#25817c}
+.viajeros{max-width:760px;margin:0 auto;padding:0 16px 48px}
+.viajeros__titulo{font-family:var(--display);font-weight:800;font-size:clamp(40px,8vw,80px);line-height:.95;margin:20px 0 24px}
+.viajeros__foto{width:100%;border-radius:10px;margin-bottom:24px}
+.viajeros__lista{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.viajeros__lista li{background:#1f1f1e;border-radius:10px;padding:16px 18px}
+.viajeros__lista h2{margin:0 0 4px;font-family:var(--display);font-size:24px}
+.viajeros__lista p{margin:0;color:var(--suave)}
 .inicio__intro{margin:20px 4px 32px;font-size:16px;color:var(--suave);max-width:620px}
 
 /* Entrada */

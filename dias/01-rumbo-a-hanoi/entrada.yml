@@ -1,14 +1,16 @@
-# Día 1 · 18 dic · Salida desde Barcelona
+# Día 1 · 18–19 dic · Rumbo a Hanói (une el viaje de ida: coche, dos vuelos y llegada)
 dia: 1
 fecha: 2026-12-18
-lugar: Barcelona
+fecha_texto: "Viernes 18 y sábado 19 de diciembre"
+lugar: Barcelona → Abu Dabi → Hanói
 publicado: true
 extracto: ""
 # tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
 mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
+alojamiento: "Moda Pick Hotel"
 estadisticas:
   pasos: 0
   km: {pie: 0, bici: 0, coche: 300, bus: 0, barco: 0, tren: 0, avion: 10393}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
+  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 0}
 fotos: []
 cuerpo: []
