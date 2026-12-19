@@ -14,7 +14,7 @@ estadisticas:
   # avión: Barcelona–Abu Dabi 5.168 km (ortodrómica) + Abu Dabi–Hanói 5.398 km (pantalla del avión)
   # coche: Zaragoza–aeropuerto de Barcelona 300 km + Grab Nội Bài–hotel ~28 km
   km: {pie: 0, bici: 0, coche: 328, bus: 0, barco: 0, tren: 0, avion: 10566}
-  contadores: {pho: 2, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 1, centros_comerciales: 0}
+  contadores: {pho: 2, banh_mi: 0, seven_eleven: 1, alojamientos: 1, grab: 1, centros_comerciales: 0}
 
 # Horas: en España hasta la foto 5, en Abu Dabi de la 6 a la 12 y en Hanói desde la 13.
 # Pines del mapa agrupados en tres zonas: Barcelona, Abu Dabi y Hanói.
@@ -89,4 +89,6 @@ cuerpo:
   - fotos: [23, 24]
   - fotos: [25]
   - texto: |
-      Y de ahí, al hotel a descansar, que llevamos encima un día que ha durado casi dos.
+      Volvimos al hotel pensando que ya no saldríamos, pero no pudimos resistirnos: salimos otra vez y nos fuimos a dar una vueltecilla hasta el lago, pasando por los mercadillos y los rastros que había por el camino. De vuelta pasamos por el 7-Eleven, el primero del viaje (y seguro que no el último).
+
+      Y ahora sí, a descansar, que llevamos encima un día que ha durado casi dos.
