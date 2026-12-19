@@ -44,6 +44,8 @@ fotos:
   - {n: 23, archivo: fotos/23.jpg, hora: "21:22", vertical: true, pie: "Guiso de ternera en olla de barro, con arroz"}
   - {n: 24, archivo: fotos/24.jpg, hora: "21:23", vertical: true, pie: "Nem rán, los rollitos fritos"}
   - {n: 25, archivo: fotos/25.jpg, hora: "21:24", pie: "Probando el rau muống… o más bien jugando con él"}
+  - {n: 26, archivo: fotos/26.jpg, hora: "22:36", vertical: true, pie: "Un Phúc Long en la esquina de Hàng Điếu, con Papá Noel trepando por la fachada"}
+  - {n: 27, archivo: fotos/27.jpg, hora: "22:56", vertical: true, pie: "Hugo e Irene ante la puerta de un templo del barrio antiguo"}
 
 cuerpo:
   - texto: |
@@ -90,5 +92,6 @@ cuerpo:
   - fotos: [25]
   - texto: |
       Volvimos al hotel pensando que ya no saldríamos, pero no pudimos resistirnos: salimos otra vez y nos fuimos a dar una vueltecilla hasta el lago, pasando por los mercadillos y los rastros que había por el camino. También pasamos por el 7-Eleven, el primero del viaje (y seguro que no el último).
-
+  - fotos: [26, 27]
+  - texto: |
       Y ahora sí, a descansar, que llevamos encima un día que ha durado casi dos.
