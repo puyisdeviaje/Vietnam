@@ -10,7 +10,7 @@ mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
 alojamiento: "Moda Pick Hotel"
 restaurante: {nombre: "Hong Hoai's Restaurant", mapa: "https://maps.app.goo.gl/jmzpVKE3s1Yt48836"}
 estadisticas:
-  pasos: 0
+  pasos: 16940   # viernes 18: 4.100 · sábado 19: 12.840
   # avión: Barcelona–Abu Dabi 5.168 km (ortodrómica) + Abu Dabi–Hanói 5.398 km (pantalla del avión)
   # coche: Zaragoza–aeropuerto de Barcelona 300 km + Grab Nội Bài–hotel ~28 km
   km: {pie: 0, bici: 0, coche: 328, bus: 0, barco: 0, tren: 0, avion: 10566}
