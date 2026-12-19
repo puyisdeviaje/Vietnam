@@ -47,7 +47,7 @@ def cargar(site, todo: bool):
         e['titulo'] = e.get('titulo') or c.get('titulo', '')
         e['fotos'] = e.get('fotos') or []
         e['cuerpo'] = e.get('cuerpo') or []
-        e['fotos_mapa'] = [{k: x.get(k) for k in ('n', 'archivo', 'hora', 'pie', 'lat', 'lon')}
+        e['fotos_mapa'] = [{k: x.get(k) for k in ('n', 'pin', 'archivo', 'hora', 'pie', 'lat', 'lon')}
                            for x in e['fotos'] if x.get('lat') is not None]
         # Imagen de la tarjeta/compartir: la del día si existe; si no, la de la cuadrícula
         if e.get('tarjeta'):

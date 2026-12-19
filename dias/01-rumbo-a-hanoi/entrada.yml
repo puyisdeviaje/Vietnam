@@ -2,15 +2,91 @@
 dia: 1
 fecha: 2026-12-18
 fecha_texto: "Viernes 18 y sábado 19 de diciembre"
-lugar: Barcelona → Abu Dabi → Hanói
+lugar: Zaragoza → Abu Dabi → Hanói
 publicado: true
-extracto: ""
+extracto: "Coche hasta Barcelona, dos vuelos con barra libre, escala en Abu Dabi y llegada de noche a Hanói: millonarios, Grab en modo GTA y primera cena vietnamita."
 # tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
 mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
 alojamiento: "Moda Pick Hotel"
+restaurante: {nombre: "Hong Hoai's Restaurant", mapa: "https://maps.app.goo.gl/jmzpVKE3s1Yt48836"}
 estadisticas:
   pasos: 0
-  km: {pie: 0, bici: 0, coche: 300, bus: 0, barco: 0, tren: 0, avion: 10393}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 0}
-fotos: []
-cuerpo: []
+  # avión: Barcelona–Abu Dabi 5.168 km (ortodrómica) + Abu Dabi–Hanói 5.398 km (pantalla del avión)
+  # coche: Zaragoza–aeropuerto de Barcelona 300 km + Grab Nội Bài–hotel ~28 km
+  km: {pie: 0, bici: 0, coche: 328, bus: 0, barco: 0, tren: 0, avion: 10566}
+  contadores: {pho: 2, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 1, centros_comerciales: 0}
+
+# Horas: en España hasta la foto 5, en Abu Dabi de la 6 a la 12 y en Hanói desde la 13.
+# Pines del mapa agrupados en tres zonas: Barcelona, Abu Dabi y Hanói.
+fotos:
+  - {n: 1, archivo: fotos/01.jpg, hora: "19:43", vertical: true, pie: "Irene y Brownie, el oso gigante del aeropuerto del Prat", x: 19.5, y: 30.5, pin: "1–5", lat: 41.2971, lon: 2.0785}
+  - {n: 2, archivo: fotos/02.jpg, hora: "19:56", vertical: true, pie: "Hugo, con su outfit de aeropuerto. Obviamente."}
+  - {n: 3, archivo: fotos/03.jpg, hora: "21:32", vertical: true, pie: "Estela ya instalada en el primer avión"}
+  - {n: 4, archivo: fotos/04.jpg, hora: "23:08", vertical: true, pie: "El carrito de Etihad: barra libre"}
+  - {n: 5, archivo: fotos/05.jpg, hora: "23:14", vertical: true, pie: "Una Heineken a 10.000 metros"}
+  - {n: 6, archivo: fotos/06.jpg, hora: "06:33", vertical: true, pie: "Modo dormir: capucha y antifaz", x: 51.6, y: 52, pin: "6–12", lat: 24.4330, lon: 54.6511}
+  - {n: 7, archivo: fotos/07.jpg, hora: "06:53", pie: "Llegando a Abu Dabi"}
+  - {n: 8, archivo: fotos/08.jpg, hora: "07:21", vertical: true, pie: "El panel de salidas: EY430 a Hanói, puerta C34"}
+  - {n: 9, archivo: fotos/09.jpg, hora: "07:26", vertical: true, pie: "Hugo cruzando la terminal de Abu Dabi"}
+  - {n: 10, archivo: fotos/10.jpg, hora: "07:39", vertical: true, pie: "Puerta C34, embarque abierto"}
+  - {n: 11, archivo: fotos/11.jpg, hora: "07:53", vertical: true, pie: "«People of Determination Male Washroom»"}
+  - {n: 12, archivo: fotos/12.jpg, hora: "08:15", vertical: true, pie: "Estela, Irene y Hugo embarcando hacia Hanói"}
+  - {n: 13, archivo: fotos/13.jpg, hora: "13:27", pie: "Estela y el carrito de bebidas, segunda ronda", x: 85, y: 55, pin: "13–25", lat: 21.2212, lon: 105.8072}
+  - {n: 14, archivo: fotos/14.jpg, hora: "16:40", pie: "5.398 km y 5 h 28 min desde Abu Dabi. Ya casi estamos"}
+  - {n: 15, archivo: fotos/15.jpg, hora: "19:19", pie: "Irene y Hugo, ya en suelo vietnamita"}
+  - {n: 16, archivo: fotos/16.jpg, hora: "19:19", vertical: true, pie: "Saliendo del aeropuerto de Nội Bài"}
+  - {n: 17, archivo: fotos/17.jpg, pie: "Nivel 1: del aeropuerto al hotel en Grab"}
+  - {n: 18, archivo: fotos/18.jpg, hora: "21:16", pie: "Hugo y Estela en Hong Hoai's, el restaurante que eligió Hugo"}
+  - {n: 19, archivo: fotos/19.jpg, hora: "21:19", pie: "Bánh xèo con lechuga y shiso para envolver"}
+  - {n: 20, archivo: fotos/20.jpg, hora: "21:19", pie: "Rau muống salteado con ajo y guindilla"}
+  - {n: 21, archivo: fotos/21.jpg, hora: "21:19", pie: "Phở de pollo"}
+  - {n: 22, archivo: fotos/22.jpg, hora: "21:19", pie: "Phở de pato"}
+  - {n: 23, archivo: fotos/23.jpg, hora: "21:22", vertical: true, pie: "Guiso de ternera en olla de barro, con arroz"}
+  - {n: 24, archivo: fotos/24.jpg, hora: "21:23", vertical: true, pie: "Nem rán, los rollitos fritos"}
+  - {n: 25, archivo: fotos/25.jpg, hora: "21:24", pie: "Probando el rau muống… o más bien jugando con él"}
+
+cuerpo:
+  - texto: |
+      Ya estamos de viaje. El viernes 18 salimos de Zaragoza a las 15:30 y a las 18:30 estábamos en el aeropuerto de Barcelona: tres horitas justas, parando solo para coger un café. Allí tuvimos que esperar cinco minutillos a que llegara el señor que nos recogía el coche para el parking. Esta vez, por lo menos, no parecía un mafioso reggaetonero.
+
+      Por cierto, en el selfie que nos hicimos los cuatro en el coche, como el móvil espeja la foto, la familia política se pensó que conducía Estela en lugar de yo… y por eso no la llamaron. Es un truco que tenemos que volver a repetir.
+
+      A eso de las siete, tras pasar el control de seguridad, nos comimos un bocata de tortilla que traíamos de casa y un poquito de lomo embuchado. Va a ser la última vez en las próximas tres semanas que comemos algo tan español.
+
+      Mientras esperábamos, Irene y Hugo se estuvieron haciendo fotos con la cámara retro, y les salieron muy chulas. Irene, además, hizo amistad con Brownie, un oso de peluche gigante. Hugo, como él mismo nos recordó, llevaba outfit de aeropuerto. Y yo, como llevaba las manos cortadas, me fui al Victoria's Secret a ponerme un poco de cremita… y de paso un poco de bruma de diamante.
+  - fotos: [1, 2]
+  - texto: |
+      El primer vuelo, a Abu Dabi, fue con Etihad, que da bebidas alcohólicas gratis durante el vuelo. El chaval asiático que iba a mi lado se cascó un whisky porque era gratis, y durmió muy bien, jaja.
+
+      La comida del avión estaba muy buena: pollo con polenta. Ni idea de qué es la polenta.
+
+      *Nota del corrector: la polenta es una especie de puré espeso de harina de maíz cocida, típico del norte de Italia. Nada exótico, vamos.*
+  - fotos: [3, 4]
+  - fotos: [5, 6]
+  - fotos: [7]
+  - texto: |
+      Aterrizamos en Abu Dabi poco antes de las siete de la mañana, hora local. El panel ya anunciaba nuestro vuelo, el EY430 a Hanói, a las 08:50 desde la puerta C34.
+
+      Lo más curioso de la escala fue un cartel en la puerta de unos baños: «People of Determination Male Washroom». Yo pensaba que tenía que ver con la identidad sexual, pero no: «personas de determinación» es como llaman en Emiratos a las personas con discapacidad. Muy curioso.
+  - fotos: [8, 9]
+  - fotos: [10, 11]
+  - fotos: [12]
+  - texto: |
+      El segundo vuelo fueron 5.398 km y casi cinco horas y media. Etihad mantuvo la barra libre, y Estela se encargó de comprobarlo.
+  - fotos: [13]
+  - fotos: [14]
+  - texto: |
+      Cuando salimos del aeropuerto de Hanói ya era de noche. Lo primero fue sacar dinero en un cajero de Agribank: tres millones de dongs. Sí, nada más llegar ya somos millonarios (son unos 100 €, pero eso no hace falta decirlo).
+  - fotos: [15, 16]
+  - texto: |
+      Del aeropuerto al hotel fuimos en un Grab eléctrico, nuestro primer Grab del viaje. Tardamos una hora por culpa de un atascazo, y el viaje fue como jugar al GTA 7.
+  - fotos: [17]
+  - texto: |
+      Para cenar, Hugo eligió el sitio: [Hong Hoai's Restaurant](https://maps.app.goo.gl/jmzpVKE3s1Yt48836). Pedimos bánh xèo (una crepe crujiente amarilla que se envuelve en lechuga y hojas de shiso), rau muống (la «espinaca de agua») salteado con ajo, nem rán, un guiso de ternera en olla de barro con arroz y nuestros dos primeros phở, uno de pollo y otro de pato. Estaba todo muy bueno, y nos costó 869.000 dongs, unos 29 € para los cuatro. Seguimos siendo millonarios.
+  - fotos: [18]
+  - fotos: [19, 20]
+  - fotos: [21, 22]
+  - fotos: [23, 24]
+  - fotos: [25]
+  - texto: |
+      Y de ahí, al hotel a descansar, que llevamos encima un día que ha durado casi dos.

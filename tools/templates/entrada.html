@@ -19,7 +19,7 @@
     <div class="mapa__lienzo">
       <img src="{{ e.mapa.imagen }}" alt="Mapa de satélite con el recorrido del día">
       {% for f in e.fotos if f.x is defined %}
-      <a class="pin" href="#foto-{{ f.n }}" aria-label="Foto {{ f.n }}" style="left:{{ f.x }}%;top:{{ f.y }}%">{{ f.n }}</a>
+      <a class="pin{% if f.pin %} pin--grupo{% endif %}" href="#foto-{{ f.n }}" aria-label="Fotos {{ f.pin | default(f.n) }}" style="left:{{ f.x }}%;top:{{ f.y }}%">{{ f.pin | default(f.n) }}</a>
       {% endfor %}
     </div>
     <figcaption><span>El recorrido del día. Toca un número para ir a su foto.</span></figcaption>
@@ -103,7 +103,7 @@
       m.fitBounds(capa.getBounds(),{padding:[30,30]});
     });
     fotos.forEach(function(f){
-      var ic=L.divIcon({className:'pin-mapa',html:String(f.n),iconSize:[28,28]});
+      var ic=L.divIcon({className:'pin-mapa',html:String(f.pin||f.n),iconSize:[f.pin?52:28,28]});
       L.marker([f.lat,f.lon],{icon:ic}).addTo(m).bindPopup('<a href="#foto-'+f.n+'"><img src="'+f.archivo+'" alt=""></a>'+(f.hora?'<b>'+f.hora+'</b> ':'')+(f.pie||''));
     });
   });

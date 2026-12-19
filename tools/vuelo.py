@@ -39,7 +39,7 @@ def arco(a, b, n=80):
     return pts
 
 
-def main(carpeta, codigos, titulo, antes=None, despues=None, invertir=False):
+def main(carpeta, codigos, titulo, antes=None, despues=None, invertir=False, km_avion=None):
     carpeta = Path(carpeta)
     pos = [AEROPUERTOS[c][1:] for c in codigos]
     tramos = [arco(pos[i], pos[i + 1]) for i in range(len(pos) - 1)]
@@ -60,6 +60,8 @@ def main(carpeta, codigos, titulo, antes=None, despues=None, invertir=False):
         else:
             segs.append((coords, '#5DB8F5'))
     km_tierra = sum(r['km'] for _, r, _ in extra)
+    if km_avion:   # distancia real (p. ej. la que marca la pantalla del avión)
+        km = km_avion
     leyenda = [(f'En avión: {round(km):,} km'.replace(',', '.'), '#F2B33D')]
     if extra:
         leyenda.append((f'En coche: {km_tierra:,} km'.replace(',', '.'), '#5DB8F5'))
@@ -79,9 +81,11 @@ def main(carpeta, codigos, titulo, antes=None, despues=None, invertir=False):
     for cual, r, coords in extra:
         ext = coords[0] if cual == 'antes' else coords[-1]
         etiquetas.append(('Zaragoza', ext))
+    pines = {}
     for t, (lo, la) in etiquetas:
         x, y = px(lo, la, z)
         x, y = x - x0, y - y0
+        pines[t] = (round(100 * x / W, 1), round(100 * y / H, 1))
         d.ellipse((x - 12, y - 12, x + 12, y + 12), fill='white')
         d.ellipse((x - 7, y - 7, x + 7, y + 7), fill='#F2B33D')
         tw = d.textlength(t, font=f)
@@ -107,6 +111,7 @@ def main(carpeta, codigos, titulo, antes=None, despues=None, invertir=False):
          'geometry': {'type': 'LineString', 'coordinates': [[round(a, 4), round(b, 4)] for a, b in t]}}
         for t, col in segs]}
     (carpeta / 'ruta.geojson').write_text(json.dumps(gj))
+    (carpeta / 'pines.json').write_text(json.dumps(pines, ensure_ascii=False))
     print(f'{nombres}: {km:.0f} km en avión, {km_tierra} km en coche')
     return km
 
@@ -116,5 +121,6 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('carpeta'); ap.add_argument('resto', nargs='+')
     ap.add_argument('--antes'); ap.add_argument('--despues'); ap.add_argument('--invertir', action='store_true')
+    ap.add_argument('--km-avion', type=float, help='km reales en avión para la leyenda')
     a = ap.parse_args()
-    main(a.carpeta, a.resto[:-1], a.resto[-1], a.antes, a.despues, a.invertir)
+    main(a.carpeta, a.resto[:-1], a.resto[-1], a.antes, a.despues, a.invertir, a.km_avion)

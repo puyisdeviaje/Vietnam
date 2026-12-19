@@ -26,6 +26,7 @@ contadores:
   - {clave: seven_eleven, nombre: Visitas al 7-Eleven}
   - {clave: alojamientos, nombre: Alojamientos}
   - {clave: grab, nombre: Viajes en Grab}
+  - {clave: centros_comerciales, nombre: Centros comerciales visitados}
 
 # Los 18 días de la cuadrícula 4×5 (casilla 1: mapa del viaje; casilla 20: el viaje en números).
 # El día 1 junta el 18 y el 19 de diciembre (viaje de ida).
