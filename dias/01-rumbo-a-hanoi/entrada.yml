@@ -49,6 +49,7 @@ fotos:
   - {n: 28, archivo: fotos/28.jpg, hora: "23:14", pie: "Una calle cubierta de banderitas: la de Vietnam y la del Partido Comunista, alternándose"}
   - {n: 29, archivo: fotos/29.jpg, hora: "23:34", vertical: true, pie: "Irene junto al lago Hoàn Kiếm, con el puente rojo Thê Húc iluminado detrás"}
   - {n: 30, archivo: fotos/30.jpg, hora: "23:36", pie: "Selfie en el lago con Estela… y Hugo asomando por detrás"}
+  - {n: 31, archivo: fotos/31.jpg, hora: "23:37", pie: "El puente Thê Húc reflejado en el lago Hoàn Kiếm"}
 
 cuerpo:
   - texto: |
@@ -99,5 +100,6 @@ cuerpo:
   - fotos: [28]
   - fotos: [29]
   - fotos: [30]
+  - fotos: [31]
   - texto: |
       Y ahora sí, a descansar, que llevamos encima un día que ha durado casi dos.
