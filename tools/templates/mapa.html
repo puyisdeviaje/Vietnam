@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block contenido %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<main class="mapaviaje">
+  <header class="inicio__cab">
+    <a class="inicio__volver" href="../">← {{ site.pais }}</a>
+    <span class="cabecera__marca">Puyis de viaje</span>
+  </header>
+  <h1 class="mapaviaje__titulo">Mapa del viaje</h1>
+  <p class="mapaviaje__nota">En color, lo que ya hemos recorrido ({{ entradas | length }} de {{ site.dias_totales }} días). La línea discontinua es lo que nos queda por delante.</p>
+  <div id="mapa-viaje" class="mapaviaje__mapa"></div>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var paradas={{ site.mapa_viaje.paradas | tojson }};
+  var dias={{ dias_mapa | tojson }};
+  var m=L.map('mapa-viaje',{scrollWheelZoom:false});
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Imágenes © Esri, Maxar, Earthstar Geographics'}).addTo(m);
+  var plan=paradas.map(function(p){return [p.lat,p.lon];});
+  L.polyline(plan,{color:'#fff',weight:2.5,opacity:.8,dashArray:'6 8'}).addTo(m);
+  var vistas={};
+  paradas.forEach(function(p){
+    var k=p.lat+','+p.lon; if(vistas[k])return; vistas[k]=1;
+    L.circleMarker([p.lat,p.lon],{radius:7,color:'#141413',weight:2,fillColor:'#F2B33D',fillOpacity:1}).addTo(m)
+      .bindTooltip(p.nombre,{permanent:true,direction:'right',className:'mapaviaje__etiqueta'})
+      .bindPopup('<b>'+p.nombre+'</b>'+(p.dias?'<br>'+p.dias:''));
+  });
+  var col={pie:'#FF8A5B',bici:'#7BD389',coche:'#5DB8F5',bus:'#A897FF',barco:'#3FD0C9',tren:'#F27EB3',avion:'#F2B33D',vehiculo:'#5DB8F5'};
+  dias.forEach(function(d){
+    fetch(d.ruta).then(function(r){return r.json();}).then(function(g){
+      L.geoJSON(g,{style:function(f){return {color:col[f.properties.modo]||'#5DB8F5',weight:4,opacity:.95};}})
+        .addTo(m).bindPopup('<a href="'+d.url+'"><b>Día '+d.dia+'</b> · '+d.titulo+'</a>');
+    });
+  });
+  m.fitBounds(L.latLngBounds(plan).pad(0.15));
+})();
+</script>
+{% endblock %}

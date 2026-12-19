@@ -136,13 +136,17 @@ def construir(destino: Path, vista: bool):
         og_url=base + 'estadisticas/')
     (destino / 'estadisticas' / 'index.html').write_text(html, encoding='utf-8')
 
-    # Los viajeros
-    (destino / 'viajeros').mkdir(parents=True, exist_ok=True)
-    html = env.get_template('viajeros.html').render(
-        **comun, raiz='../', titulo_pagina=f"Los viajeros — {site['titulo']}",
-        descripcion='Quiénes somos', og_imagen=base + 'assets/img/compartir.jpg',
-        og_url=base + 'viajeros/')
-    (destino / 'viajeros' / 'index.html').write_text(html, encoding='utf-8')
+    # Mapa del viaje
+    (destino / 'mapa').mkdir(parents=True, exist_ok=True)
+    dias_mapa = [{'dia': e['dia'], 'titulo': e['titulo'], 'url': '../' + e['ruta_url'],
+                  'ruta': '../' + e['ruta_url'] + e['mapa']['ruta']}
+                 for e in entradas if (e.get('mapa') or {}).get('ruta')]
+    html = env.get_template('mapa.html').render(
+        **comun, entradas=entradas, dias_mapa=dias_mapa, raiz='../',
+        titulo_pagina=f"Mapa del viaje — {site['titulo']}",
+        descripcion='El recorrido completo', og_imagen=base + 'assets/img/compartir.jpg',
+        og_url=base + 'mapa/')
+    (destino / 'mapa' / 'index.html').write_text(html, encoding='utf-8')
 
     # Días
     for i, e in enumerate(entradas):

@@ -11,11 +11,10 @@
   </div>
 
   <ol class="calendario">
-    <li class="casilla casilla--viajeros">
-      <a href="viajeros/" aria-label="Los viajeros">
-        {% if site.viajeros.foto %}<img src="{{ site.viajeros.foto }}" alt="" loading="eager">{% endif %}
-        <span class="cifras__titulo">Los viajeros</span>
-        <span class="cifras__sub">{{ site.viajeros.personas | length }} puyis →</span>
+    <li class="casilla casilla--mapa">
+      <a href="mapa/" aria-label="Mapa del viaje">
+        <span class="cifras__titulo">Mapa del viaje</span>
+        <span class="cifras__sub">{{ entradas | length }} de {{ site.dias_totales }} días →</span>
       </a>
     </li>
     {% for c in calendario %}

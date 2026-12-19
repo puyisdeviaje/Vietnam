@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mapa del viaje — Puyis en Vietnam</title>
+<meta name="description" content="El recorrido completo">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mapa del viaje — Puyis en Vietnam">
+<meta property="og:description" content="El recorrido completo">
+<meta property="og:image" content="https://puyisdeviaje.github.io/Vietnam/assets/img/compartir.jpg">
+<meta property="og:url" content="https://puyisdeviaje.github.io/Vietnam/mapa/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<main class="mapaviaje">
+  <header class="inicio__cab">
+    <a class="inicio__volver" href="../">← Vietnam</a>
+    <span class="cabecera__marca">Puyis de viaje</span>
+  </header>
+  <h1 class="mapaviaje__titulo">Mapa del viaje</h1>
+  <p class="mapaviaje__nota">En color, lo que ya hemos recorrido (1 de 18 días). La línea discontinua es lo que nos queda por delante.</p>
+  <div id="mapa-viaje" class="mapaviaje__mapa"></div>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var paradas=[{"dias": "D\u00edas 1\u20132 y 13\u201314", "lat": 21.0285, "lon": 105.8542, "nombre": "Han\u00f3i"}, {"dias": "D\u00edas 3\u20135", "lat": 15.8801, "lon": 108.338, "nombre": "H\u1ed9i An"}, {"dias": "D\u00edas 6\u20138", "lat": 17.5907, "lon": 106.2836, "nombre": "Phong Nha"}, {"dias": "D\u00edas 9\u201312", "lat": 20.2154, "lon": 105.937, "nombre": "Ninh B\u00ecnh"}, {"lat": 21.0285, "lon": 105.8542, "nombre": "Han\u00f3i"}, {"dias": "D\u00edas 15\u201316", "lat": 20.9101, "lon": 107.1839, "nombre": "Bah\u00eda de Ha Long"}, {"dias": "D\u00eda 17: vuelo de vuelta", "lat": 21.0285, "lon": 105.8542, "nombre": "Han\u00f3i"}];
+  var dias=[{"dia": 1, "ruta": "../dias/01-rumbo-a-hanoi/ruta.geojson", "titulo": "Rumbo a Han\u00f3i", "url": "../dias/01-rumbo-a-hanoi/"}];
+  var m=L.map('mapa-viaje',{scrollWheelZoom:false});
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Imágenes © Esri, Maxar, Earthstar Geographics'}).addTo(m);
+  var plan=paradas.map(function(p){return [p.lat,p.lon];});
+  L.polyline(plan,{color:'#fff',weight:2.5,opacity:.8,dashArray:'6 8'}).addTo(m);
+  var vistas={};
+  paradas.forEach(function(p){
+    var k=p.lat+','+p.lon; if(vistas[k])return; vistas[k]=1;
+    L.circleMarker([p.lat,p.lon],{radius:7,color:'#141413',weight:2,fillColor:'#F2B33D',fillOpacity:1}).addTo(m)
+      .bindTooltip(p.nombre,{permanent:true,direction:'right',className:'mapaviaje__etiqueta'})
+      .bindPopup('<b>'+p.nombre+'</b>'+(p.dias?'<br>'+p.dias:''));
+  });
+  var col={pie:'#FF8A5B',bici:'#7BD389',coche:'#5DB8F5',bus:'#A897FF',barco:'#3FD0C9',tren:'#F27EB3',avion:'#F2B33D',vehiculo:'#5DB8F5'};
+  dias.forEach(function(d){
+    fetch(d.ruta).then(function(r){return r.json();}).then(function(g){
+      L.geoJSON(g,{style:function(f){return {color:col[f.properties.modo]||'#5DB8F5',weight:4,opacity:.95};}})
+        .addTo(m).bindPopup('<a href="'+d.url+'"><b>Día '+d.dia+'</b> · '+d.titulo+'</a>');
+    });
+  });
+  m.fitBounds(L.latLngBounds(plan).pad(0.15));
+})();
+</script>
+
+<footer class="envoltura pie">
+  <a href="https://puyisdeviajemenu.wordpress.com/">← Todos los viajes</a>
+  <span>Mapas: imágenes © Esri, Maxar, Earthstar Geographics</span>
+</footer>
+
+</body>
+</html>

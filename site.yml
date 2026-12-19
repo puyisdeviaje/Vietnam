@@ -27,7 +27,7 @@ contadores:
   - {clave: alojamientos, nombre: Alojamientos}
   - {clave: grab, nombre: Viajes en Grab}
 
-# Los 18 días de la cuadrícula 4×5 (casilla 1: los viajeros; casilla 20: el viaje en números).
+# Los 18 días de la cuadrícula 4×5 (casilla 1: mapa del viaje; casilla 20: el viaje en números).
 # El día 1 junta el 18 y el 19 de diciembre (viaje de ida).
 # foto: imagen de la casilla hasta que se publica el día (fotos de Pexels).
 # fija: true → la casilla mantiene esa foto aunque el día esté publicado (vuelos).
@@ -51,11 +51,15 @@ calendario:
   - {dia: 17, fecha: "4", mes: ene, titulo: "Vuelo de vuelta", foto: assets/img/dias/18.jpg, fija: true}
   - {dia: 18, fecha: "5", mes: ene, titulo: "Llegada a casa", foto: assets/img/dias/19.jpg, fija: true}
 
-# Casilla 1 de la portada y página /viajeros/
-viajeros:
-  foto: ""            # foto de los cuatro (assets/img/viajeros.jpg); vacía → casilla de color
-  personas:
-    - {nombre: "Papá", linea: "Conductor oficial (aunque en los selfies espejados parezca que conduce Estela) y el que escribe este blog."}
-    - {nombre: "Estela", linea: "La otra mitad del equipo, y en las fotos del coche, la que conduce. O eso creen algunos."}
-    - {nombre: "Irene", linea: "Fotógrafa oficial con la cámara retro y amiga de los osos gigantes del aeropuerto."}
-    - {nombre: "Hugo", linea: "Experto en outfit de aeropuerto. Obviamente."}
+
+# Casilla 1 de la portada y página /mapa/: el recorrido completo, que se va
+# dibujando con las rutas de los días publicados sobre el plan previsto.
+mapa_viaje:
+  paradas:
+    - {nombre: "Hanói", lat: 21.0285, lon: 105.8542, dias: "Días 1–2 y 13–14"}
+    - {nombre: "Hội An", lat: 15.8801, lon: 108.3380, dias: "Días 3–5"}
+    - {nombre: "Phong Nha", lat: 17.5907, lon: 106.2836, dias: "Días 6–8"}
+    - {nombre: "Ninh Bình", lat: 20.2154, lon: 105.9370, dias: "Días 9–12"}
+    - {nombre: "Hanói", lat: 21.0285, lon: 105.8542}
+    - {nombre: "Bahía de Ha Long", lat: 20.9101, lon: 107.1839, dias: "Días 15–16"}
+    - {nombre: "Hanói", lat: 21.0285, lon: 105.8542, dias: "Día 17: vuelo de vuelta"}
