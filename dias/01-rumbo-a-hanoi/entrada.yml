@@ -46,7 +46,8 @@ fotos:
   - {n: 25, archivo: fotos/25.jpg, hora: "21:24", pie: "Probando el rau muống… o más bien jugando con él"}
   - {n: 26, archivo: fotos/26.jpg, hora: "22:36", vertical: true, pie: "Un Phúc Long en la esquina de Hàng Điếu, con Papá Noel trepando por la fachada"}
   - {n: 27, archivo: fotos/27.jpg, hora: "22:56", vertical: true, pie: "Hugo e Irene ante la puerta de un templo del barrio antiguo"}
-  - {n: 28, archivo: fotos/28.jpg, hora: "23:34", vertical: true, pie: "Irene junto al lago Hoàn Kiếm, con el puente rojo Thê Húc iluminado detrás"}
+  - {n: 28, archivo: fotos/28.jpg, hora: "23:14", pie: "Una calle cubierta de banderitas: la de Vietnam y la del Partido Comunista, alternándose"}
+  - {n: 29, archivo: fotos/29.jpg, hora: "23:34", vertical: true, pie: "Irene junto al lago Hoàn Kiếm, con el puente rojo Thê Húc iluminado detrás"}
 
 cuerpo:
   - texto: |
@@ -95,5 +96,6 @@ cuerpo:
       Volvimos al hotel pensando que ya no saldríamos, pero no pudimos resistirnos: salimos otra vez y nos fuimos a dar una vueltecilla hasta el lago, pasando por los mercadillos y los rastros que había por el camino. También pasamos por el 7-Eleven, el primero del viaje (y seguro que no el último).
   - fotos: [26, 27]
   - fotos: [28]
+  - fotos: [29]
   - texto: |
       Y ahora sí, a descansar, que llevamos encima un día que ha durado casi dos.
