@@ -74,7 +74,11 @@ def tramos(pts, modos):
     out, cur = [], None
     for p, m in zip(pts, modos):
         if m == 'parado':
-            cur = None
+            # Parado o andando muy despacio (mercados, tiendas): no se corta la línea.
+            # Se sigue el tramo en curso, pero solo con puntos a más de 25 m del anterior,
+            # para que el GPS «bailando» en un sitio no dibuje garabatos.
+            if cur and dist(cur['pts'][-1], p) >= 25:
+                cur['pts'].append(p)
             continue
         if not cur or cur['modo'] != m:
             cur = {'modo': m, 'pts': [out[-1]['pts'][-1]] if out and out[-1]['pts'] and cur else []}

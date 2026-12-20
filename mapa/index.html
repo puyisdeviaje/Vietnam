@@ -27,14 +27,14 @@
     <span class="cabecera__marca">Puyis de viaje</span>
   </header>
   <h1 class="mapaviaje__titulo">Mapa del viaje</h1>
-  <p class="mapaviaje__nota">En color, lo que ya hemos recorrido (1 de 18 días). La línea discontinua es lo que nos queda por delante.</p>
+  <p class="mapaviaje__nota">En color, lo que ya hemos recorrido (2 de 18 días). La línea discontinua es lo que nos queda por delante.</p>
   <div id="mapa-viaje" class="mapaviaje__mapa"></div>
 </main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 (function(){
   var paradas=[{"dias": "D\u00edas 1\u20132 y 13\u201314", "lat": 21.0285, "lon": 105.8542, "nombre": "Han\u00f3i"}, {"dias": "D\u00edas 3\u20135", "lat": 15.8801, "lon": 108.338, "nombre": "H\u1ed9i An"}, {"dias": "D\u00edas 6\u20138", "lat": 17.5907, "lon": 106.2836, "nombre": "Phong Nha"}, {"dias": "D\u00edas 9\u201312", "lat": 20.2154, "lon": 105.937, "nombre": "Ninh B\u00ecnh"}, {"lat": 21.0285, "lon": 105.8542, "nombre": "Han\u00f3i"}, {"dias": "D\u00edas 15\u201316", "lat": 20.9101, "lon": 107.1839, "nombre": "Bah\u00eda de Ha Long"}, {"dias": "D\u00eda 17: vuelo de vuelta", "lat": 21.0285, "lon": 105.8542, "nombre": "Han\u00f3i"}];
-  var dias=[{"dia": 1, "ruta": "../dias/01-rumbo-a-hanoi/ruta.geojson", "titulo": "Rumbo a Han\u00f3i", "url": "../dias/01-rumbo-a-hanoi/"}];
+  var dias=[{"dia": 1, "ruta": "../dias/01-rumbo-a-hanoi/ruta.geojson", "titulo": "Rumbo a Han\u00f3i", "url": "../dias/01-rumbo-a-hanoi/"}, {"dia": 2, "ruta": "../dias/02-hanoi/ruta.geojson", "titulo": "Trenes, perros y un caballo blanco", "url": "../dias/02-hanoi/"}];
   var m=L.map('mapa-viaje',{scrollWheelZoom:false});
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Imágenes © Esri, Maxar, Earthstar Geographics'}).addTo(m);
   var plan=paradas.map(function(p){return [p.lat,p.lon];});

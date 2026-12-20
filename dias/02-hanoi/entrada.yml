@@ -2,13 +2,192 @@
 dia: 2
 fecha: 2026-12-20
 lugar: Hanói
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "Trenes, perros y un caballo blanco"
+publicado: true
+extracto: "Tren cazado por sorpresa, un puesto de perro a 50 metros del desayuno, el templo del Caballo Blanco, el puente rojo, la calle del tren de noche y bánh mì en taburete."
+tarjeta: fotos/52.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
+restaurante: {nombre: "Bun Cha Ta", direccion: "21 Nguyễn Hữu Huân"}
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 23200
+  # pie: GPX de OsmAnd · coche: Grab Bun Cha Ta → Leofe Coffee 4,48 km (recibo)
+  km: {pie: 13.6, bici: 0, coche: 4.5, bus: 0, barco: 0, tren: 0, avion: 0}
+  contadores: {pho: 0, banh_mi: 4, seven_eleven: 0, alojamientos: 0, grab: 1, centros_comerciales: 0}
+
+fotos:
+  - {n: 1, archivo: "fotos/01.jpg", hora: "09:11", vertical: true, pie: "Las aceras de Hanói: para las motos, no para la gente", x: 38, y: 17, pin: "1–18", lat: 21.037303, lon: 105.846772}
+  - {n: 2, archivo: "fotos/02.jpg", hora: "09:14", pie: "La calle del bambú (Hàng Vải): escaleras y cañas apoyadas en las fachadas"}
+  - {n: 3, archivo: "fotos/03.jpg", hora: "09:19", vertical: true, pie: "Un xích lô con turista dentro"}
+  - {n: 4, archivo: "fotos/04.jpg", hora: "09:21", pie: "Frutería con precios por kilo de frutas que no sabemos ni pronunciar"}
+  - {n: 5, archivo: "fotos/05.jpg", hora: "09:23", vertical: true, pie: "Paseando por el barrio antiguo"}
+  - {n: 6, archivo: "fotos/06.jpg", hora: "09:26", vertical: true, pie: "La pagoda Pháp Bảo Tạng"}
+  - {n: 7, archivo: "fotos/07.jpg", hora: "09:26", vertical: true, pie: "La vendedora de pomelos se toma un descanso"}
+  - {n: 8, archivo: "fotos/08.jpg", hora: "09:28", vertical: true, pie: "Hugo. Outfit de aeropuerto, día 2"}
+  - {n: 9, archivo: "fotos/09.jpg", hora: "09:29", vertical: true, pie: "Bici cargada de jícamas"}
+  - {n: 10, archivo: "fotos/10.jpg", hora: "09:32", vertical: true, pie: "Estela bajo el viaducto del tren"}
+  - {n: 11, archivo: "fotos/11.jpg", hora: "09:34", pie: "¡Tren! Cazado de pura casualidad"}
+  - {n: 12, archivo: "fotos/12.jpg", hora: "09:35", vertical: true, pie: "El mismo tren, desde el móvil"}
+  - {n: 13, archivo: "fotos/13.jpg", hora: "09:38", vertical: true, pie: "Este chihuahua con abriguito no sabe lo cerca que vive del peligro"}
+  - {n: 14, archivo: "fotos/14.jpg", hora: "09:39", vertical: true, pie: "El puesto Thùy, en Phùng Hưng: «thịt chó đủ món», perro en todas sus variantes"}
+  - {n: 15, archivo: "fotos/15.jpg", hora: "09:43", vertical: true, pie: "Irene, ajena a todo"}
+  - {n: 16, archivo: "fotos/16.jpg", hora: "09:59", pie: "Estela y Hugo en Local Bread"}
+  - {n: 17, archivo: "fotos/17.jpg", hora: "10:00", vertical: true, pie: "Medovik con pan de oro"}
+  - {n: 18, archivo: "fotos/18.jpg", hora: "10:02", pie: "El desayuno al completo"}
+  - {n: 19, archivo: "fotos/19.jpg", hora: "10:33", pie: "Casa colonial con farmacia moderna en el bajo", x: 56, y: 15, pin: "19–50", lat: 21.036815, lon: 105.849982}
+  - {n: 20, archivo: "fotos/20.jpg", hora: "10:38", vertical: true, pie: "«NO DURIAN». Apuntado"}
+  - {n: 21, archivo: "fotos/21.jpg", hora: "10:41", pie: "La esquina de Hàng Rươi, en plena Navidad"}
+  - {n: 22, archivo: "fotos/22.jpg", hora: "10:42", vertical: true, pie: "Sombrero cónico y árbol de Navidad nevado: Hanói en diciembre"}
+  - {n: 23, archivo: "fotos/23.jpg", hora: "10:45", vertical: true, pie: "Farolillos de seda… y un cartel del Tết Bính Ngọ, el año del Caballo"}
+  - {n: 24, archivo: "fotos/24.jpg", hora: "10:45", vertical: true, pie: "Gatito con correa, para compensar"}
+  - {n: 25, archivo: "fotos/25.jpg", hora: "10:51", vertical: true, pie: "Irene, sonrisa de anuncio"}
+  - {n: 26, archivo: "fotos/26.jpg", hora: "10:52", vertical: true, pie: "Irene con nón lá"}
+  - {n: 27, archivo: "fotos/27.jpg", hora: "10:54", vertical: true, pie: "15 Hàng Mã: trajes de Papá Noel al por mayor"}
+  - {n: 28, archivo: "fotos/28.jpg", hora: "10:59", vertical: true, pie: "Techo de banderitas"}
+  - {n: 29, archivo: "fotos/29.jpg", hora: "11:02", vertical: true, pie: "El callejón de la comida"}
+  - {n: 30, archivo: "fotos/30.jpg", hora: "11:02", vertical: true, pie: "Saludo desde el banco de enfrente"}
+  - {n: 31, archivo: "fotos/31.jpg", hora: "11:07", vertical: true, pie: "Hugo, fotógrafo, en el mejor escaparate posible"}
+  - {n: 32, archivo: "fotos/32.jpg", hora: "11:07", pie: "Vendedora con balancín: mandarinas y limas"}
+  - {n: 33, archivo: "fotos/33.jpg", hora: "11:13", vertical: true, pie: "Un puesto de bún visto desde arriba"}
+  - {n: 34, archivo: "fotos/34.jpg", hora: "11:16", vertical: true, pie: "Estela entre telas"}
+  - {n: 35, archivo: "fotos/35.jpg", hora: "11:17", vertical: true, pie: "Foto de familia (la hace Irene)"}
+  - {n: 36, archivo: "fotos/36.jpg", hora: "11:21", pie: "Y aquí están los famosos duriones"}
+  - {n: 37, archivo: "fotos/37.jpg", hora: "11:26", vertical: true, pie: "Anís estrellado, shiitake y bồ kết, el champú de toda la vida"}
+  - {n: 38, archivo: "fotos/38.jpg", hora: "11:27", vertical: true, pie: "Guindillas, limas, jengibre, limoncillo…"}
+  - {n: 39, archivo: "fotos/39.jpg", hora: "11:30", vertical: true, pie: "Té de Thái Nguyên al peso"}
+  - {n: 40, archivo: "fotos/40.jpg", hora: "11:36", vertical: true, pie: "El gato de la tienda de chuches vigila la moto"}
+  - {n: 41, archivo: "fotos/41.jpg", hora: "11:38", vertical: true, pie: "Mano de Buda, la fruta con dedos"}
+  - {n: 42, archivo: "fotos/42.jpg", hora: "11:53", vertical: true, pie: "Incienso en el templo del Caballo Blanco"}
+  - {n: 43, archivo: "fotos/43.jpg", hora: "12:03", pie: "El altar: flores, pomelos… y torres de cerveza Ruby"}
+  - {n: 44, archivo: "fotos/44.jpg", hora: "12:04", pie: "Bạch Mã Đại Vương, el Gran Rey Caballo Blanco"}
+  - {n: 45, archivo: "fotos/45.jpg", hora: "12:05", vertical: true, pie: "Irene ante la celosía dorada"}
+  - {n: 46, archivo: "fotos/46.jpg", hora: "12:10", pie: "Hugo y Estela en el patio del templo"}
+  - {n: 47, archivo: "fotos/47.jpg", hora: "12:14", pie: "Seis meses de boxeo…"}
+  - {n: 48, archivo: "fotos/48.jpg", hora: "12:15", pie: "…y Hugo empieza a notarlo"}
+  - {n: 49, archivo: "fotos/49.jpg", hora: "12:21", pie: "Irene, en su línea"}
+  - {n: 50, archivo: "fotos/50.jpg", hora: "12:48", vertical: true, pie: "La fachada más navideña del barrio, con piano incluido"}
+  - {n: 51, archivo: "fotos/51.jpg", hora: "12:58", pie: "Descanso junto al lago", x: 63, y: 55, pin: "51–58", lat: 21.026256, lon: 105.853732}
+  - {n: 52, archivo: "fotos/52.jpg", hora: "13:05", pie: "Puente Thê Húc: momento dramático (y espectadora poco impresionada)"}
+  - {n: 53, archivo: "fotos/53.jpg", hora: "13:16", pie: "Irene sobre el lago Hoàn Kiếm"}
+  - {n: 54, archivo: "fotos/54.jpg", hora: "13:41", pie: "Estela y yo en el puente rojo"}
+  - {n: 55, archivo: "fotos/55.jpg", hora: "14:11", pie: "Irene en el templo Ngọc Sơn"}
+  - {n: 56, archivo: "fotos/56.jpg", hora: "14:24", pie: "El árbol que bebe del lago"}
+  - {n: 57, archivo: "fotos/57.jpg", hora: "14:28", pie: "El Comité Popular de Hanói, con el tío Hồ vigilando"}
+  - {n: 58, archivo: "fotos/58.jpg", hora: "14:38", pie: "Hugo e Irene: tregua junto al lago"}
+  - {n: 59, archivo: "fotos/59.jpg", hora: "15:15", vertical: true, pie: "Primera Bia Saigon", x: 67, y: 27, pin: "59–60", lat: 21.034361, lon: 105.854365}
+  - {n: 60, archivo: "fotos/60.jpg", hora: "15:26", pie: "Bún chả en Bun Cha Ta"}
+  - {n: 61, archivo: "fotos/61.jpg", hora: "16:36", vertical: true, pie: "Estela y Hugo en las vías, de día", x: 27, y: 89, pin: "61–64", lat: 21.016687, lon: 105.841263}
+  - {n: 62, archivo: "fotos/62.jpg", hora: "16:37", pie: "Irene se ha quedado con el plumífero de Hugo"}
+  - {n: 63, archivo: "fotos/63.jpg", hora: "16:41", vertical: true, pie: "Estela con sombrero cónico de gala"}
+  - {n: 64, archivo: "fotos/64.jpg", hora: "16:58", vertical: true, pie: "Capuchino sonriente en Little Forest Coffee"}
+  - {n: 65, archivo: "fotos/65.jpg", hora: "18:08", vertical: true, pie: "La calle del tren de noche", x: 35, y: 43.5, pin: "65–69", lat: 21.029512, lon: 105.84401}
+  - {n: 66, archivo: "fotos/66.jpg", hora: "18:12", vertical: true, pie: "Estela, equilibrista"}
+  - {n: 67, archivo: "fotos/67.jpg", hora: "18:16", pie: "Luces de Navidad sobre las vías"}
+  - {n: 68, archivo: "fotos/68.jpg", hora: "18:22", vertical: true, pie: "Café On Railway"}
+  - {n: 69, archivo: "fotos/69.jpg", hora: "18:28", vertical: true, pie: "Videollamada con la familia Azcón, desde la vía"}
+  - {n: 70, archivo: "fotos/70.jpg", hora: "22:05", pie: "Irene y los anillos", x: 49, y: 27, pin: "70–74", lat: 21.034781, lon: 105.850357}
+  - {n: 71, archivo: "fotos/71.jpg", hora: "22:15", pie: "El cinturón"}
+  - {n: 72, archivo: "fotos/72.jpg", hora: "22:25", pie: "Las gafas que nunca fueron"}
+  - {n: 73, archivo: "fotos/73.jpg", hora: "22:30", pie: "Estela con sus dos fieras"}
+  - {n: 74, archivo: "fotos/74.jpg", hora: "22:50", pie: "Cena: bánh mì en taburete"}
+cuerpo:
+  - texto: |
+      Primer día completo en Hanói y primer día con el GPS encendido. Salimos del apartamento a las nueve y nos metimos de cabeza en el barrio antiguo, sin rumbo y con la cámara en la mano. Lo primero que aprendes aquí es que las aceras no son para andar: son para aparcar motos. Para andar está la calzada, junto a las motos que no están aparcadas.
+
+      Subimos por Hàng Vải, la calle del bambú, donde las escaleras y las cañas se apoyan en las fachadas como si las acabaran de dejar ahí, y vimos pasar el primer xích lô (el bicitaxi) con su turista dentro.
+  - fotos: [1, 2]
+  - fotos: [3, 4]
+  - fotos: [5, 6]
+  - texto: |
+      Delante de la pagoda Pháp Bảo Tạng una vendedora de pomelos aparcó la moto y se puso a comerse su propia mercancía. Nos pareció una gran filosofía de negocio. Hugo, por cierto, sigue con el outfit de aeropuerto. Obviamente.
+  - fotos: [7, 8]
+  - fotos: [9, 10]
+  - texto: |
+      Y entonces, a las 09:35, mientras paseábamos por Phùng Hưng, pasó el tren por el viaducto de arcos. Sin buscarlo, sin pizarra de horarios y sin pagar café: tren cazado. Por la tarde ya veremos si hay suerte en la calle del tren.
+  - fotos: [11, 12]
+  - texto: |
+      Ahora viene el momento del día. Justo después del tren nos cruzamos con un chihuahua con abriguito rojo, muy digno él, paseando tan tranquilo. Y unos metros más allá, en los números 29 y 31 de la misma calle, el puesto Thùy, con su cartel de *thịt chó đủ món*: «carne de perro, todos los platos». Con los perros asados a la vista, por si había dudas.
+
+      El chihuahua, por supuesto, ni se inmutó. Nosotros sí.
+  - fotos: [13, 14]
+  - fotos: [15]
+  - texto: |
+      Lo mejor es que, a escasos 50 metros, en el 16c de la misma Phùng Hưng, está **Local Bread**, la panadería donde habíamos decidido desayunar. Croissants de estilo francés, tarta rusa y tés japoneses a 50 metros de un puesto de perro. Hanói en estado puro.
+
+      Pedimos croissant de jamón y queso, de ganache de chocolate y de fresa con crema de yogur, un medovik (la tarta rusa de miel y nata agria, con pan de oro por encima), un capuchino, un hojicha latte, un Matcha Coconut Cloud y una botella de agua. Total: 430.000 dongs, unos 14 €.
+
+      Yo me pedí el hojicha.
+
+      *Nota del corrector: el hojicha (ほうじ茶) no es exactamente «matcha tostado». Es té verde japonés, normalmente hojas y tallos de bancha o sencha, tostado a fuego alto. El tueste le quita casi todo el amargor y buena parte de la cafeína, y lo deja suave, con notas de tostado, caramelo y frutos secos. El matcha, en cambio, es té cultivado a la sombra y molido hasta hacerlo polvo, sin tostar.*
+
+      Veredicto de Hugo: sabe a alga nori. Él se pidió el Matcha Coconut Cloud, un matcha con una nube de espuma de coco, y le gustó mucho. También probó el medovik y le gustó bastante, oro incluido.
+  - fotos: [16]
+  - fotos: [17, 18]
+  - texto: |
+      Con la tripa llena seguimos hacia el este. En la puerta de un hostal, un cartel muy claro: «NO DURIAN». El durián es esa fruta que huele tan fuerte que en medio sudeste asiático está prohibido meterla en hoteles y transportes. Lo apuntamos para más tarde.
+
+      La zona de Hàng Mã y Hàng Rươi está en plena Navidad: lazos rojos gigantes, árboles nevados, Papá Noeles por docenas y, en el 15 de Hàng Mã, trajes de Papá Noel colgados en la fachada como si fueran ropa tendida. Y en medio de todo, señoras con sombrero cónico pedaleando como si nada.
+  - fotos: [19, 20]
+  - fotos: [21, 22]
+  - texto: |
+      Entre farolillos de seda encontramos un cartel del *Tết Bính Ngọ*, el Año Nuevo vietnamita del Caballo. Ese fue el de febrero de este año, así que o es un cartel que se quedó de recuerdo o es una señal de lo que vendría después (spoiler: un templo dedicado a un caballo). También había un gatito atado a un taburete, para compensar lo del perro.
+
+      Irene se probó un nón lá, el sombrero cónico, y le quedaba demasiado bien.
+  - fotos: [23, 24]
+  - fotos: [25, 26]
+  - fotos: [27, 28]
+  - texto: |
+      A las once nos metimos en un callejón lleno de puestos de comida: bún chả, bún riêu de cangrejo, bún ốc con caracoles, fideos con anguila… La gente come sentada en bancos de acero mientras las motos pasan por el medio, a un palmo de los cuencos. Un chico nos saludó con el signo de la victoria desde el banco de enfrente.
+
+      Hugo, mientras tanto, practicaba con la RX10, eligiendo con muy buen criterio el fondo para su foto: un puesto de sujetadores.
+  - fotos: [29, 30]
+  - fotos: [31, 32]
+  - fotos: [33]
+  - fotos: [34]
+  - texto: |
+      Y por fin, los duriones, en persona. Desde fuera huelen bastante menos de lo que promete el cartel. No nos atrevimos.
+
+      La zona de alrededor del mercado Đồng Xuân es un espectáculo: ajos pelados a montones, chalotas, jengibre, cúrcuma, guindillas, anís estrellado, setas shiitake y unas vainas negras que se llaman *bồ kết* y que tradicionalmente se hierven para lavarse el pelo. Champú de toda la vida. Y tiendas de té de Thái Nguyên al peso, bicis cargadas de «mano de Buda» (un cítrico con forma de dedos que se pone en los altares) y un gato naranja montando guardia sobre una moto.
+  - fotos: [35, 36]
+  - fotos: [37, 38]
+  - fotos: [39, 40]
+  - fotos: [41]
+  - texto: |
+      Antes de comer entramos en el **templo del Caballo Blanco** (Đền Bạch Mã), en Hàng Buồm, uno de los más antiguos de Hanói. Cuenta la leyenda que un caballo blanco le marcó al rey el trazado de las murallas de la ciudad, y por eso es uno de los cuatro templos guardianes de Hanói. En el altar, junto al caballo, hay flores, pomelos y… torres de latas de cerveza Ruby. Al Caballo Blanco se le invita a cerveza, como debe ser.
+  - fotos: [42]
+  - fotos: [43, 44]
+  - fotos: [45, 46]
+  - texto: |
+      En el patio del templo, Irene decidió demostrarle a Hugo lo que ha aprendido en seis meses de boxeo. Hugo, que no ha entrenado en su vida, se lo tomó con deportividad. Más o menos.
+  - fotos: [47, 48]
+  - texto: |
+      Bajamos hacia el lago Hoàn Kiếm pasando por la fachada más navideña del barrio, con un piano rojo gigante y una clave de sol saliendo de la pared. A la una estábamos en el puente rojo Thê Húc, donde Irene tuvo su momento dramático: se dejó caer por la barandilla mientras Estela la sujetaba y Hugo ponía cara de película de terror. Detrás, una chica vietnamita nos miraba con la cara de póker más perfecta que hemos visto nunca.
+  - fotos: [49, 50]
+  - fotos: [51]
+  - fotos: [52]
+  - fotos: [53, 54]
+  - texto: |
+      Cruzamos al templo Ngọc Sơn, lleno de crisantemos amarillos, y después dimos la vuelta al lago por el este, pasando por delante del Comité Popular de Hanói, con un retrato gigante del tío Hồ vigilando la plaza. Hugo e Irene firmaron una tregua junto al agua. Duró poco.
+  - fotos: [55]
+  - fotos: [56, 57]
+  - fotos: [58]
+  - texto: |
+      Comimos tarde, a eso de las tres, en **[Bun Cha Ta](https://guide.michelin.com/en/best-of/best-places-to-eat-in-hanoi-s-old-quarter)**, en el 21 de Nguyễn Hữu Huân, que aparece en las recomendaciones de la Guía Michelin para el barrio antiguo. Bún chả, el plato estrella de Hanói: cerdo a la brasa en un caldo agridulce, fideos de arroz aparte, una cesta de hierbas y nem rán. Y la primera Bia Saigon del viaje.
+  - fotos: [59, 60]
+  - texto: |
+      A las 16:18 cogimos un Grab hasta el tramo de la calle del tren de Lê Duẩn: 4,5 km en 16 minutos por 74.880 dongs, unos 2,5 €. Paseamos un poco por las vías, que de día parecen una calle cualquiera con raíles, e Irene aprovechó para quedarse con el plumífero de Hugo, outfit de aeropuerto incluido.
+
+      Nos sentamos en el **Little Forest Coffee**, en el 224a de Lê Duẩn, con un capuchino con carita sonriente, un chocolate con crema y Estela con un sombrero cónico de gala, con pompones. Como el tren no pasaba, decidimos no esperarlo: hemos visto muchos en nuestra vida. Además, el nuestro ya lo habíamos cazado por la mañana.
+  - fotos: [61, 62]
+  - fotos: [63, 64]
+  - texto: |
+      Al anochecer volvimos andando por la calle del tren, que de noche se transforma: luces de colores en todas las fachadas, terrazas sobre las vías, banderas de lado a lado y gente haciéndose fotos encima de los raíles. Estela hizo equilibrios sobre uno y, en mitad de la vía, hicimos una videollamada con la familia Azcón para enseñarles el panorama.
+  - fotos: [65, 66]
+  - fotos: [67, 68]
+  - fotos: [69]
+  - texto: |
+      Descansamos un rato en el apartamento y a las nueve y media salimos al **mercado nocturno**, que los fines de semana ocupa las calles desde Hàng Đào hasta el mercado Đồng Xuân. Irene inspeccionó todos los anillos del mercado, uno por uno. Hugo se compró un cinturón, su primera compra del viaje. También se probó unas gafas de sol con las que estaba guapísimo, pero cuando volvimos a por ellas el puesto ya había desaparecido. Moraleja de mercado nocturno: si te gusta, cómpralo en el momento.
+  - fotos: [70, 71]
+  - fotos: [72, 73]
+  - texto: |
+      Cenamos como se cena aquí: cuatro bánh mì, uno por cabeza, sentados en taburetes de plástico con una caja de cerveza Bia Hà Nội como mesa, y unos smoothies de postre. Y de ahí, a dormir, que mañana toca seguir.
+  - fotos: [74]
