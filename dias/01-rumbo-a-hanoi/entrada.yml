@@ -12,8 +12,8 @@ restaurante: {nombre: "Hong Hoai's Restaurant", mapa: "https://maps.app.goo.gl/j
 estadisticas:
   pasos: 16940   # viernes 18: 4.100 · sábado 19: 12.840
   # avión: Barcelona–Abu Dabi 5.168 km (ortodrómica) + Abu Dabi–Hanói 5.398 km (pantalla del avión)
-  # coche: Zaragoza–aeropuerto de Barcelona 300 km + Grab Nội Bài–hotel ~28 km
-  km: {pie: 0, bici: 0, coche: 328, bus: 0, barco: 0, tren: 0, avion: 10566}
+  # coche: Zaragoza–aeropuerto de Barcelona 300 km + Grab Nội Bài–hotel 27,4 km (recibo de Grab)
+  km: {pie: 0, bici: 0, coche: 327, bus: 0, barco: 0, tren: 0, avion: 10566}
   contadores: {pho: 2, banh_mi: 0, seven_eleven: 1, alojamientos: 1, grab: 1, centros_comerciales: 0}
 
 # Horas: en España hasta la foto 5, en Abu Dabi de la 6 a la 12 y en Hanói desde la 13.
@@ -85,7 +85,7 @@ cuerpo:
       Cuando salimos del aeropuerto de Hanói ya era de noche. Lo primero fue sacar dinero en un cajero de Agribank: tres millones de dongs. Sí, nada más llegar ya somos millonarios (son unos 100 €, pero eso no hace falta decirlo).
   - fotos: [15, 16]
   - texto: |
-      Del aeropuerto al hotel fuimos en un Grab eléctrico, nuestro primer Grab del viaje. Tardamos una hora por culpa de un atascazo, y el viaje fue como jugar al GTA 7.
+      Del aeropuerto al hotel fuimos en un Grab eléctrico, nuestro primer Grab del viaje. Fue un coche eléctrico de seis plazas: 27,4 km en 1 hora y 15 minutos (de 19:26 a 20:41) por culpa de un atascazo, y el viaje fue como jugar al GTA 7. Nos costó 323.440 dongs, unos 11 €, y al conductor, muy simpático, le pusimos cinco estrellas.
   - fotos: [17]
   - texto: |
       Para cenar, Hugo eligió el sitio: [Hong Hoai's Restaurant](https://maps.app.goo.gl/jmzpVKE3s1Yt48836). Pedimos bánh xèo (una crepe crujiente amarilla que se envuelve en lechuga y hojas de shiso), rau muống (la «espinaca de agua») salteado con ajo, nem rán, un guiso de ternera en olla de barro con arroz y nuestros dos primeros phở, uno de pollo y otro de pato. Estaba todo muy bueno, y nos costó 869.000 dongs, unos 29 € para los cuatro. Seguimos siendo millonarios.
