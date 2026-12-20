@@ -98,7 +98,7 @@ a:hover{color:var(--acento-hover)}
 .mapa__lienzo{position:relative;border-radius:8px;overflow:hidden}
 .mapa__lienzo img{width:100%}
 .pin{position:absolute;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:var(--acento);border:3px solid #fff;color:#141413;font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center}
-.pin--grupo{width:auto;min-width:40px;padding:0 12px;border-radius:20px;white-space:nowrap}
+.pin.pin--grupo{width:max-content;min-width:0;height:28px;padding:0 9px;border-radius:14px;border-width:2px;font-size:13px;white-space:nowrap}
 .pin:hover{color:#141413;background:var(--acento-hover)}
 .mapa figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding-top:16px;font-size:15px;color:var(--suave)}
 .datos{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
