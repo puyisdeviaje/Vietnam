@@ -12,7 +12,7 @@ estadisticas:
   pasos: 23200
   # pie: GPX de OsmAnd · coche: Grab Bun Cha Ta → Leofe Coffee 4,48 km (recibo)
   km: {pie: 13.6, bici: 0, coche: 4.5, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 4, seven_eleven: 0, alojamientos: 0, grab: 1, centros_comerciales: 0}
+  contadores: {pho: 0, banh_mi: 4, seven_eleven: 0, alojamientos: 0, grab: 1, centros_comerciales: 0, cafes: 3, matchas: 3}
 
 fotos:
   - {n: 1, archivo: "fotos/01.jpg", hora: "09:11", vertical: true, pie: "Las aceras de Hanói: para las motos, no para la gente", x: 38, y: 10, pin: "1–24", lat: 21.037244, lon: 105.847063}
