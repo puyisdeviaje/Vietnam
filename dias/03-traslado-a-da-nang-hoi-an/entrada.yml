@@ -1,15 +1,248 @@
-# Día 3 · 21 dic · Traslado a Da Nang / Hội An
+# Día 3 · 21 dic · Hanói → Da Nang → Hội An
 dia: 3
 fecha: 2026-12-21
-lugar: Hội An
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+lugar: Hanói → Da Nang → Hội An
+titulo: "Un entierro, Papás Noeles y un Grab falso"
+publicado: true
+extracto: "Gallinas en la acera, el mausoleo desde el otro lado de la pradera, un atasco de motos en el paso a nivel, un entierro con coronas, Navidad en la catedral, cinco bánh mì en el aeropuerto y un conductor de Grab que no era de Grab."
+tarjeta: fotos/107.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
 alojamiento: "Full Moon Apartments"
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 21032
+  # pie: GPX de OsmAnd · coche: 4 Grab (recibos: 2,58 + 2,49 + 27,34 + 28,36 km) · avión: Hanói–Da Nang en línea recta
+  km: {pie: 16.0, bici: 0, coche: 60.8, bus: 0, barco: 0, tren: 0, avion: 628}
+  contadores: {pho: 0, banh_mi: 5, seven_eleven: 0, alojamientos: 1, grab: 4, centros_comerciales: 0, cafes: 6, matchas: 2}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "07:18", "pie": "Hugo en la calle Hàng Gà, primera foto del día", "x": 56.1, "y": 18.6, "pin": "1–12", "lat": 21.037888, "lon": 105.846129}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "07:22", "vertical": true, "pie": "Un Mercedes Clase G amarillo mate aparcado en la acera, como si nada"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "07:32", "vertical": true, "pie": "Callejón con bandera y farol rojo"}
+  - {"n": 4, "archivo": "fotos/04.jpg", "hora": "07:38", "vertical": true, "pie": "Primera parada, a las 7:38: un café callejero con Hugo"}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "07:38", "vertical": true, "pie": "Hugo, removiendo su café con la cámara colgada del cuello"}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "07:45", "vertical": true, "pie": "Gallinas apretadas en una jaula, en plena acera, con una báscula y un ladrillo por tapa"}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "07:45", "vertical": true, "pie": "Pollos recién desplumados en palanganas, sobre la acera"}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "07:46", "pie": "Al lado, en la misma acera, dos personas desplumando y lavando pollos en palanganas"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "07:48", "vertical": true, "pie": "Una calle arbolada casi vacía, con gente sentada en taburetes"}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "07:51", "pie": "Atasco de motos pegado a un autobús verde"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "07:52", "pie": "Un señor haciendo ejercicio en una máquina de gimnasio de calle, con guantes blancos"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "hora": "07:54", "pie": "Gimnasia matinal de señoras en la acera, con una moto pasando borrosa"}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "08:09", "pie": "La iglesia amarilla de Cửa Bắc, ya con su árbol de Navidad", "x": 28.6, "y": 17.2, "pin": "13–23", "lat": 21.03829, "lon": 105.836701}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "08:15", "pie": "Motos esperando el semáforo en Phan Đình Phùng"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "08:22", "vertical": true, "pie": "El mausoleo de Hồ Chí Minh, al fondo de la inmensa explanada de Ba Đình"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "08:23", "pie": "«El presidente Hồ Chí Minh vive para siempre en nuestra causa», dice el cartel gigante"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "08:24", "pie": "«¡Viva la República Socialista de Vietnam!»"}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "08:25", "pie": "Un guardia solitario en la explanada de césped"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "08:31", "pie": "Cambio de guardia, con uniformes blancos, delante del mausoleo"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "08:31", "pie": "Una jardinera con su sombrero cónico cuidando las plantas de la plaza"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "08:33", "pie": "Hugo, con la capucha puesta, frente al mausoleo"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "08:33", "vertical": true, "pie": "Hugo, la bandera y el mausoleo"}
+  - {"n": 23, "archivo": "fotos/23.jpg", "hora": "08:35", "vertical": true, "pie": "La bandera y el mausoleo, tras la valla verde"}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "08:47", "vertical": true, "pie": "La Torre de la Bandera (Cột cờ Hà Nội), de 1812", "x": 37.1, "y": 37.6, "pin": "24", "lat": 21.032369, "lon": 105.839623}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "08:55", "vertical": true, "pie": "Reparadores de motos en la acera y, al fondo, el tren pasando", "x": 52.0, "y": 41.0, "pin": "25–35", "lat": 21.031393, "lon": 105.844751}
+  - {"n": 26, "archivo": "fotos/26.jpg", "hora": "08:56", "pie": "El atasco de motos en el paso a nivel, con turistas ya subidos a las vías"}
+  - {"n": 27, "archivo": "fotos/27.jpg", "hora": "08:59", "pie": "Cuando se abre la barrera, esto parece la guerra"}
+  - {"n": 28, "archivo": "fotos/28.jpg", "hora": "09:00", "vertical": true, "pie": "Hugo andando por las vías, con un repartidor de Grab al fondo"}
+  - {"n": 29, "archivo": "fotos/29.jpg", "hora": "09:01", "vertical": true, "pie": "Hugo posando sobre los raíles"}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "09:03", "pie": "La cesta de una vendedora ambulante: fresas, uvas, pomelo, mango, rambután y anón"}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "09:04", "vertical": true, "pie": "La vendedora de la cesta, con su sombrero de paja, entre las cafeterías de la calle del tren"}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "09:12", "pie": "Señoras haciendo coronas de crisantemos amarillos junto al templo"}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "09:12", "vertical": true, "pie": "Una corona a la entrada de un callejón de Phùng Hưng, entre filas de motos y banderas"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "09:17", "pie": "Yo, en Bát Đàn, de camino al apartamento"}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "10:13", "pie": "Un templo del barrio y un ciclista con sombrero cónico"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "10:54", "vertical": true, "pie": "El egg coffee del Café Chie", "x": 76.4, "y": 35.5, "pin": "36–58", "lat": 21.032992, "lon": 105.853099}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "11:11", "vertical": true, "pie": "Un callejón de comida con farolillos de colores: bún ốc y bún đậu"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "11:12", "vertical": true, "pie": "Estela, posando ante una tienda de farolillos"}
+  - {"n": 39, "archivo": "fotos/39.jpg", "hora": "11:17", "vertical": true, "pie": "Puesto de carne con trozos de cerdo, patas y manitas"}
+  - {"n": 40, "archivo": "fotos/40.jpg", "hora": "11:18", "pie": "Dos carniceras despiezando vaca en su puesto"}
+  - {"n": 41, "archivo": "fotos/41.jpg", "hora": "11:19", "vertical": true, "pie": "Una vendedora ambulante cruza con su bici cargada de verdura"}
+  - {"n": 42, "archivo": "fotos/42.jpg", "hora": "11:21", "vertical": true, "pie": "Un plato de gambas debajo de la rueda de una moto: la higiene brilla por su ausencia"}
+  - {"n": 43, "archivo": "fotos/43.jpg", "hora": "11:21", "pie": "La bola roja con pinchos, del tamaño de un aguacate: es un gấc"}
+  - {"n": 44, "archivo": "fotos/44.jpg", "hora": "11:22", "vertical": true, "pie": "Reparto de cerveza (Habeco, Saigon, Tiger) y Coca-Cola en una camioneta"}
+  - {"n": 45, "archivo": "fotos/45.jpg", "hora": "11:23", "pie": "Dos pollos hervidos, con una rosa roja al cuello"}
+  - {"n": 46, "archivo": "fotos/46.jpg", "hora": "11:23", "pie": "Palomas asadas, con su cabecita"}
+  - {"n": 47, "archivo": "fotos/47.jpg", "hora": "11:27", "vertical": true, "pie": "Una señora fumando en el balcón de un bar"}
+  - {"n": 48, "archivo": "fotos/48.jpg", "hora": "11:28", "vertical": true, "pie": "Las motos aparcadas ocupan la acera entera"}
+  - {"n": 49, "archivo": "fotos/49.jpg", "hora": "11:29", "vertical": true, "pie": "Una vespa turquesa junto a un escaparate de perlas"}
+  - {"n": 50, "archivo": "fotos/50.jpg", "hora": "11:34", "vertical": true, "pie": "Manitas de cerdo cocidas, en pirámide"}
+  - {"n": 51, "archivo": "fotos/51.jpg", "hora": "11:38", "pie": "Floristería Kim Anh, en la calle Cầu Gỗ: orquídeas de todos los colores"}
+  - {"n": 52, "archivo": "fotos/52.jpg", "hora": "11:39", "vertical": true, "pie": "Una florista ajustando una corona"}
+  - {"n": 53, "archivo": "fotos/53.jpg", "hora": "11:41", "vertical": true, "pie": "Un fotomatón en plena calle Cầu Gỗ"}
+  - {"n": 54, "archivo": "fotos/54.jpg", "hora": "11:42", "vertical": true, "pie": "Moto con dos neumáticos enormes de pasajeros, delante de un autobús rojo"}
+  - {"n": 55, "archivo": "fotos/55.jpg", "hora": "11:42", "vertical": true, "pie": "Una señora empuja su bici cargada de cartones"}
+  - {"n": 56, "archivo": "fotos/56.jpg", "hora": "11:43", "vertical": true, "pie": "Hugo, apoyado en un poste de la calle de las floristerías"}
+  - {"n": 57, "archivo": "fotos/57.jpg", "hora": "11:43", "vertical": true, "pie": "Hugo, de cerca"}
+  - {"n": 58, "archivo": "fotos/58.jpg", "hora": "11:45", "vertical": true, "pie": "Irene, en el mismo poste"}
+  - {"n": 59, "archivo": "fotos/59.jpg", "hora": "12:03", "vertical": true, "pie": "La puerta exterior del Templo de la Literatura", "x": 26.1, "y": 49.0, "pin": "59–84", "lat": 21.029071, "lon": 105.835829}
+  - {"n": 60, "archivo": "fotos/60.jpg", "hora": "12:03", "pie": "Farolillos verdes en el jardín del templo"}
+  - {"n": 61, "archivo": "fotos/61.jpg", "hora": "12:04", "vertical": true, "pie": "Cổng Văn Miếu, la puerta de la «Casa de la Literatura»"}
+  - {"n": 62, "archivo": "fotos/62.jpg", "hora": "12:07", "vertical": true, "pie": "Irene ante uno de los arcos del templo"}
+  - {"n": 63, "archivo": "fotos/63.jpg", "hora": "12:09", "pie": "Una joven con áo dài verde y abanico posa para su sesión de fotos"}
+  - {"n": 64, "archivo": "fotos/64.jpg", "hora": "12:13", "vertical": true, "pie": "Pabellón de columnas rojas con farolillos pequeños"}
+  - {"n": 65, "archivo": "fotos/65.jpg", "hora": "12:15", "pie": "Tejados con dragones"}
+  - {"n": 66, "archivo": "fotos/66.jpg", "hora": "12:16", "vertical": true, "pie": "Estela ante Khuê Văn Các, el pabellón del emblema del templo"}
+  - {"n": 67, "archivo": "fotos/67.jpg", "hora": "12:18", "pie": "El estanque Thiên Quang y los pabellones de las estelas, con flores rojas y amarillas"}
+  - {"n": 68, "archivo": "fotos/68.jpg", "hora": "12:32", "vertical": true, "pie": "Un calígrafo trazando caracteres con pincel; en la mesa, la tabla con su significado"}
+  - {"n": 69, "archivo": "fotos/69.jpg", "hora": "12:34", "pie": "Estela encendiendo incienso en un incensario con dragones"}
+  - {"n": 70, "archivo": "fotos/70.jpg", "hora": "12:39", "vertical": true, "pie": "Un bonsái en el estanque, visto por una ventana roja"}
+  - {"n": 71, "archivo": "fotos/71.jpg", "hora": "12:40", "vertical": true, "pie": "Contraventanas de madera roja laqueada"}
+  - {"n": 72, "archivo": "fotos/72.jpg", "hora": "12:40", "pie": "Hugo, de perfil, junto a las puertas rojas"}
+  - {"n": 73, "archivo": "fotos/73.jpg", "hora": "12:41", "pie": "Estatuas de sabios entre gladiolos y pomelos de ofrenda"}
+  - {"n": 74, "archivo": "fotos/74.jpg", "hora": "12:43", "vertical": true, "pie": "Un sabio barbudo, de piedra, entre gladiolos"}
+  - {"n": 75, "archivo": "fotos/75.jpg", "hora": "12:48", "vertical": true, "pie": "Irene y Hugo, de espaldas, ante el incensario"}
+  - {"n": 76, "archivo": "fotos/76.jpg", "hora": "12:48", "pie": "Irene, tras el incensario de los dragones"}
+  - {"n": 77, "archivo": "fotos/77.jpg", "hora": "12:50", "vertical": true, "pie": "Yo, apoyado en una columna con un pájaro y flores en relieve"}
+  - {"n": 78, "archivo": "fotos/78.jpg", "hora": "12:50", "vertical": true, "pie": "Una pagodita de cerámica con billetes enrollados sobre una tortuga"}
+  - {"n": 79, "archivo": "fotos/79.jpg", "hora": "12:54", "pie": "La sala principal del templo, con carteles rojos y gente entrando"}
+  - {"n": 80, "archivo": "fotos/80.jpg", "hora": "12:55", "vertical": true, "pie": "Un baniano gigante con raíces aéreas en el patio del templo"}
+  - {"n": 81, "archivo": "fotos/81.jpg", "hora": "13:01", "vertical": true, "pie": "Las tejas de cerámica del tejado del templo, con monedas encajadas entre ellas"}
+  - {"n": 82, "archivo": "fotos/82.jpg", "hora": "13:02", "vertical": true, "pie": "Irene, mirando los tejados del templo desde un balcón"}
+  - {"n": 83, "archivo": "fotos/83.jpg", "hora": "13:52", "vertical": true, "pie": "Una Bia Hà Nội bien espumosa, a mediodía"}
+  - {"n": 84, "archivo": "fotos/84.jpg", "hora": "13:58", "pie": "La comida: fideos amarillos con salsa, pollo frito, fideos salteados con ternera y té helado"}
+  - {"n": 85, "archivo": "fotos/85.jpg", "hora": "14:53", "pie": "El mausoleo de Hồ Chí Minh, por la tarde y ya sin vallas", "x": 22.8, "y": 23.9, "pin": "85–100", "lat": 21.03635, "lon": 105.834722}
+  - {"n": 86, "archivo": "fotos/86.jpg", "hora": "14:54", "vertical": true, "pie": "Monjes budistas de naranja haciéndose fotos con el móvil"}
+  - {"n": 87, "archivo": "fotos/87.jpg", "hora": "14:55", "vertical": true, "pie": "Un monje con gorro amarillo"}
+  - {"n": 88, "archivo": "fotos/88.jpg", "hora": "14:58", "vertical": true, "pie": "Tres guardias de blanco marchando"}
+  - {"n": 89, "archivo": "fotos/89.jpg", "hora": "14:59", "vertical": true, "pie": "Dos guardias de honor, inmóviles, delante del mausoleo"}
+  - {"n": 90, "archivo": "fotos/90.jpg", "hora": "14:59", "pie": "Guardias ante la puerta de madera del mausoleo"}
+  - {"n": 91, "archivo": "fotos/91.jpg", "hora": "15:03", "vertical": true, "pie": "Un grupo de monjes, de espaldas, con la Asamblea Nacional al fondo"}
+  - {"n": 92, "archivo": "fotos/92.jpg", "hora": "15:04", "pie": "Jardineras con sombrero cónico cuidando begonias rojas y bonsáis"}
+  - {"n": 93, "archivo": "fotos/93.jpg", "hora": "15:05", "pie": "Una esquina del mausoleo"}
+  - {"n": 94, "archivo": "fotos/94.jpg", "hora": "15:07", "vertical": true, "pie": "Un monje con gorro amarillo y gafas"}
+  - {"n": 95, "archivo": "fotos/95.jpg", "hora": "15:10", "pie": "Monjes caminando por la plaza"}
+  - {"n": 96, "archivo": "fotos/96.jpg", "hora": "15:10", "pie": "Un guardia, de espaldas, ante la valla roja"}
+  - {"n": 97, "archivo": "fotos/97.jpg", "hora": "15:15", "pie": "Nenúfares rosas en el estanque de la pagoda del Pilar Único"}
+  - {"n": 98, "archivo": "fotos/98.jpg", "hora": "15:16", "vertical": true, "pie": "El estanque junto a la pagoda, con banderines budistas"}
+  - {"n": 99, "archivo": "fotos/99.jpg", "hora": "15:25", "pie": "Hugo en la pagoda del Pilar Único, con orquídeas rosas y su lata de Monster"}
+  - {"n": 100, "archivo": "fotos/100.jpg", "hora": "15:26", "vertical": true, "pie": "Hugo, entre banderines, en lo alto de la pagoda"}
+  - {"n": 101, "archivo": "fotos/101.jpg", "hora": "15:57", "pie": "Señoras vestidas de Navidad (cuernos de reno, capas rojas) haciendo corazones con las manos", "x": 65.2, "y": 49.4, "pin": "101–111", "lat": 21.028955, "lon": 105.849253}
+  - {"n": 102, "archivo": "fotos/102.jpg", "hora": "15:57", "pie": "La catedral de San José, con su NOEL 2026 y «Đứng lên, bừng sáng lên!» («¡Levántate, resplandece!»)"}
+  - {"n": 103, "archivo": "fotos/103.jpg", "hora": "15:59", "pie": "Unas botas militares de alguien agachado en medio de la plaza"}
+  - {"n": 104, "archivo": "fotos/104.jpg", "hora": "16:00", "pie": "Más señoras navideñas, cantando"}
+  - {"n": 105, "archivo": "fotos/105.jpg", "hora": "16:03", "pie": "Fotógrafos con teleobjetivos en la plaza de la catedral"}
+  - {"n": 106, "archivo": "fotos/106.jpg", "hora": "16:09", "pie": "Irene, haciendo la V delante de la catedral"}
+  - {"n": 107, "archivo": "fotos/107.jpg", "hora": "16:13", "pie": "Irene, feliz, entre Papás Noeles"}
+  - {"n": 108, "archivo": "fotos/108.jpg", "hora": "16:15", "vertical": true, "pie": "Irene y un señor de esmoquin blanco con orejas de Minnie: la plaza más random del mundo"}
+  - {"n": 109, "archivo": "fotos/109.jpg", "hora": "16:31", "vertical": true, "pie": "La plaza de la catedral, desde la cafetería del primer piso"}
+  - {"n": 110, "archivo": "fotos/110.jpg", "hora": "16:35", "vertical": true, "pie": "Cuernos de reno, abrigo rojo y un sombrero cónico con la bandera: Navidad a la vietnamita"}
+  - {"n": 111, "archivo": "fotos/111.jpg", "hora": "16:40", "vertical": true, "pie": "Matcha latte con vistas a la plaza"}
+  - {"n": 112, "archivo": "fotos/112.jpg", "hora": "18:42", "vertical": true, "pie": "El panel de salidas de la T1: el VJ513 a Da Nang, ya retrasado hasta las 20:40", "x": 23.4, "y": 77.9, "pin": "112–116", "lat": 21.213643, "lon": 105.803453}
+  - {"n": 113, "archivo": "fotos/113.jpg", "hora": "19:15", "vertical": true, "pie": "Irene, atacando su bánh mì"}
+  - {"n": 114, "archivo": "fotos/114.jpg", "hora": "20:20", "vertical": true, "pie": "Irene, en el sillón de masaje del aeropuerto"}
+  - {"n": 115, "archivo": "fotos/115.jpg", "hora": "20:37", "vertical": true, "pie": "Irene, con el poni con alas que le salió en el Kinder Joy"}
+  - {"n": 116, "archivo": "fotos/116.jpg", "hora": "21:45", "vertical": true, "pie": "El ala del VietJet sobre las luces de Hanói, recién despegados"}
+
+cuerpo:
+  - texto: |
+      Lunes 21: último día en Hanói y día de traslado a Hội An. Hugo y yo nos levantamos a las siete y, mientras Estela e Irene seguían durmiendo, nos fuimos a patear un rato con la cámara en la mano. Lo primero que vimos, en la calle Hàng Gà: un coche recibiendo su ducha de espuma en plena calle y un Mercedes Clase G amarillo mate aparcado en la acera. Lo normal.
+  - fotos: [1, 2, 3]
+  - texto: |
+      A las 7:38 hicimos la primera parada: un café en una terraza callejera, con taburete bajo y mesa de bandeja.
+  - fotos: [4, 5]
+  - texto: |
+      Un poco más allá, la parte menos amable del barrio: gallinas amontonadas en una jaula, en plena acera, con una báscula al lado, y, justo al lado, dos personas desplumando y lavando pollos en palanganas. Las gallinas de la jaula lo veían todo. No es una escena para todos los estómagos, pero es lo que hay: aquí el mercado ocupa la acera y la vida pasa por la calle.
+  - fotos: [6, 7, 8]
+  - texto: |
+      Seguimos andando hacia el oeste. Una calle arbolada casi vacía, un atasco de motos pegado a un autobús verde, un señor haciendo ejercicio con guantes blancos en una máquina de gimnasio de calle y, en Quán Thánh, señoras con su gimnasia de las ocho de la mañana. Este país madruga.
+  - fotos: [9, 10]
+  - fotos: [11, 12]
+  - texto: |
+      A las 8:09 pasamos por la iglesia amarilla de Cửa Bắc, que ya tiene su árbol de Navidad montado, y en Phan Đình Phùng nos paramos a ver cómo las motos esperaban el semáforo, todas con el morro por delante, listas para salir como en una parrilla de salida.
+  - fotos: [13, 14]
+  - texto: |
+      Llegamos a la explanada de Ba Đình a las 8:22, pero al mausoleo de Hồ Chí Minh no se podía acceder: lo vimos desde el otro lado de la pradera, con sus carteles gigantes y los guardias de blanco. (Por lo que hemos leído, el interior solo abre por las mañanas y ni los lunes ni los viernes). Hubo cambio de guardia, una jardinera con sombrero cónico cuidando las plantas y varias fotos de Hugo con el mausoleo detrás.
+  - fotos: [15]
+  - fotos: [16, 17]
+  - fotos: [18, 19]
+  - fotos: [20, 21]
+  - fotos: [22, 23]
+  - texto: |
+      Desde allí seguimos hasta la Torre de la Bandera, de 1812, un resto de la ciudadela de Thăng Long que sigue en pie en medio de la ciudad.
+  - fotos: [24]
+  - texto: |
+      Camino del apartamento pasamos por las vías del tren, a la altura de Cộng Cà Phê. Vimos pasar el tren y, justo después, el atasco de motos que se forma delante de la barrera: cuando se abre el paso a nivel, aquello parece la guerra. Cientos de motos a la vez, pitando, esquivándose y, entre ellas, los turistas con el móvil en la mano. Luego nos metimos por las propias vías y Hugo se hizo su sesión de fotos sobre los raíles.
+  - fotos: [25, 26]
+  - fotos: [27]
+  - fotos: [28, 29]
+  - fotos: [30, 31]
+  - texto: |
+      Volvimos andando por las vías hasta la zona donde hicimos ayer la videollamada, cruzamos la calle y nos topamos con un entierro. Salían de un templo en procesión; subieron el féretro a un autobús y, detrás, los familiares, vestidos con una especie de gorros blancos. El autobús iba lleno de coronas de flores que fabrican allí mismo, en las tiendas que hay a ambos lados del templo. Se ven señoras haciendo coronas de crisantemos amarillos en cuanto asomas la cabeza.
+  - fotos: [32, 33]
+  - fotos: [34, 35]
+  - texto: |
+      A las nueve y pico volvimos al apartamento, y hacia las once ya estábamos los cuatro en el **Café Chie**, cerca del mercado, con unos cafés buenísimos. Yo me pedí un latte y un egg coffee. Tercer café del día, tercer café de la mañana, y eran las once.
+  - fotos: [36]
+  - texto: |
+      Después del café nos metimos en las callejuelas del mercado de al lado, un buen sitio para entender la manera de comprar de aquí: farolillos, carne, vendedoras ambulantes con la bici cargada y puestos de todo lo que se pueda comer. Entre otras cosas, vimos: un puesto con manitas de cerdo en pirámide, una camioneta de cerveza, dos pollos hervidos con una rosa roja al cuello (suelen ser para los altares), palomas asadas con su cabecita… y, debajo de la rueda de una moto, un plato de gambas. En algunos sitios la higiene brilla por su ausencia.
+  - fotos: [37, 38]
+  - fotos: [39, 40]
+  - fotos: [41]
+  - fotos: [42]
+  - texto: |
+      Nos dejó intrigados una bola roja con pinchos, del tamaño de un aguacate. Tras investigar, es un **gấc**, una fruta espinosa cuya pulpa roja intensa sirve para teñir de rojo el arroz glutinoso (xôi gấc) en las fiestas.
+  - fotos: [43]
+  - fotos: [44, 45]
+  - fotos: [46, 47]
+  - fotos: [48, 49]
+  - fotos: [50]
+  - texto: |
+      Un poco más abajo, la calle Cầu Gỗ, que huele más a flores que a mercado: floristerías con orquídeas de todos los colores, floristas ajustando coronas y un fotomatón. Hugo e Irene posaron, cada uno a su turno, apoyados en un poste.
+  - fotos: [51]
+  - fotos: [52, 53]
+  - fotos: [54, 55]
+  - fotos: [56, 57, 58]
+  - texto: |
+      A las 11:46 cogimos un Grab desde Cầu Gỗ 34 hasta el **Templo de la Literatura**: 2,58 km en 14 minutos por 36.400 dongs, algo más de un euro.
+  - texto: |
+      El Templo de la Literatura (Văn Miếu) es de 1070 y dentro estuvo la primera universidad del país, en 1076. Se nota que es un sitio con solera: puertas rojas, estanques, estatuas de sabios con gladiolos delante, estelas de piedra sobre tortugas… y muchísima gente de todo tipo posando: una chica con áo dài verde y abanico, parejas, grupos de excursión. Estela encendió incienso en un incensario con dragones y yo me apoyé en una columna con pajaritos a hacer como que entendía de arquitectura.
+  - fotos: [59, 60]
+  - fotos: [61, 62]
+  - fotos: [63, 64]
+  - fotos: [65, 66]
+  - fotos: [67, 68]
+  - fotos: [69, 70]
+  - fotos: [71, 72]
+  - fotos: [73, 74]
+  - fotos: [75, 76]
+  - fotos: [77, 78]
+  - fotos: [79, 80]
+  - fotos: [81, 82]
+  - texto: |
+      Comimos cerca del templo: fideos amarillos con salsa, pollo frito, fideos salteados con ternera, té helado y una Bia Hà Nội.
+  - fotos: [83, 84]
+  - texto: |
+      Por la tarde volvimos al mausoleo, esta vez los cuatro, y sí pudimos acercarnos más al edificio: guardias de blanco inmóviles, otros marchando, monjes de naranja haciéndose fotos con el móvil y jardineras mimando bonsáis y begonias. Y de ahí, a la **pagoda del Pilar Único** (Chùa Một Cột), del año 1049, que parece una flor de loto saliendo del agua. Hugo subió a hacerse la foto con las orquídeas y su Monster.
+  - fotos: [85]
+  - fotos: [86, 87]
+  - fotos: [88, 89]
+  - fotos: [90, 91]
+  - fotos: [92, 93]
+  - fotos: [94, 95]
+  - fotos: [96]
+  - fotos: [97, 98]
+  - fotos: [99, 100]
+  - texto: |
+      A las 15:37 cogimos un Grab desde un cajero de MBBank en Lê Hồng Phong (no sacamos nada) hasta la **catedral de San José**: 2,49 km en 17 minutos por 48.880 dongs, unos 1,6 €.
+  - texto: |
+      La plaza de la catedral es muuuy random. Hay un árbol de Navidad gigante, un portal de Belén, una pandilla de señoras vestidas de Papá Noel y de reno haciendo corazones con las manos, fotógrafos con teleobjetivos, un señor de esmoquin blanco y orejas de Minnie que se abrazó a Irene y hasta un soldado, o alguien disfrazado de soldado, agachado en medio de todo. Nos lo pasamos en grande. Después subimos a una cafetería del primer piso, con vistas a la plaza: dos matchas y un café más.
+  - fotos: [101, 102]
+  - fotos: [103, 104]
+  - fotos: [105]
+  - fotos: [106, 107]
+  - fotos: [108]
+  - fotos: [109, 110]
+  - fotos: [111]
+  - texto: |
+      A las 17:46 recogimos las maletas del hotel y cogimos un Grab hasta el aeropuerto de Nội Bài: 27,3 km, 52 minutos y 332.800 dongs, unos 11 €, en un coche eléctrico de seis plazas. El vuelo, el VJ513 de VietJet, se había retrasado de las 18:30 a las 20:40, así que tuvimos tiempo de sobra.
+  - fotos: [112]
+  - texto: |
+      Cenamos en el food court de la T1, en An Kitchen: cuatro bánh mì (dos de ellos «tradicional») y, como me supo a poco, uno más para mí. En total, 415.000 dongs, unos 14 €.
+  - fotos: [113]
+  - texto: |
+      Luego, a esperar. Cambiaron la puerta de embarque, de la 6 a la 11, y en la cola de la 11 un señor con un anillo de oro se coló. A Irene eso no le gustó nada y se las vio con él. Mientras tanto, probó el sillón de masaje del aeropuerto y buscó un huevo Kinder Joy, hasta que le tocó el poni con alas.
+  - fotos: [114, 115]
+  - texto: |
+      Al final despegamos hacia las 21:40, otra hora más de retraso, y aterrizamos en Da Nang sobre las 23:00: 628 km en línea recta.
+  - fotos: [116]
+  - texto: |
+      En el aeropuerto de Da Nang, un señor se nos acercó ofreciéndose a llevarnos en un coche de seis plazas por 440.000 dongs, en efectivo. Nosotros queríamos pagar con tarjeta a través de la aplicación de Grab, así que le dijimos que no y pedimos un Grab de verdad. Nos salió por 406.640 dongs, unos 13,6 € (28,4 km, 33 minutos y un coche eléctrico de seis plazas, con la tasa de aeropuerto incluida), y a las 23:54 estábamos en el **Full Moon Apartments**, en Hội An. A dormir, que mañana empieza Hội An.

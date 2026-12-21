@@ -183,3 +183,8 @@ a:hover{color:var(--acento-hover)}
 .tabla th:not(:first-child),.tabla td:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
 .tabla tr:last-child td{border-bottom:0}
 @media (max-width:600px){.barra{grid-template-columns:92px 1fr 72px;font-size:14px}}
+
+/* Pines de grupo más pequeños en el móvil (mapas con muchos grupos) */
+@media (max-width:600px){
+  .pin.pin--grupo{height:23px;font-size:11px;padding:0 7px;border-radius:12px}
+}
