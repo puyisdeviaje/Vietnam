@@ -1,14 +1,205 @@
-# Día 4 · 22 dic · Clase de cocina y festival
+# Día 4 · 22 dic · Hội An · Mercado, clase de cocina y farolillos
 dia: 4
 fecha: 2026-12-22
 lugar: Hội An
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "Mercado, cocina y farolillos"
+publicado: true
+extracto: "Compra en el mercado central con Lynn, una clase de cocina vietnamita en su escuela Golden Lotus y, por la noche, la fiesta de los farolillos con el río desbordado."
+tarjeta: fotos/44.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
+alojamiento: "Full Moon Apartments"
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 16600
+  # pie: GPX de OsmAnd, solo de 17:55 a 22:30 (por la mañana no hubo GPS)
+  km: {pie: 6.0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
+  contadores: {pho: 4, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0, centros_comerciales: 0, cafes: 2, matchas: 0}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "08:19", "pie": "Un puente con banderas rojas sobre el río y una barca de turistas amarrada", "x": 73.7, "y": 42.8, "pin": "1–4", "lat": 15.8776, "lon": 108.3399}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "08:21", "pie": "Una calle arbolada y casi vacía, con buganvillas y banderines"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "08:21", "vertical": true, "pie": "Dos perros durmiendo en la acera, bajo los farolillos de colores"}
+  - {"n": 4, "archivo": "fotos/04.jpg", "hora": "08:23", "pie": "Otra barca con farolillos y, detrás, las casas amarillas de la orilla"}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "09:46", "pie": "Estela, Irene, Hugo y Lynn, con sombrero cónico y cestas de colores", "x": 59.5, "y": 44.3, "pin": "5–7", "lat": 15.8773, "lon": 108.335}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "10:02", "vertical": true, "pie": "Estela, también con sombrero cónico, entre farolillos y buganvillas"}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "10:04", "vertical": true, "pie": "Hugo, con sombrero y cesta de colores, delante de una tienda de farolillos"}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "10:14", "vertical": true, "pie": "Estela, Hugo e Irene, de compras con sus cestas", "x": 42.6, "y": 43.3, "pin": "8–36", "lat": 15.8775, "lon": 108.3292}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "10:15", "pie": "Hugo, sonriendo bajo el sombrero"}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "10:15", "vertical": true, "pie": "Irene, agachada, mirando un puesto de frutas y verduras"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "10:15", "pie": "Estela, sonriente, con sombrero y gafas de sol"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "hora": "10:16", "pie": "Lynn y una vendedora, embolsando hierbas"}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "10:17", "pie": "Un puesto de guindillas"}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "10:18", "pie": "Jengibre y papaya"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "10:19", "vertical": true, "pie": "Una vendedora con chaqueta roja, entre montones de hierbas"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "10:21", "vertical": true, "pie": "Irene, riéndose, con su cesta"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "10:23", "pie": "Un callejón del mercado, con un puesto de comida"}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "10:24", "vertical": true, "pie": "Estela, con su sombrero, en el mercado"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "10:27", "pie": "Un puesto de carne, con cerdo sobre la mesa"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "10:27", "pie": "El interior del mercado cubierto, con paredes amarillas y banderas"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "10:29", "pie": "Hugo y Lynn, comprando ternera"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "10:29", "pie": "Hugo y Lynn, pagando en un puesto de ultramarinos"}
+  - {"n": 23, "archivo": "fotos/23.jpg", "hora": "10:31", "pie": "Una señora mayor con sus hierbas"}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "10:39", "pie": "La nave del pescado fresco"}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "10:40", "pie": "Irene, mirando a cámara, con Estela y Lynn en el puesto de los pollos"}
+  - {"n": 26, "archivo": "fotos/26.jpg", "hora": "10:41", "pie": "Un puesto de pescado"}
+  - {"n": 27, "archivo": "fotos/27.jpg", "hora": "10:42", "pie": "Estela, Hugo e Irene, sonriendo a cámara"}
+  - {"n": 28, "archivo": "fotos/28.jpg", "hora": "10:45", "pie": "Una señora con su perro, en moto"}
+  - {"n": 29, "archivo": "fotos/29.jpg", "hora": "10:46", "vertical": true, "pie": "Una calle del mercado, con vendedoras"}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "10:48", "pie": "Los cuatro, con sombrero y cestas de colores, en una calle del mercado"}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "10:50", "pie": "Lynn comprando fruta, en un puesto de anonas, pitayas, sandías y naranjas"}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "10:51", "vertical": true, "pie": "Un puesto de fruta"}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "10:51", "pie": "Estela, sonriendo"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "11:01", "pie": "Irene, con su batido de plátano, y yo, en una cafetería turquesa"}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "11:07", "vertical": true, "pie": "Hugo, con su café de coco"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "11:07", "vertical": true, "pie": "Estela, con su zumo de mango y el móvil"}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "11:45", "pie": "La cocina de Golden Lotus, todavía vacía", "x": 81.9, "y": 71.6, "pin": "37–50", "lat": 15.899645, "lon": 108.358154}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "11:50", "pie": "Irene y Hugo, cocinando en los pucheros"}
+  - {"n": 39, "archivo": "fotos/39.jpg", "hora": "11:50", "pie": "Irene, Hugo, Estela y Lynn, junto a los fogones"}
+  - {"n": 40, "archivo": "fotos/40.jpg", "hora": "12:10", "pie": "Irene y Hugo, picando, con Lynn riéndose al fondo"}
+  - {"n": 41, "archivo": "fotos/41.jpg", "pie": "Los cuatro, delantal puesto, preparando los ingredientes en la escuela de cocina"}
+  - {"n": 42, "archivo": "fotos/42.jpg", "hora": "12:21", "pie": "La clase, alrededor de los cuencos"}
+  - {"n": 43, "archivo": "fotos/43.jpg", "pie": "Estela, Hugo e Irene, cada uno en sus fogones"}
+  - {"n": 44, "archivo": "fotos/44.jpg", "pie": "Hugo, Estela, Irene y yo, con los rollitos recién hechos"}
+  - {"n": 45, "archivo": "fotos/45.jpg", "vertical": true, "pie": "A la mesa, con los rollitos y la ensalada de papaya"}
+  - {"n": 46, "archivo": "fotos/46.jpg", "hora": "13:38", "pie": "Estela, cocinando con los palillos largos"}
+  - {"n": 47, "archivo": "fotos/47.jpg", "hora": "13:38", "pie": "Estela, sonriendo, con su delantal"}
+  - {"n": 48, "archivo": "fotos/48.jpg", "hora": "13:38", "vertical": true, "pie": "Hugo, emplatando"}
+  - {"n": 49, "archivo": "fotos/49.jpg", "hora": "13:39", "vertical": true, "pie": "Hugo, con su plato de berenjenas"}
+  - {"n": 50, "archivo": "fotos/50.jpg", "hora": "14:08", "pie": "El postre: maracuyás"}
+  - {"n": 51, "archivo": "fotos/51.jpg", "hora": "18:13", "vertical": true, "pie": "Hugo e Irene, por el trozo de acera que aún no estaba bajo el agua, con el agua ya por la calle", "x": 58.0, "y": 53.1, "pin": "51–52", "lat": 15.876431, "lon": 108.334511}
+  - {"n": 52, "archivo": "fotos/52.jpg", "hora": "18:15", "vertical": true, "pie": "Irene y Estela, por la acera junto al agua"}
+  - {"n": 53, "archivo": "fotos/53.jpg", "hora": "18:19", "vertical": true, "pie": "Ladrillos puestos sobre el agua para cruzar saltando", "x": 53.0, "y": 44.3, "pin": "53–54", "lat": 15.876344, "lon": 108.332778}
+  - {"n": 54, "archivo": "fotos/54.jpg", "hora": "18:23", "pie": "Hội An de noche, con farolillos y puestos en la calle"}
+  - {"n": 55, "archivo": "fotos/55.jpg", "hora": "18:25", "pie": "Un puesto de brochetas de marisco a la brasa", "x": 46.0, "y": 49.2, "pin": "55–59", "lat": 15.876283, "lon": 108.330394}
+  - {"n": 56, "archivo": "fotos/56.jpg", "hora": "18:29", "pie": "El muelle del río, inundado, con las barcas de turistas amarradas y gente caminando entre los puestos"}
+  - {"n": 57, "archivo": "fotos/57.jpg", "hora": "18:33", "pie": "Estela le ata a Irene un pañuelo de seda, en una tienda"}
+  - {"n": 58, "archivo": "fotos/58.jpg", "hora": "18:39", "pie": "Irene, Hugo y Estela, en un puesto de plátano frito"}
+  - {"n": 59, "archivo": "fotos/59.jpg", "hora": "18:41", "vertical": true, "pie": "Un farolillo rojo gigante y banderas, en una calle del centro"}
+  - {"n": 60, "archivo": "fotos/60.jpg", "hora": "18:48", "pie": "Una ristra de farolillos rojos sobre una casa antigua", "x": 42.4, "y": 57.3, "pin": "60–64", "lat": 15.87651, "lon": 108.329137}
+  - {"n": 61, "archivo": "fotos/61.jpg", "hora": "18:49", "pie": "Farolillos de seda colgando de los árboles"}
+  - {"n": 62, "archivo": "fotos/62.jpg", "hora": "18:50", "pie": "Una pared de farolillos de seda con dibujos, en una tienda"}
+  - {"n": 63, "archivo": "fotos/63.jpg", "hora": "18:51", "vertical": true, "pie": "La fachada de un restaurante, con farolillos y un «Merry Christmas»"}
+  - {"n": 64, "archivo": "fotos/64.jpg", "hora": "18:56", "vertical": true, "pie": "Una columna de farolillos de seda con forma de globo"}
+  - {"n": 65, "archivo": "fotos/65.jpg", "hora": "19:05", "pie": "Un pabellón de bài chòi, con cantantes y público", "x": 35.4, "y": 47.1, "pin": "65–74", "lat": 15.876706, "lon": 108.326729}
+  - {"n": 66, "archivo": "fotos/66.jpg", "hora": "19:08", "pie": "El río, con las columnas de luz verde y las barcas con farolillos"}
+  - {"n": 67, "archivo": "fotos/67.jpg", "hora": "19:09", "pie": "Dos farolillos flotantes"}
+  - {"n": 68, "archivo": "fotos/68.jpg", "hora": "19:10", "vertical": true, "pie": "Un barquero a contraluz, entre columnas de luz verde"}
+  - {"n": 69, "archivo": "fotos/69.jpg", "hora": "19:11", "pie": "Barcas en el río y restaurantes iluminados en la orilla"}
+  - {"n": 70, "archivo": "fotos/70.jpg", "hora": "19:15", "pie": "El puente sobre el río, con pilares de luz amarilla y vendedores de farolillos flotantes"}
+  - {"n": 71, "archivo": "fotos/71.jpg", "hora": "19:18", "vertical": true, "pie": "La puerta de una tienda de artesanía, cubierta de helechos"}
+  - {"n": 72, "archivo": "fotos/72.jpg", "hora": "19:20", "vertical": true, "pie": "Estela, sentada entre carretes de hilo, en la puerta de los helechos"}
+  - {"n": 73, "archivo": "fotos/73.jpg", "hora": "19:21", "pie": "El portal del salón de la comunidad cantonesa (Quảng Triệu), con farolillos rojos"}
+  - {"n": 74, "archivo": "fotos/74.jpg", "hora": "19:25", "vertical": true, "pie": "Irene, de espaldas, frente a una pared amarilla"}
+  - {"n": 75, "archivo": "fotos/75.jpg", "hora": "19:28", "vertical": true, "pie": "Un canal con el puente cubierto japonés al fondo y una terraza iluminada", "x": 33.3, "y": 41.8, "pin": "75–81", "lat": 15.877818, "lon": 108.326028}
+  - {"n": 76, "archivo": "fotos/76.jpg", "hora": "19:29", "pie": "Un canal con terrazas y farolillos, reflejados en el agua"}
+  - {"n": 77, "archivo": "fotos/77.jpg", "hora": "19:29", "vertical": true, "pie": "Irene, alcanzando pañuelos en una tienda"}
+  - {"n": 78, "archivo": "fotos/78.jpg", "hora": "19:29", "pie": "Irene, sacando la lengua y haciendo el rock, en la tienda de pañuelos"}
+  - {"n": 79, "archivo": "fotos/79.jpg", "hora": "19:34", "pie": "Hugo e Irene, subidos a una farola junto al canal"}
+  - {"n": 80, "archivo": "fotos/80.jpg", "hora": "19:40", "vertical": true, "pie": "Irene, apoyada en una farola junto al canal"}
+  - {"n": 81, "archivo": "fotos/81.jpg", "hora": "19:41", "pie": "Las casas iluminadas, reflejadas en el canal"}
+  - {"n": 82, "archivo": "fotos/82.jpg", "hora": "19:49", "pie": "Árboles con farolillos de seda", "x": 28.7, "y": 36.8, "pin": "82–86", "lat": 15.877893, "lon": 108.324429}
+  - {"n": 83, "archivo": "fotos/83.jpg", "hora": "19:52", "pie": "Hugo, Estela e Irene, abrazados dentro de un marco de farolillos de papel, con un barco japonés detrás"}
+  - {"n": 84, "archivo": "fotos/84.jpg", "hora": "20:01", "pie": "Un portal amarillo con farolillos, una bici azul y las raíces de un baniano"}
+  - {"n": 85, "archivo": "fotos/85.jpg", "hora": "20:03", "pie": "Farolillos de papel redondos, de colores"}
+  - {"n": 86, "archivo": "fotos/86.jpg", "hora": "20:05", "vertical": true, "pie": "Estela, Hugo e Irene, alejándose por un callejón estrecho"}
+  - {"n": 87, "archivo": "fotos/87.jpg", "hora": "20:15", "pie": "La casa de la cultura japonesa, con farolillos blancos y músicos", "x": 32.0, "y": 52.2, "pin": "87–94", "lat": 15.876611, "lon": 108.325569}
+  - {"n": 88, "archivo": "fotos/88.jpg", "hora": "21:04", "pie": "Dos muñecos gigantes de farolillos, con sombrero cónico"}
+  - {"n": 89, "archivo": "fotos/89.jpg", "hora": "21:05", "pie": "Estela, con los muñecos de farolillos y el puente japonés al fondo"}
+  - {"n": 90, "archivo": "fotos/90.jpg", "hora": "21:07", "pie": "Barcas llenas de farolillos, apiñadas en el río"}
+  - {"n": 91, "archivo": "fotos/91.jpg", "hora": "21:14", "pie": "Hugo y Estela, abrazados delante de farolillos verdes y amarillos"}
+  - {"n": 92, "archivo": "fotos/92.jpg", "hora": "21:15", "vertical": true, "pie": "Irene, junto a un Mr. Bean de cartón con su cóctel"}
+  - {"n": 93, "archivo": "fotos/93.jpg", "hora": "21:16", "pie": "Hugo y Estela, con los brazos en alto, ante una escultura iluminada"}
+  - {"n": 94, "archivo": "fotos/94.jpg", "hora": "21:18", "pie": "Un baniano con farolillos"}
+  - {"n": 95, "archivo": "fotos/95.jpg", "hora": "21:19", "pie": "Un niño gigante de farolillos, con un pez en las manos", "x": 27.6, "y": 57.9, "pin": "95–98", "lat": 15.876389, "lon": 108.324059}
+  - {"n": 96, "archivo": "fotos/96.jpg", "hora": "21:20", "pie": "Estela, sonriendo entre flores de neón rosa, junto al río"}
+  - {"n": 97, "archivo": "fotos/97.jpg", "hora": "21:21", "pie": "Un calamar gigante de farolillos, entre flores de neón"}
+  - {"n": 98, "archivo": "fotos/98.jpg", "hora": "21:22", "pie": "Irene y Hugo, en una máquina de gimnasio de la calle, junto al río"}
+
+cuerpo:
+  - texto: |
+      Martes 22: mercado, clase de cocina y fiesta de los farolillos en Hội An. Empecé el día yo solo, desayunando en el Song Thanh Riverside Restaurant: un bánh xèo y un café con leche. Por el río y por las calles de alrededor, a esa hora, apenas había nadie: barcas con farolillos amarradas, una calle con buganvillas y dos perros durmiendo en la acera.
+  - fotos: [1, 2]
+  - fotos: [3, 4]
+  - texto: |
+      A media mañana quedamos con Lynn, la profesora de la clase de cocina, y nos fuimos a pasear por el centro con sombrero cónico y cestas de colores, como buenos turistas, entre las tiendas de farolillos.
+  - fotos: [5, 6, 7]
+  - texto: |
+      Del centro fuimos al mercado central de Hội An en coche, organizado por Lynn. Allí empezó la compra de lo que luego íbamos a cocinar: hierbas, jengibre, papaya, guindillas…
+  - fotos: [8, 9, 10]
+  - fotos: [11, 12, 13]
+  - fotos: [14, 15, 16]
+  - fotos: [17, 18]
+  - texto: |
+      Dentro, la parte cubierta del mercado: carne, pollo y pescado. Hugo se fue con Lynn a comprar la ternera.
+  - fotos: [19, 20, 21]
+  - fotos: [22, 23, 24]
+  - texto: |
+      En el puesto de los pollos se montó una sesión de fotos: Estela le tiró un besito a Irene, que no estaba para besos, e Irene puso su mejor mueca. A la tercera salimos todos sonriendo.
+  - fotos: [25, 26, 27]
+  - fotos: [28, 29, 30]
+  - texto: |
+      Lynn compró fruta, en un puesto con más colores que un cuadro.
+  - fotos: [31, 32]
+  - texto: |
+      Compramos dos cosas para llevarnos: un azucarero de madera de canela y una bolsita de granos de café vietnamita. También había café de coco, pero lo dejamos: no fuera a ser que rompiéramos la cafetera.
+  - fotos: [33]
+  - texto: |
+      Había que esperar al último conductor y Lynn nos invitó a algo en una cafetería turquesa: zumo de mango para Estela y para mí, café de coco para Hugo y batido de plátano para Irene.
+  - fotos: [34, 35, 36]
+  - texto: |
+      Llegamos a Golden Lotus, la escuela de cocina de Lynn: una cocina con una isla de fogones y delantales para todos. Cocinamos ensalada de papaya verde con pollo (la nº 2), rollitos frescos de papel de arroz con pollo, bánh xèo (la nº 10), berenjenas pequeñas y largas a la brasa con aceite de cebolleta (la nº 62), ternera en salsa satay (la nº 25) y phở gà (la nº 14): cuatro cuencos de phở, uno por cabeza, que son los de hoy.
+  - fotos: [37]
+  - texto: |
+      Hugo e Irene se pusieron enseguida con los pucheros, y Lynn, riéndose, iba de un lado a otro.
+  - fotos: [38, 39, 40]
+  - fotos: [41, 42]
+  - fotos: [43, 44]
+  - texto: |
+      Se cocina y se come por tandas: los platos iban llegando a la mesa. Estela y yo nos bebimos una cerveza de medio litro.
+  - fotos: [45, 46, 47]
+  - fotos: [48, 49]
+  - texto: |
+      Una de las salsas picaba una barbaridad y, claro, me la comí entera. De postre, maracuyás. Al despedirnos, Lynn nos regaló un par de libros de recetas, unos palillos largos de cocinar y unos ralladores. Y de vuelta al apartamento, una siesta descomunal.
+  - fotos: [50]
+  - texto: |
+      A las 17:55 salimos a pie del apartamento hacia el centro, a la fiesta de los farolillos. El río había crecido y había tramos de calle inundados: la acera por un lado y el agua por el otro.
+  - fotos: [51, 52]
+  - texto: |
+      En un punto no quedaba más remedio que cruzar saltando por unos ladrillos puestos sobre el agua.
+  - fotos: [53]
+  - texto: |
+      Y ya de noche, Hội An: farolillos de seda por todas partes, puestos de comida, olor a marisco a la brasa.
+  - fotos: [54, 55]
+  - texto: |
+      El río había subido y el muelle estaba medio inundado, con las barcas de turistas amarradas pegadas al borde.
+  - fotos: [56]
+  - texto: |
+      Entre tienda y tienda, Estela le anudó un pañuelo de seda a Irene.
+  - fotos: [57, 58]
+  - texto: |
+      Farolillos de todos los tamaños: gigantes y rojos, de seda, con forma de globo, en los árboles, en las tiendas, en las fachadas de los restaurantes.
+  - fotos: [59, 60, 61]
+  - fotos: [62, 63]
+  - fotos: [64, 65]
+  - texto: |
+      Los vendedores, pesadísimos: paseos en barca, farolillos flotantes para echar al río, happy hours en todos los bares. Hay que ir diciendo que no a todo.
+  - fotos: [66, 67]
+  - fotos: [68, 69]
+  - texto: |
+      Estaba todo preparado para una multitud descomunal y, aunque había mucha gente, no llegó a llenarse.
+  - fotos: [70, 71, 72]
+  - fotos: [73, 74, 75]
+  - fotos: [76, 77, 78]
+  - fotos: [79, 80, 81]
+  - fotos: [82, 83, 84]
+  - fotos: [85, 86, 87]
+  - texto: |
+      A las 20:16 paramos a cenar algo ligero: Irene, una hamburguesa y un smoothie de mango; Estela, un chocolate; yo, un pancake de banana, y Hugo, otro smoothie de mango, que fue su cena entera. A las 21:06 volvimos a la calle.
+  - fotos: [88, 89, 90]
+  - fotos: [91, 92, 93]
+  - fotos: [94, 95]
+  - fotos: [96, 97]
+  - texto: |
+      Para rematar el día, Hugo e Irene se pusieron a hacer ejercicio en las máquinas de gimnasio de calle de un parque.
+  - fotos: [98]
+  - texto: |
+      A las 22:30 estábamos de vuelta en el apartamento, con 16.600 pasos en las piernas.
