@@ -112,7 +112,7 @@ cuerpo:
   - {"fotos": [25, 26]}
   - {"texto": "En una esquina de la carretera paramos a tomar algo fresquito: tres cafés y un helado de coco para Irene. La señora nos regaló un té caliente y se hizo una foto con nosotros. Debemos de ser marcianos en esta zona. Igual estamos ya en sus reseñas de Google sin saberlo."}
   - {"fotos": [27, 28]}
-  - {"texto": "Vuelta a la bici, por caminitos de hormigón entre agua y patos, hasta encontrar sitio para comer."}
+  - {"texto": "Vuelta a la bici, por caminitos de hormigón entre agua y patos, hasta encontrar sitio para comer. Hay que confesar una cosa: las bicis han ido de maravilla y prácticamente no hemos tenido que pedalear. Tienen acelerador. Cuando tocaba cruzar un charco, levantábamos las piernas, le dábamos al acelerador y la bici iba sola."}
   - {"fotos": [29, 30]}
   - {"texto": "El sitio se llama Roving Chillhouse y tiene los arrozales literalmente a los pies de la mesa."}
   - {"fotos": [31, 32, 33]}
@@ -124,7 +124,7 @@ cuerpo:
   - {"fotos": [42, 43]}
   - {"texto": "Alrededor, la vida del arrozal seguía a lo suyo."}
   - {"fotos": [44, 45, 46]}
-  - {"texto": "A las tres y media volvimos a las bicis y nos acercamos hasta el palmeral de los cocos, el de las barcas redondas. Nos pareció Euro Disney, así que no nos montamos en nada y dimos media vuelta hacia el gimnasio."}
+  - {"texto": "A las tres y media volvimos a las bicis y nos acercamos hasta el palmeral de los cocos, el de las barcas redondas. Al llegar, un señor muy amable nos ayudó a cruzar la carretera con las bicis. Lo primero que pensé: «Este algo quiere». Efectivamente: nos llevó derechitos a su muellecito, a que cogiéramos el barquito. Le dije que ni de coña. Aquello nos pareció Euro Disney, así que no nos montamos en nada y dimos media vuelta hacia el gimnasio. Y menos mal, porque la vuelta y todo el paseo por los alrededores del gimnasio fueron una pasada: caminos muy rurales, estanques por todas partes y arrozales inundados a los dos lados."}
   - {"texto": "A las cuatro y cuarto estábamos en el Thai Combat Gym, y allí nos esperaba un golpe de suerte. Hugo e Irene se iban a incorporar a la clase de los chicos pequeños, pero muchos habían cancelado y el profesor decidió anularla. Resultado: clase particular, con el profesor para ellos solos, y media hora antes de lo previsto. Y aquí, señoras y señores, empieza lo serio."}
   - {"cartel": {"velada": "Gran velada de muay thai · Hội An · 23 de diciembre", "rivales": [{"nombre": "Hugo", "foto": "fotos/cartel-hugo.jpg", "alt": "Hugo, concentrado, con la mano vendada de rosa en el saco", "color": "#FF4F9A"}, {"nombre": "Irene", "foto": "fotos/cartel-irene.jpg", "alt": "Irene, concentrada, con las manos vendadas de blanco frente al saco", "color": "#F4F4F0"}], "datos": [["Vendas", "Rosas", "Blancas"], ["Combustible", "Atún con calabaza", "Entrecot con patatas"], ["Preparación previa", "30 km en bici", "30 km en bici y una siesta"], ["Golpe estrella", "La rodilla", "El directo"]], "pie": "Thai Combat Gym · Pase privado · En la grada, Estela. A la cámara, yo."}}
   - {"asalto": 1, "titulo": "Las vendas"}
@@ -133,7 +133,7 @@ cuerpo:
   - {"fotos": [50, 51, 52]}
   - {"fotos": [53, 54]}
   - {"asalto": 2, "titulo": "El suelo"}
-  - {"texto": "Antes de pegar hay que sufrir. Guardia arriba, piernas abiertas hasta donde el cuerpo dice basta y, desde ahí, un poco más. Plancha. Flexiones. El tatami no perdona, y menos con treinta kilómetros en las piernas. Hugo empezó riéndose. Irene acabó riéndose. Ninguno de los dos se rindió."}
+  - {"texto": "Antes de pegar hay que sufrir. Guardia arriba, piernas abiertas hasta donde el cuerpo dice basta y, desde ahí, un poco más. Plancha. Flexiones. El tatami no perdona, y menos con treinta kilómetros de sillín encima. Hugo empezó riéndose. Irene acabó riéndose. Ninguno de los dos se rindió."}
   - {"fotos": [55, 56]}
   - {"fotos": [57, 58]}
   - {"asalto": 3, "titulo": "El saco"}
@@ -154,6 +154,8 @@ cuerpo:
   - {"texto": "¿Cansada? Con la victoria ya celebrada y la tarde cayendo sobre el agua, Irene volvió ella sola al saco. Por si le había quedado algo por decirle."}
   - {"fotos": [73, 74, 75]}
   - {"texto": "**Resultado oficial: victoria de los dos, por unanimidad del jurado**, que éramos su madre y yo. Una hora de entrenamiento, cero rendiciones y dos sonrisas de oreja a oreja."}
-  - {"texto": "A las seis menos cuarto se acabó la bici por hoy: 35 kilómetros. Descanso en el apartamento y, a las ocho y cuarto, a cenar andando. Los campeones eligieron a su manera: Hugo, un phở gà, e Irene, una pizza. En la mesa también hubo rollitos, ensalada de papaya y un cao lầu, los fideos típicos de Hội An."}
+  - {"texto": "A las seis menos cuarto se acabó la bici por hoy: 35 kilómetros. Descanso en el apartamento y, a las ocho y cuarto, andando a cenar al Old River (Sông Xưa), un restaurante a la orilla del río. Los campeones eligieron a su manera: Hugo, un phở gà, e Irene, una pizza. En la mesa también hubo rollitos, ensalada de papaya y un cao lầu, los fideos típicos de Hội An."}
   - {"fotos": [76, 77, 78]}
+  - {"texto": "Parte médico: esperábamos un día nublado y por la mañana ha hecho muchísimo sol. Nos ha pillado desprevenidos: con antimosquitos, pero sin crema. Resultado: Estela, Hugo e Irene tienen los brazos quemados y ya no se pueden quitar la camiseta. Bueno, poder, pueden, pero da igual: debajo llevan otra. Blanca, de manga corta, ajustadísima y sobre un cuerpo naranja. No se arruga, no hay que lavarla y tiene pinta de que vuelve con ellos a España. Moraleja: los blancuchos de la familia deberían preocuparse de su propia crema y se ahorrarían estos problemas. Segundo diagnóstico, y aquí no se libra nadie: después de 35 kilómetros de sillín, los cuatro culos de la familia están doloridos y han presentado una queja conjunta. Tratamiento: dormir boca abajo."}
   - {"texto": "A las diez estábamos de vuelta. Hoy, solo 7.360 pasos. Que se lo digan a las piernas de Hugo e Irene."}
+  - {"texto": "Y esto no acaba aquí. A Irene le ha gustado tanto el muay thai que mañana repite, y esta vez con los mayores: dos horas de clase a primera hora. Después, vuelta al hotel, comer y rumbo a Phong Nha."}
