@@ -205,3 +205,5 @@ a:hover{color:var(--acento-hover)}
 .cartel__datos dt{grid-column:1/-1;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acento)}
 .cartel__datos dd{margin:0;font-size:16px;line-height:1.4}
 .cartel__pie{padding:16px;font-size:15px;color:var(--suave)}
+.cartel__poster{display:block;width:100%;cursor:zoom-in}
+.cartel:has(.cartel__poster){max-width:640px}

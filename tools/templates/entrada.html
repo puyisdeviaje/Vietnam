@@ -62,6 +62,7 @@
   {% elif b.cartel %}
   {% set c = b.cartel %}
   <section class="cartel" aria-label="Cartel de la velada">
+    {% if c.imagen %}<img class="cartel__poster" src="{{ c.imagen }}" alt="{{ c.alt }}" data-visor>{% else %}
     <p class="cartel__velada">{{ c.velada }}</p>
     <div class="cartel__duelo">
       {% for r in c.rivales %}
@@ -72,6 +73,7 @@
       {% endfor %}
       <span class="cartel__y" aria-hidden="true">&amp;</span>
     </div>
+    {% endif %}
     <dl class="cartel__datos">
       {% for d in c.datos %}<div><dt>{{ d[0] }}</dt><dd>{{ d[1] }}</dd><dd>{{ d[2] }}</dd></div>{% endfor %}
     </dl>
