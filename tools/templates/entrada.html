@@ -57,6 +57,26 @@
 {% for b in e.cuerpo %}
   {% if b.texto %}
   <div class="texto">{{ b.texto | md }}</div>
+  {% elif b.asalto %}
+  <h2 class="asalto"><span class="asalto__n">Asalto {{ b.asalto }}</span>{{ b.titulo }}</h2>
+  {% elif b.cartel %}
+  {% set c = b.cartel %}
+  <section class="cartel" aria-label="Cartel de la velada">
+    <p class="cartel__velada">{{ c.velada }}</p>
+    <div class="cartel__duelo">
+      {% for r in c.rivales %}
+      <figure class="cartel__rival" style="--esquina:{{ r.color }}">
+        <img src="{{ r.foto }}" alt="{{ r.alt }}">
+        <figcaption>{{ r.nombre }}</figcaption>
+      </figure>
+      {% endfor %}
+      <span class="cartel__y" aria-hidden="true">&amp;</span>
+    </div>
+    <dl class="cartel__datos">
+      {% for d in c.datos %}<div><dt>{{ d[0] }}</dt><dd>{{ d[1] }}</dd><dd>{{ d[2] }}</dd></div>{% endfor %}
+    </dl>
+    <p class="cartel__pie">{{ c.pie }}</p>
+  </section>
   {% elif b.fotos %}
   {% set grupo = b.fotos | map('foto_por_n', e.fotos) | list %}
   {% if grupo | length > 1 %}<div class="pareja">{% endif %}

@@ -1,14 +1,159 @@
-# Día 5 · 23 dic · Hội An en bici
+# Día 5 · 23 dic · Hội An en bici y muay thai
 dia: 5
 fecha: 2026-12-23
 lugar: Hội An
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "35 km en bici y cinco asaltos"
+publicado: true
+extracto: "Un día en bici entre huertas, búfalos y arrozales inundados, y una tarde épica: Hugo e Irene se vendan las manos y se suben al tatami de un gimnasio de muay thai."
+tarjeta: fotos/56.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
+alojamiento: "Full Moon Apartments"
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 7360
+  # bici: 35 km según Diego (GPS en bruto hasta las 17:50: 34,3) · pie: GPX de la noche, sin los ratos parados
+  km: {pie: 1.0, bici: 35, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
+  contadores: {pho: 1, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0, centros_comerciales: 0, cafes: 6, matchas: 2}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "08:39", "vertical": true, "pie": "Napolitana de pasas y café con dibujo, en Simplow", "x": 38.6, "y": 70.7, "pin": "1–3", "lat": 15.877397, "lon": 108.331792}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "08:39", "vertical": true, "pie": "Batido de plátano"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "08:39", "vertical": true, "pie": "Bol de açaí con granola, almendra, mango y plátano"}
+  - {"n": 4, "archivo": "fotos/04.jpg", "hora": "09:38", "pie": "El primer compañero de ruta, por el aire", "x": 46.7, "y": 54.4, "pin": "4–6", "lat": 15.890822, "lon": 108.34289}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "09:38", "pie": "Estela, Hugo e Irene, primera parada entre los campos"}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "09:39", "pie": "Los tres, a contraluz y con la bici a mano"}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "09:58", "pie": "El río y las palmeras de agua, desde el puente", "x": 53.0, "y": 42.9, "pin": "7–10", "lat": 15.90034, "lon": 108.351584}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "09:59", "pie": "Estela, asomada al puente"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "09:59", "pie": "Estela, encantada con la bici, con el puente y con todo"}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "10:00", "pie": "Hugo, Irene y yo, haciendo de vigías"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "10:42", "pie": "Las huertas de Trà Quế, bancal a bancal", "x": 41.3, "y": 39.6, "pin": "11–18", "lat": 15.903107, "lon": 108.335525}
+  - {"n": 12, "archivo": "fotos/12.jpg", "hora": "10:43", "pie": "Un mar de brotes con los aspersores en marcha"}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "10:43", "pie": "Lechugas, flores y palmeras"}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "10:43", "pie": "Una hortelana, entre el agua de los aspersores"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "10:45", "pie": "Una papaya cargada hasta arriba"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "10:46", "pie": "Irene, aprobando las huertas"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "10:47", "pie": "Con las dos regaderas al hombro"}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "10:47", "pie": "Y a regar: dos bancales de una pasada"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "10:58", "pie": "Dos búfalos, ocupando el camino", "x": 37.4, "y": 44.5, "pin": "19–26", "lat": 15.899023, "lon": 108.330225}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "10:58", "pie": "Primer plano de un búfalo muy tranquilo"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "10:58", "pie": "Otro, con la vegetación hasta la barriga"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "11:00", "pie": "Irene, a un palmo del búfalo"}
+  - {"n": 23, "archivo": "fotos/23.jpg", "hora": "11:04", "vertical": true, "pie": "Irene, invitando a un búfalo a comer hierba"}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "11:13", "vertical": true, "pie": "Más búfalos, junto al camino"}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "11:13", "vertical": true, "pie": "La hora del baño"}
+  - {"n": 26, "archivo": "fotos/26.jpg", "hora": "11:14", "vertical": true, "pie": "Irene y su bici, cediendo el paso a la manada"}
+  - {"n": 27, "archivo": "fotos/27.jpg", "hora": "11:35", "vertical": true, "pie": "Un café y el helado de coco de Irene", "x": 30.4, "y": 37.8, "pin": "27–28", "lat": 15.904548, "lon": 108.320592}
+  - {"n": 28, "archivo": "fotos/28.jpg", "hora": "11:38", "pie": "Los cuatro, a la sombra, con árbol de Navidad y banderines"}
+  - {"n": 29, "archivo": "fotos/29.jpg", "hora": "12:42", "vertical": true, "pie": "Hugo y Estela, por el caminito de hormigón", "x": 42.1, "y": 49.2, "pin": "29", "lat": 15.891214, "lon": 108.336572}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "12:59", "pie": "Un arrozal inundado, tomado por los patos", "x": 53.5, "y": 52.4, "pin": "30–46", "lat": 15.892488, "lon": 108.352251}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "13:15", "pie": "La mejor mesa de la casa, con los arrozales delante"}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "13:16", "pie": "Hugo, en modo Roving Chillhouse, con los patos detrás"}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "13:17", "pie": "Patos en el arrozal y bicis por la carretera"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "13:19", "vertical": true, "pie": "Yo, con mi limonada de flor de guisante azul"}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "13:22", "vertical": true, "pie": "Estela y yo, junto al arrozal"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "13:23", "vertical": true, "pie": "La limonada, de cerca"}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "13:28", "pie": "Mi cazuela de berenjenas"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "13:28", "pie": "El nasi goreng de Estela"}
+  - {"n": 39, "archivo": "fotos/39.jpg", "hora": "13:31", "vertical": true, "pie": "El atún de Hugo, con puré de calabaza"}
+  - {"n": 40, "archivo": "fotos/40.jpg", "hora": "13:31", "vertical": true, "pie": "La carne de Irene"}
+  - {"n": 41, "archivo": "fotos/41.jpg", "hora": "14:08", "vertical": true, "pie": "El café blanco vietnamita"}
+  - {"n": 42, "archivo": "fotos/42.jpg", "hora": "14:11", "pie": "Estela, con los pies en alto y los arrozales delante"}
+  - {"n": 43, "archivo": "fotos/43.jpg", "hora": "14:15", "vertical": true, "pie": "Bandera, farolillos de bambú y arrozal"}
+  - {"n": 44, "archivo": "fotos/44.jpg", "hora": "15:07", "pie": "Preparando el arrozal, con el barro por las rodillas"}
+  - {"n": 45, "archivo": "fotos/45.jpg", "hora": "15:09", "pie": "Tres búfalos pastando al otro lado"}
+  - {"n": 46, "archivo": "fotos/46.jpg", "hora": "15:10", "vertical": true, "pie": "Unas puertas turquesa que dan a un estanque de lotos"}
+  - {"n": 47, "archivo": "fotos/47.jpg", "hora": "16:29", "pie": "El Thai Combat Gym, antes de la batalla", "x": 55.4, "y": 47.6, "pin": "47–75", "lat": 15.892503, "lon": 108.354954}
+  - {"n": 48, "archivo": "fotos/48.jpg", "hora": "16:29", "vertical": true, "pie": "Primeras vendas. Estela, en la grada"}
+  - {"n": 49, "archivo": "fotos/49.jpg", "hora": "16:30", "pie": "El ring y el arsenal"}
+  - {"n": 50, "archivo": "fotos/50.jpg", "hora": "16:30", "pie": "El instructor le venda las manos a Hugo. Irene espera su turno"}
+  - {"n": 51, "archivo": "fotos/51.jpg", "hora": "16:31", "pie": "Irene, ya con media mano vendada"}
+  - {"n": 52, "archivo": "fotos/52.jpg", "hora": "16:32", "pie": "Turno de Irene. Hugo toma nota"}
+  - {"n": 53, "archivo": "fotos/53.jpg", "hora": "16:32", "vertical": true, "pie": "Vuelta a vuelta"}
+  - {"n": 54, "archivo": "fotos/54.jpg", "hora": "16:33", "vertical": true, "pie": "Entre los dedos también"}
+  - {"n": 55, "archivo": "fotos/55.jpg", "hora": "16:38", "pie": "Los tres, en guardia"}
+  - {"n": 56, "archivo": "fotos/56.jpg", "hora": "16:41", "pie": "Hugo se ríe. Aún no sabe lo que le espera"}
+  - {"n": 57, "archivo": "fotos/57.jpg", "hora": "16:42", "pie": "Codos al suelo. Irene se ríe por no llorar"}
+  - {"n": 58, "archivo": "fotos/58.jpg", "hora": "16:42", "pie": "Flexiones. Hugo baja hasta el fondo"}
+  - {"n": 59, "archivo": "fotos/59.jpg", "hora": "16:52", "pie": "Rodillazos al saco, con el instructor vigilando"}
+  - {"n": 60, "archivo": "fotos/60.jpg", "hora": "16:54", "vertical": true, "pie": "Dos sacos, dos hermanos"}
+  - {"n": 61, "archivo": "fotos/61.jpg", "hora": "16:54", "pie": "Irene mide la distancia"}
+  - {"n": 62, "archivo": "fotos/62.jpg", "hora": "16:54", "pie": "Hugo y el saco, a solas"}
+  - {"n": 63, "archivo": "fotos/63.jpg", "hora": "16:54", "pie": "Los dos a la vez, y Estela al fondo sin perderse nada"}
+  - {"n": 64, "archivo": "fotos/64.jpg", "hora": "16:56", "pie": "El público: una persona, entregadísima"}
+  - {"n": 65, "archivo": "fotos/65.jpg", "hora": "16:59", "vertical": true, "pie": "Hermano contra hermana: agarre y rodillazo de Irene"}
+  - {"n": 66, "archivo": "fotos/66.jpg", "hora": "16:59", "pie": "El instructor corrige, Irene suelta la rodilla y a Hugo le da la risa"}
+  - {"n": 67, "archivo": "fotos/67.jpg", "hora": "17:02", "vertical": true, "pie": "Hugo, cuello a cuello con el instructor"}
+  - {"n": 68, "archivo": "fotos/68.jpg", "hora": "17:05", "pie": "La puesta de sol, desde el gimnasio"}
+  - {"n": 69, "archivo": "fotos/69.jpg", "hora": "17:05", "vertical": true, "pie": "El mismo sol, con cocotero"}
+  - {"n": 70, "archivo": "fotos/70.jpg", "hora": "17:07", "pie": "Irene, en guardia, y el instructor ofreciendo la manopla"}
+  - {"n": 71, "archivo": "fotos/71.jpg", "hora": "17:19", "pie": "¡Pum! Directa a la manopla"}
+  - {"n": 72, "archivo": "fotos/72.jpg", "hora": "17:20", "pie": "¡Victoria! Irene y el instructor, celebrándolo delante del ring"}
+  - {"n": 73, "archivo": "fotos/73.jpg", "hora": "17:23", "vertical": true, "pie": "Prórroga: Irene, otra vez con el saco"}
+  - {"n": 74, "archivo": "fotos/74.jpg", "hora": "17:24", "vertical": true, "pie": "Guardia alta y la vista en el objetivo"}
+  - {"n": 75, "archivo": "fotos/75.jpg", "hora": "17:24", "vertical": true, "pie": "Irene y el saco, amigos para siempre"}
+  - {"n": 76, "archivo": "fotos/76.jpg", "hora": "20:48", "vertical": true, "pie": "El cao lầu, plato típico de Hội An", "x": 44.2, "y": 75.9, "pin": "76–78", "lat": 15.877071, "lon": 108.339489}
+  - {"n": 77, "archivo": "fotos/77.jpg", "hora": "20:48", "vertical": true, "pie": "Ensalada de papaya con gambas y calamar"}
+  - {"n": 78, "archivo": "fotos/78.jpg", "hora": "20:48", "pie": "Rollitos crujientes"}
+
+cuerpo:
+  - {"texto": "Miércoles 23: todo el día en bici por los alrededores de Hội An y, por la tarde, Hugo e Irene al gimnasio de muay thai. Había que desayunar como atletas. En Simplow cayeron dos boles de açaí y dos matchas para Hugo e Irene, un batido de plátano, una napolitana de pasas y dos cafés, para Estela y para mí."}
+  - {"fotos": [1, 2, 3]}
+  - {"texto": "Poco después de las nueve ya estábamos pedaleando. En veinte minutos se acabó la ciudad y empezaron los campos, sin nadie alrededor."}
+  - {"fotos": [4, 5, 6]}
+  - {"texto": "Después, un puente sobre el río, con las orillas llenas de palmeras de agua. Parada obligatoria para fotos y posturitas."}
+  - {"fotos": [7, 8]}
+  - {"fotos": [9, 10]}
+  - {"texto": "Luego, las huertas de hierbas de Trà Quế: bancales perfectos, aspersores por todas partes y quien sigue regando a mano, con dos regaderas colgadas de un palo al hombro. Al lado, los arrozales. En esta época no están verdes, sino inundados, pero son igual de bonitos."}
+  - {"fotos": [11, 12, 13]}
+  - {"fotos": [14, 15, 16]}
+  - {"fotos": [17, 18]}
+  - {"texto": "Y entonces, los búfalos. Primero dos en mitad del camino, luego uno dándose un baño y al final la manada entera de paseo por el camino. Irene, que no se arruga, les dio de comer hierba con la mano."}
+  - {"fotos": [19, 20, 21]}
+  - {"fotos": [22, 23, 24]}
+  - {"fotos": [25, 26]}
+  - {"texto": "En una esquina de la carretera paramos a tomar algo fresquito: tres cafés y un helado de coco para Irene. La señora nos regaló un té caliente y se hizo una foto con nosotros. Debemos de ser marcianos en esta zona. Igual estamos ya en sus reseñas de Google sin saberlo."}
+  - {"fotos": [27, 28]}
+  - {"texto": "Vuelta a la bici, por caminitos de hormigón entre agua y patos, hasta encontrar sitio para comer."}
+  - {"fotos": [29, 30]}
+  - {"texto": "El sitio se llama Roving Chillhouse y tiene los arrozales literalmente a los pies de la mesa."}
+  - {"fotos": [31, 32, 33]}
+  - {"fotos": [34, 35, 36]}
+  - {"texto": "Comimos de maravilla: cazuela de berenjenas y limonada de flor de guisante azul para mí, nasi goreng para Estela, atún a la plancha con puré de calabaza para Hugo y una especie de entrecot para Irene. De postre, un café blanco vietnamita, con leche condensada. Buenísimo."}
+  - {"fotos": [37, 38, 39]}
+  - {"fotos": [40, 41]}
+  - {"texto": "Y sobremesa larga, con los pies en alto. Aún quedaba un rato para el muay thai y la titular del equipo ya estaba calentando: Irene, dormida en un banco."}
+  - {"fotos": [42, 43]}
+  - {"texto": "Alrededor, la vida del arrozal seguía a lo suyo."}
+  - {"fotos": [44, 45, 46]}
+  - {"texto": "A las tres y media volvimos a las bicis y nos acercamos hasta el palmeral de los cocos, el de las barcas redondas. Nos pareció Euro Disney, así que no nos montamos en nada y dimos media vuelta hacia el gimnasio."}
+  - {"texto": "A las cuatro y cuarto estábamos en el Thai Combat Gym, y allí nos esperaba un golpe de suerte. Hugo e Irene se iban a incorporar a la clase de los chicos pequeños, pero muchos habían cancelado y el profesor decidió anularla. Resultado: clase particular, con el profesor para ellos solos, y media hora antes de lo previsto. Y aquí, señoras y señores, empieza lo serio."}
+  - {"cartel": {"velada": "Gran velada de muay thai · Hội An · 23 de diciembre", "rivales": [{"nombre": "Hugo", "foto": "fotos/cartel-hugo.jpg", "alt": "Hugo, concentrado, con la mano vendada de rosa en el saco", "color": "#FF4F9A"}, {"nombre": "Irene", "foto": "fotos/cartel-irene.jpg", "alt": "Irene, concentrada, con las manos vendadas de blanco frente al saco", "color": "#F4F4F0"}], "datos": [["Vendas", "Rosas", "Blancas"], ["Combustible", "Atún con calabaza", "Entrecot con patatas"], ["Preparación previa", "30 km en bici", "30 km en bici y una siesta"], ["Golpe estrella", "La rodilla", "El directo"]], "pie": "Thai Combat Gym · Pase privado · En la grada, Estela. A la cámara, yo."}}
+  - {"asalto": 1, "titulo": "Las vendas"}
+  - {"texto": "Todo guerrero empieza por las manos. El instructor, tatuado de arriba abajo, con vendas azules y cara de no haber perdido nunca, fue envolviéndoles los puños: muñeca, nudillos, entre los dedos y otra vuelta más. Rosa para Hugo. Blanco para Irene. Entraron dos turistas en bici. De ahí salieron dos luchadores."}
+  - {"fotos": [47, 48, 49]}
+  - {"fotos": [50, 51, 52]}
+  - {"fotos": [53, 54]}
+  - {"asalto": 2, "titulo": "El suelo"}
+  - {"texto": "Antes de pegar hay que sufrir. Guardia arriba, piernas abiertas hasta donde el cuerpo dice basta y, desde ahí, un poco más. Plancha. Flexiones. El tatami no perdona, y menos con treinta kilómetros en las piernas. Hugo empezó riéndose. Irene acabó riéndose. Ninguno de los dos se rindió."}
+  - {"fotos": [55, 56]}
+  - {"fotos": [57, 58]}
+  - {"asalto": 3, "titulo": "El saco"}
+  - {"texto": "Sacos negros, más altos que ellos, colgados de cadenas y con las letras THAI COMBAT en dorado. Frente a cada uno, un Puyi. Manos al cuero, cadera atrás y rodilla arriba. Una. Otra. Otra más. El saco se iba y volvía, y ellos seguían allí. Hugo, descamisado y sin levantar la vista. Irene, con la mirada de quien le ha encontrado una cuenta pendiente al saco."}
+  - {"fotos": [59, 60, 61]}
+  - {"fotos": [62, 63]}
+  - {"texto": "En la grada, Estela también lo estaba dando todo."}
+  - {"fotos": [64]}
+  - {"asalto": 4, "titulo": "El cuerpo a cuerpo"}
+  - {"texto": "Y llegó lo que todos los hermanos del mundo llevan esperando toda la vida: permiso oficial para darse. Se llama clinch: agarras al otro por la nuca, no lo sueltas y le buscas las costillas con la rodilla. Irene atacó sin piedad. Hugo aguantó con una sonrisa. Después le tocó medirse con el instructor, que le saca unos cuantos kilos y todos los tatuajes, y no dio un paso atrás."}
+  - {"fotos": [65, 66, 67]}
+  - {"texto": "Entre asalto y asalto, el sol se puso sobre los arrozales, como si alguien lo hubiera encargado para la película."}
+  - {"fotos": [68, 69]}
+  - {"asalto": 5, "titulo": "Las manoplas"}
+  - {"texto": "Último asalto, y este fue solo para Irene, con Hugo mirando desde el banquillo. Guantes blancos, luces encendidas y el ring detrás. El instructor se ajustó el cinturón, levantó las manoplas y pidió guerra. Irene se la dio: guardia alta, paso adelante y ¡pum!, directa a la manopla. Y otra. Y otra. Hasta que no hubo más remedio que levantar los brazos."}
+  - {"fotos": [70, 71]}
+  - {"fotos": [72]}
+  - {"texto": "¿Cansada? Con la victoria ya celebrada y la tarde cayendo sobre el agua, Irene volvió ella sola al saco. Por si le había quedado algo por decirle."}
+  - {"fotos": [73, 74, 75]}
+  - {"texto": "**Resultado oficial: victoria de los dos, por unanimidad del jurado**, que éramos su madre y yo. Una hora de entrenamiento, cero rendiciones y dos sonrisas de oreja a oreja."}
+  - {"texto": "A las seis menos cuarto se acabó la bici por hoy: 35 kilómetros. Descanso en el apartamento y, a las ocho y cuarto, a cenar andando. Los campeones eligieron a su manera: Hugo, un phở gà, e Irene, una pizza. En la mesa también hubo rollitos, ensalada de papaya y un cao lầu, los fideos típicos de Hội An."}
+  - {"fotos": [76, 77, 78]}
+  - {"texto": "A las diez estábamos de vuelta. Hoy, solo 7.360 pasos. Que se lo digan a las piernas de Hugo e Irene."}

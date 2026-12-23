@@ -79,6 +79,7 @@ def totales(site, entradas):
     t['pasos'] = sum(num(e['estadisticas']['pasos']) for e in entradas)
     for co in site['contadores']:
         t['contadores'][co['clave']] = sum(num(e['estadisticas']['contadores'].get(co['clave'])) for e in entradas)
+    t['dias_bici'] = sum(1 for e in entradas if num(e['estadisticas']['km'].get('bici')) > 0)
     t['usados'] = [tr for tr in site['transportes'] if t['km'][tr['clave']] > 0]
     for e in entradas:
         t['dias'].append({'e': e, 'km': sum(num(v) for v in e['estadisticas']['km'].values()),

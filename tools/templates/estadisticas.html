@@ -22,6 +22,10 @@
       <span class="cifra__txt">pasos · {{ totales.km.pie | km }} a pie</span>
     </div>
     <div class="cifra">
+      <span class="cifra__num">{{ totales.km.bici | km }}</span>
+      <span class="cifra__txt">en bici{% if totales.dias_bici %} · {{ totales.dias_bici }} {{ 'día' if totales.dias_bici == 1 else 'días' }} sobre dos ruedas{% endif %}</span>
+    </div>
+    <div class="cifra">
       <span class="cifra__num">{{ totales.km.avion | entero }}</span>
       <span class="cifra__txt">km en avión</span>
     </div>

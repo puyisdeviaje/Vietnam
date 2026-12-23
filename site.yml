@@ -39,7 +39,7 @@ calendario:
   - {dia: 2, fecha: "20", mes: dic, titulo: "Hanói", foto: assets/img/dias/03.jpg}
   - {dia: 3, fecha: "21", mes: dic, titulo: "Traslado a Da Nang / Hội An", foto: assets/img/dias/04.jpg}
   - {dia: 4, fecha: "22", mes: dic, titulo: "Mercado, cocina y farolillos", foto: assets/img/dias/05.jpg}
-  - {dia: 5, fecha: "23", mes: dic, titulo: "Hội An en bici", foto: assets/img/dias/06.jpg}
+  - {dia: 5, fecha: "23", mes: dic, titulo: "35 km en bici y cinco asaltos", foto: assets/img/dias/06.jpg}
   - {dia: 6, fecha: "24", mes: dic, titulo: "Traslado a Phong Nha", foto: assets/img/dias/07.jpg}
   - {dia: 7, fecha: "25", mes: dic, titulo: "Phong Nha", foto: assets/img/dias/08.jpg}
   - {dia: 8, fecha: "26", mes: dic, titulo: "Phong Nha", foto: assets/img/dias/09.jpg}
