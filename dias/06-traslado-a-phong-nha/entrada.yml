@@ -1,15 +1,92 @@
-# Día 6 · 24 dic · Traslado a Phong Nha
+# Día 6 · 24 dic · Muay thai con los mayores y viaje a Phong Nha
 dia: 6
 fecha: 2026-12-24
 lugar: Phong Nha
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "De los rodillazos a la Nochebuena"
+publicado: true
+extracto: "Irene repite muay thai, esta vez con los mayores. Después, más de ocho horas de coche bajo la lluvia y una Nochebuena entre estrellas fugaces en Phong Nha."
+tarjeta: fotos/portada.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
 alojamiento: "Sunrise Horizon Retreat"
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 9079
+  # coche: 2 Grab de 2,76 km (recibos) + 362.2 km del GPX hasta Phong Nha
+  km: {pie: 3.5, bici: 0, coche: 367.7, bus: 0, barco: 0, tren: 0, avion: 0}
+  contadores: {pho: 0, banh_mi: 1, seven_eleven: 0, alojamientos: 1, grab: 2, centros_comerciales: 0, cafes: 3, matchas: 1}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "07:36", "vertical": true, "pie": "White coffee. Hoy cayeron tres", "x": 73.2, "y": 82.6, "pin": "1–29", "lat": 15.890385, "lon": 108.352514}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "07:37", "vertical": true, "pie": "El matcha de Hugo"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "07:43", "vertical": true, "pie": "Tostada de aguacate con huevos poché. Al fondo asoman las crepes"}
+  - {"n": 4, "archivo": "fotos/04.jpg", "hora": "08:06", "pie": "Esta vez se las venda ella, vuelta a vuelta"}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "08:07", "pie": "Concentración máxima"}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "08:07", "pie": "O casi"}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "08:08", "pie": "Muñeca, nudillos y otra vuelta más"}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "08:14", "pie": "Calentando rodillas, con mirada de pocos amigos"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "08:17", "vertical": true, "pie": "Flexiones. Y las que quedan"}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "08:20", "pie": "Un respiro para recolocarse las vendas"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "08:21", "pie": "Descanso. Más o menos"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "hora": "08:21", "vertical": true, "pie": "Ataque de risa en plena serie de abdominales"}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "08:26", "pie": "La cara de «una más y ya»"}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "08:27", "pie": "Sentadillas, con los puños juntos y pidiendo fuerzas"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "08:29", "pie": "Saltos. La cara lo dice todo"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "08:37", "pie": "Estela, sufriendo más que nadie desde la grada"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "08:39", "pie": "Irene, ya con guantes, delante del ring"}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "09:00", "pie": "En guardia"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "09:00", "pie": "Escondida detrás de los guantes"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "09:00", "pie": "¡Rodillazo! En la manopla pone «Never give up»"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "09:03", "pie": "El ring y el arsenal, listos para el siguiente"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "09:04", "pie": "Ahora con espinilleras: toca pierna"}
+  - {"n": 23, "archivo": "fotos/23.jpg", "hora": "09:31", "pie": "Clase terminada. Su entrenadora, celebrándolo a su manera"}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "09:31", "pie": "¡Victoria! A la derecha, el instructor de ayer"}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "09:31", "pie": "Aplausos para Irene"}
+  - {"n": 26, "archivo": "fotos/26.jpg", "hora": "11:22", "vertical": true, "pie": "Estela y su Bia Saigon, con funda y todo"}
+  - {"n": 27, "archivo": "fotos/27.jpg", "hora": "11:29", "vertical": true, "pie": "El Dr. Coco"}
+  - {"n": 28, "archivo": "fotos/28.jpg", "hora": "11:37", "pie": "White rose, la especialidad de Hội An"}
+  - {"n": 29, "archivo": "fotos/29.jpg", "hora": "11:37", "pie": "Y los dumplings"}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "13:34", "pie": "El Puente del Dragón de Đà Nẵng, por la carretera", "x": 70.4, "y": 76.1, "pin": "30–31", "lat": 16.061338, "lon": 108.230259}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "13:34", "pie": "El dragón, cara a cara"}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "21:31", "vertical": true, "pie": "Hugo, Irene y un coco más grande que sus cabezas", "x": 26.7, "y": 17.2, "pin": "32–38", "lat": 17.611186, "lon": 106.310593}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "21:47", "vertical": true, "pie": "Mis calamares con verduras"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "21:47", "vertical": true, "pie": "El Phong Nha Volcano de Hugo"}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "22:53", "vertical": true, "pie": "Hugo, en la calle de las estrellas fugaces"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "22:55", "vertical": true, "pie": "La iglesia del barrio, y Hugo con su bolsa verde"}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "22:55", "vertical": true, "pie": "El belén, con Papá Noel de vecino"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "23:15", "vertical": true, "pie": "Lo que había en la bolsa"}
+
+cuerpo:
+  - {"texto": "Jueves 24, Nochebuena. Nos levantamos y, sin pasar por la casilla de salida, directos en Grab a desayunar al Roving Chillhouse, el sitio de los arrozales donde comimos ayer. Tres white coffee y un matcha para Hugo. Él y yo, tostada de aguacate con huevos poché y pico de gallo; las chicas, crepes de frutas. Irene apenas picoteó: no quería subir al tatami con la tripa llena."}
+  - {"fotos": [1, 2, 3]}
+  - {"asalto": 6, "titulo": "Con los mayores"}
+  - {"texto": "Porque sí: hubo sexto asalto. A las ocho, Irene estaba otra vez en el Thai Combat Gym, ahora sin hermano y en la clase de los mayores. Dos horas por delante. Ayer le vendaron las manos, de blanco. Hoy se las vendó ella, de rosa."}
+  - {"fotos": [4, 5]}
+  - {"fotos": [6, 7]}
+  - {"texto": "Calentar, lo llaman. Rodillas, flexiones, planchas, abdominales, sentadillas, saltos y vuelta a empezar. Todo eso con la bici y la paliza del día anterior todavía en el cuerpo. Hubo caras de concentración, caras de sufrimiento y algún ataque de risa desde el suelo."}
+  - {"fotos": [8, 9, 10]}
+  - {"fotos": [11, 12, 13]}
+  - {"fotos": [14, 15]}
+  - {"texto": "En la grada, el público de siempre."}
+  - {"fotos": [16]}
+  - {"asalto": 7, "titulo": "Los guantes"}
+  - {"texto": "Guantes azules y, delante, la entrenadora con las manoplas en alto. Directo, guardia y rodillazo. Luego, espinilleras y vuelta a empezar, esta vez con las piernas. Pum. Otra. Pum. Otra más."}
+  - {"fotos": [17, 18, 19]}
+  - {"fotos": [20, 21, 22]}
+  - {"asalto": 8, "titulo": "La campana"}
+  - {"texto": "La clase era de dos horas e Irene, súper cansada, no pudo aguantarla entera. «Menos 15 minutos», puntualiza ella. **Una hora y tres cuartos con los mayores, un día después de la clase particular.** Que alguien le vaya haciendo sitio en el ring."}
+  - {"fotos": [23, 24, 25]}
+  - {"texto": "A hidratarse al Roving, con un lassi de plátano para la campeona y otra limonada azul para mí, y vuelta al hotel en Grab. Antes de salir de viaje, comida temprana entre farolillos en el Phan Gia Riverside, casi al lado del hotel: white rose, dumplings, dos cao lầu y rollitos frescos. De beber, una cerveza Saigon, un zumo de maracuyá y, para mí, una cosa que en la carta se llamaba Dr. Coco. Con ese nombre, casi parecía recetado."}
+  - {"fotos": [26, 27]}
+  - {"fotos": [28, 29]}
+  - {"texto": "A la una menos cuarto, en coche hacia Phong Nha. Al cruzar Đà Nẵng pasamos por el famoso Puente del Dragón, que recorre el río de lado a lado."}
+  - {"fotos": [30, 31]}
+  - {"texto": "Iban a ser seis horas. Fueron más de ocho. Nos tocó un conductor pachorras, que respetaba el límite exacto de cada tramo y no se saltó ni una sola norma de circulación. En Vietnam. Y eso que no paramos ni a comer: solo para hacer pis, echar gasolina y algún que otro cigarro que se echaba el hombre."}
+  - {"texto": "Además, llovió todo el camino. Queríamos parar en el mirador del paso de Hải Vân, donde la montaña cae al mar, pero no había más que niebla por todos los lados. Hải Vân significa algo así como «mar y nubes». Nubes, todas. Mar, ni verlo."}
+  - {"texto": "Llegamos a Phong Nha a las nueve menos cuarto, ya todo a oscuras: la calle principal, nuestro hotel y poco más. El chico del hotel vino directamente desde la iglesia: aquí también era Nochebuena. Cenamos en el Bamboo Chopsticks. Para mí, calamares con verduras y arroz. Para Hugo, un Phong Nha Volcano: tomates rellenos de carne picada. Y las chicas, un bánh mì de pollo a medias. Con agua, una cerveza, un coco natural y un smoothie de plátano, 460.000 dongs los cuatro."}
+  - {"fotos": [32, 33, 34]}
+  - {"texto": "Todo el barrio del hotel parece católico: hay un montón de vírgenes en las puertas y decoración de Navidad por todas partes. Hay estrellas fugaces a los dos lados de la calle, banderas del Vaticano y una iglesia con belén, Papá Noel y un árbol de luces plantado en un neumático."}
+  - {"fotos": [35]}
+  - {"fotos": [36, 37]}
+  - {"texto": "¿Y esa bolsa verde? Hugo se ha comprado, por fin, su chubasquero Arc'teryx, negro, y un gorro blanco con el dibujo en verde. Lo del gorro no fue un flechazo: antes se probó todos los puñeteros gorros de la tienda."}
+  - {"fotos": [38]}
+  - {"texto": "Dormimos en la planta de arriba, con vistas al río. O eso intuimos, porque está todo oscuro. Mañana, sorpresa."}
+  - {"texto": "¡Feliz Navidad!"}
