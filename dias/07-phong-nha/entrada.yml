@@ -1,14 +1,113 @@
-# Día 7 · 25 dic · Phong Nha
+# Día 7 · 25 dic · Cuevas de Phong Nha y Tiên Sơn
 dia: 7
 fecha: 2026-12-25
 lugar: Phong Nha
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "Dos cuevas y 583 escalones"
+publicado: true
+extracto: "Navidad pasada por agua en Phong Nha: una cueva en barca, otra a base de escalones, una sanguijuela y una partida de billar."
+tarjeta: fotos/portada.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
+alojamiento: "Sunrise Horizon Retreat"
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 19500
+  # barco: GPX + el arranque de la ida copiado de la vuelta; sin contar el tramo de dentro de la cueva (no hay GPS)
+  km: {pie: 6.1, bici: 0, coche: 0, bus: 0, barco: 10.5, tren: 0, avion: 0}
+  contadores: {pho: 0, banh_mi: 1, seven_eleven: 0, alojamientos: 0, grab: 0, centros_comerciales: 0, cafes: 6, matchas: 0}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "08:00", "vertical": true, "pie": "La sorpresa: el río, las barcas y ni un rayo de sol", "x": 62.3, "y": 24.5, "pin": "1–12", "lat": 17.611706, "lon": 106.307202}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "08:32", "vertical": true, "pie": "Tortita de chocolate y plátano"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "08:36", "vertical": true, "pie": "Fideos salteados con huevo y verduras"}
+  - {"n": 4, "archivo": "fotos/04.jpg", "vertical": true, "pie": "Estela, Hugo de incógnito y yo, listos para el diluvio"}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "09:26", "vertical": true, "pie": "Irene, dentro de su capa. Hugo, detrás, señala el logo por si no lo habíamos visto"}
+  - {"n": 6, "archivo": "fotos/06.jpg", "vertical": true, "pie": "Yo, con el poncho azul, camino de las barcas"}
+  - {"n": 7, "archivo": "fotos/07.jpg", "vertical": true, "pie": "Con este vuelo casi despego"}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "09:54", "vertical": true, "pie": "Estela, en el embarcadero, con el sombrero cónico encima de la capa"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "09:55", "pie": "Los cuatro, antes de embarcar"}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "09:57", "vertical": true, "pie": "Sombrero, capa y chaleco. No le falta de nada"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "vertical": true, "pie": "Irene, también con sombrero cónico"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "pie": "Phong Nha desde el río, con las nubes enganchadas en los montes"}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "10:12", "pie": "Montes entre la niebla", "x": 41.6, "y": 56.0, "pin": "13–14", "lat": 17.591197, "lon": 106.28319}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "10:22", "pie": "Aquí se trabaja igual, llueva o no"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "10:24", "pie": "La boca de la cueva de Phong Nha, con la que estaba cayendo", "x": 46.0, "y": 66.1, "pin": "15–25", "lat": 17.581722, "lon": 106.282999}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "10:31", "vertical": true, "pie": "Dentro de la montaña"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "pie": "Hugo e Irene, en la barca"}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "10:33", "vertical": true, "pie": "Estalagmita con reflejo incluido"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "pie": "Masaje en barca, dentro de una cueva. Nivel de vida: alto"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "11:03", "pie": "La sala del lago. Hugo e Irene, para que os hagáis una idea del tamaño"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "11:05", "pie": "Irene y Estela por las pasarelas"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "11:06", "vertical": true, "pie": "Columnas de varios pisos"}
+  - {"n": 23, "archivo": "fotos/23.jpg", "hora": "11:14", "vertical": true, "pie": "Hugo, Estela e Irene, con la salida al fondo"}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "11:17", "pie": "Las barcas, esperando en la boca de la cueva"}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "11:17", "pie": "La misma boca, en gran angular"}
+  - {"n": 26, "archivo": "fotos/26.jpg", "vertical": true, "pie": "Un respiro en la subida. Los escalones siguen detrás", "x": 37.4, "y": 73.6, "pin": "26–35", "lat": 17.580472, "lon": 106.282235}
+  - {"n": 27, "archivo": "fotos/27.jpg", "pie": "Selfie de Estela. Mi poncho, secándose en el muro"}
+  - {"n": 28, "archivo": "fotos/28.jpg", "vertical": true, "pie": "Los famosos escalones"}
+  - {"n": 29, "archivo": "fotos/29.jpg", "vertical": true, "pie": "La cueva de Tiên Sơn, desde arriba"}
+  - {"n": 30, "archivo": "fotos/30.jpg", "vertical": true, "pie": "Estela y yo, ya sin capas"}
+  - {"n": 31, "archivo": "fotos/31.jpg", "pie": "Irene, valorando si ha merecido la pena"}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "12:40", "pie": "Los cuatro, con el pelo chorreando. Bueno, los cuatro no"}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "12:40", "vertical": true, "pie": "Hugo, su coco y su aprobación"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "12:40", "vertical": true, "pie": "El tercer café de Estela. Delante, la torta de coco"}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "12:40", "pie": "El heladito de Irene"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "13:04", "vertical": true, "pie": "De vuelta por el río", "x": 52.5, "y": 46.1, "pin": "36–37", "lat": 17.601755, "lon": 106.292677}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "13:16", "pie": "Llegando al pueblo, con una torre de iglesia al fondo"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "15:12", "vertical": true, "pie": "Piña y zanahoria, frapé de Nutella y té con litchi", "x": 62.5, "y": 39.2, "pin": "38–48", "lat": 17.609866, "lon": 106.307004}
+  - {"n": 39, "archivo": "fotos/39.jpg", "hora": "15:20", "vertical": true, "pie": "Fideos con pollo y verduras"}
+  - {"n": 40, "archivo": "fotos/40.jpg", "hora": "15:20", "vertical": true, "pie": "Berenjenas con ajo y arroz"}
+  - {"n": 41, "archivo": "fotos/41.jpg", "hora": "15:59", "vertical": true, "pie": "Estela, al billar. Va en serio"}
+  - {"n": 42, "archivo": "fotos/42.jpg", "hora": "17:15", "vertical": true, "pie": "La iglesia, a medio hacer. Estela, comprobando que aguanta"}
+  - {"n": 43, "archivo": "fotos/43.jpg", "hora": "17:21", "vertical": true, "pie": "Estela, posando con un Ford enorme junto a un puesto de phở"}
+  - {"n": 44, "archivo": "fotos/44.jpg", "hora": "17:31", "pie": "El río al anochecer, desde el café. A la derecha, Irene con su móvil"}
+  - {"n": 45, "archivo": "fotos/45.jpg", "hora": "17:46", "pie": "Un cuarto de hora después"}
+  - {"n": 46, "archivo": "fotos/46.jpg", "vertical": true, "pie": "De noche, con capa, sombrero y gafas de sol"}
+  - {"n": 47, "archivo": "fotos/47.jpg", "pie": "Pollo picante con hierba limón"}
+  - {"n": 48, "archivo": "fotos/48.jpg", "pie": "Fideos salteados con pollo y verduras"}
+
+cuerpo:
+  - {"texto": "Feliz Navidad. Y la sorpresa prometida: sí, había río. Anoche lo intuíamos y esta mañana ahí estaba, con sus barcas azules, el bambú chorreando y los montes escondidos en la niebla."}
+  - {"fotos": [1]}
+  - {"texto": "Desayunamos en el hotel, con Estela repitiendo de café. Antes de salir le dimos la ropa sucia al chico para que nos la lavara, después de asegurarnos bien de que tenía secadora. Con la que estaba cayendo, la pregunta no sobraba."}
+  - {"fotos": [2, 3]}
+  - {"texto": "Uniforme del día: capa de plástico. Para todos menos para Hugo, que salió con el chubasquero Arc'teryx que se compró ayer y no perdió ocasión de enseñarlo."}
+  - {"fotos": [4, 5]}
+  - {"texto": "Fuimos andando, unos 500 metros, hasta el centro de turistas de donde salen las barcas."}
+  - {"fotos": [6, 7]}
+  - {"texto": "Compartimos barca con otra gente, unos diez en total, y elegimos dos cuevas: la de Phong Nha, en la que se entra navegando, y la de Tiên Sơn, que es seca y está arriba. Luego explico lo de «arriba»."}
+  - {"fotos": [8, 9]}
+  - {"fotos": [10, 11]}
+  - {"texto": "Y río arriba, hacia los montes, cada vez con más agua. La de abajo y la de arriba."}
+  - {"fotos": [12, 13]}
+  - {"fotos": [14, 15]}
+  - {"texto": "Y entonces la barca se mete en la montaña. Así, sin bajarse. Dentro, un río subterráneo, estalactitas, estalagmitas y todo iluminado y reflejado en el agua. Hugo aprovechó el paseo para darle un masaje a Irene, que venía de pasarse la mañana anterior dando rodillazos."}
+  - {"fotos": [16, 17]}
+  - {"fotos": [18, 19]}
+  - {"texto": "La segunda parte de la cueva se hace a pie, por unas pasarelas de madera."}
+  - {"fotos": [20, 21]}
+  - {"fotos": [22, 23]}
+  - {"fotos": [24, 25]}
+  - {"texto": "Y entonces, Tiên Sơn. Son 583 escalones hasta la entrada, según la mayoría de las guías. Según nuestras piernas, 800. Muy altos, además, y sumados a todos los que ya había dentro y fuera de las cuevas. Subir hasta arriba fue un parto."}
+  - {"texto": "Hugo, mientras tanto, dando envidia: ni se mojaba ni sudaba. Yo me acabé quitando la camiseta, porque la llevaba más mojada que si no me hubiera puesto la capa. Todo sudor. Asqueroso."}
+  - {"fotos": [26, 27, 28]}
+  - {"fotos": [29, 30, 31]}
+  - {"texto": "**Parte médico.** Irene se encontró una sanguijuela en la palma de la mano. No llegó a morder: una marquita de nada y mucho más susto que otra cosa."}
+  - {"texto": "A la bajada, parada para reponer fuerzas: dos cafecitos (Estela ya iba por el tercero), un coco para Hugo y un heladito para Irene. También compramos una torta de coco rallado con azúcar, una especie de guirlache de coco, que está muy buena. Y que no se diga que fue un capricho: aquí te obligan a comprar."}
+  - {"fotos": [32, 33]}
+  - {"fotos": [34, 35]}
+  - {"fotos": [36, 37]}
+  - {"texto": "La comida de Navidad fue en el Tree House: estofado de ternera para Hugo, una hamburguesa, fideos con pollo y berenjenas con arroz. De beber, té con litchi, zumo de piña y zanahoria y un frapé de Nutella. Y de postre, partida de billar."}
+  - {"fotos": [38, 39]}
+  - {"fotos": [40, 41]}
+  - {"texto": "Después, de compras a una de las tiendas de ropa de montaña. Hugo se llevó unas zapatillas Salomon de imitación. Con el gorro y el chubasquero de ayer, ya va vestido de Phong Nha de la cabeza a los pies. Yo también intenté comprarme un Arc'teryx, y me lo dejaban en 650.000 dongs, pero el modelo que había de mi talla era un poco feo."}
+  - {"texto": "Luego dimos un paseo por la otra parte del pueblo, a la izquierda del embarcadero, para ver de cerca la iglesia en construcción. Arriba, andamios y ladrillos. Abajo, los bancos puestos y el altar iluminado."}
+  - {"fotos": [42, 43]}
+  - {"texto": "Y para acabar, un cafecito en uno de los cafés de la orilla, de esos que por la mañana habíamos visto desde la barca. Para mí, un white coffee frío súper rico, con una especie de nata por encima. Para Hugo, un smoothie de plátano. Las chicas probaron el té de cortesía."}
+  - {"fotos": [44]}
+  - {"fotos": [45]}
+  - {"texto": "La vuelta al hotel, con todo el glamour."}
+  - {"fotos": [46]}
+  - {"texto": "Estela y Hugo todavía tuvieron fuerzas para salir a cenar: pollo picante con hierba limón y fideos salteados con pollo y verduras. Irene y yo nos quedamos en el hotel: yo, cansado, y ella, dormida."}
+  - {"fotos": [47, 48]}
+  - {"texto": "A mí me trajeron un bánh mì de última hora. Estaba regular, pero me mató el hambre."}
+  - {"texto": "Hoy todas las fotos son de móvil. Con tanta humedad, preferí no sacar la cámara."}
+  - {"texto": "Feliz Navidad a todos."}

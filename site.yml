@@ -41,7 +41,7 @@ calendario:
   - {dia: 4, fecha: "22", mes: dic, titulo: "Mercado, cocina y farolillos", foto: assets/img/dias/05.jpg}
   - {dia: 5, fecha: "23", mes: dic, titulo: "35 km en bici y cinco asaltos", foto: assets/img/dias/06.jpg}
   - {dia: 6, fecha: "24", mes: dic, titulo: "De los rodillazos a la Nochebuena", foto: assets/img/dias/07.jpg}
-  - {dia: 7, fecha: "25", mes: dic, titulo: "Phong Nha", foto: assets/img/dias/08.jpg}
+  - {dia: 7, fecha: "25", mes: dic, titulo: "Dos cuevas y 583 escalones", foto: assets/img/dias/08.jpg}
   - {dia: 8, fecha: "26", mes: dic, titulo: "Phong Nha", foto: assets/img/dias/09.jpg}
   - {dia: 9, fecha: "27", mes: dic, titulo: "Traslado a Ninh Bình", foto: assets/img/dias/10.jpg}
   - {dia: 10, fecha: "28", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/11.jpg}
