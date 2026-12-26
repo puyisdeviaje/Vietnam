@@ -1,14 +1,124 @@
-# Día 8 · 26 dic · Phong Nha
+# Día 8 · 26 dic · Paradise Cave
 dia: 8
 fecha: 2026-12-26
 lugar: Phong Nha
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "El Paraíso estaba bajo tierra"
+publicado: true
+extracto: "Paradise Cave a base de escalones, un café con lotos, un oso gigante y una cazuela de arroz que no sobrevivió a Hugo."
+tarjeta: fotos/portada.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
+alojamiento: "Sunrise Horizon Retreat"
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 14634
+  # coche: GPX (la vuelta, por la misma carretera) + cochecito de la cueva; a pie, sin contar el interior de la cueva (no hay GPS)
+  km: {pie: 4.9, bici: 0, coche: 51.2, bus: 0, barco: 0, tren: 0, avion: 0}
+  contadores: {pho: 1, banh_mi: 3, seven_eleven: 0, alojamientos: 0, grab: 1, centros_comerciales: 0, cafes: 4, matchas: 1}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "08:56", "pie": "Bánh mì de huevo revuelto, versión móntatelo tú mismo", "x": 60, "y": 47, "pin": "1–2", "lat": 17.6122, "lon": 106.3098}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "09:00", "vertical": true, "pie": "La fruta de Irene. El plátano, aprobado. El resto, a repartir"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "10:02", "pie": "El copiloto, tan tranquilo", "x": 46.9, "y": 16.9, "pin": "3–4", "lat": 17.638206, "lon": 106.261689}
+  - {"n": 4, "archivo": "fotos/04.jpg", "hora": "10:04", "pie": "Camino de la cueva, con las nubes a media ladera"}
+  - {"n": 5, "archivo": "fotos/05.jpg", "pie": "Las entradas", "x": 45, "y": 80, "pin": "5–8", "lat": 17.522954, "lon": 106.223343}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "10:47", "vertical": true, "pie": "Estela, en cabeza. Irene y Hugo, más arriba"}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "10:49", "vertical": true, "pie": "Y venga escalones"}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "10:53", "vertical": true, "pie": "Hugo, catálogo de otoño-invierno"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "11:11", "vertical": true, "pie": "La puerta del Paraíso", "x": 22, "y": 84, "pin": "9–33", "lat": 17.5195, "lon": 106.223}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "11:13", "vertical": true, "pie": "Selfie con las escaleras detrás"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "11:13", "vertical": true, "pie": "La bajada. Hay gente ahí al fondo"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "hora": "11:17", "vertical": true, "pie": "La entrada, desde abajo. El trocito verde es la selva"}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "11:19", "vertical": true, "pie": "O una columna o una medusa gigante"}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "11:22", "pie": "La pasarela, que sigue y sigue"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "11:28", "vertical": true, "pie": "La buena"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "11:28", "vertical": true, "pie": "Y la otra"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "11:30", "pie": "Hugo e Irene, por la pasarela"}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "11:33", "pie": "Columnas de todos los colores"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "11:38", "vertical": true, "pie": "Estela, al pie de la grande. Creemos que es la que en el plano llaman Cascada de la Vía Láctea"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "11:39", "pie": "Esto es piedra, aunque parezcan dunas"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "11:45", "vertical": true, "pie": "Hugo, Estela y yo, con sombrero prestado"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "11:46", "pie": "Hermanos en son de paz"}
+  - {"n": 23, "archivo": "fotos/23.jpg", "pie": "El cartel"}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "11:48", "vertical": true, "pie": "Hugo e Irene, en la barandilla"}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "11:50", "vertical": true, "pie": "Hugo se apodera del móvil"}
+  - {"n": 26, "archivo": "fotos/26.jpg", "hora": "11:51", "vertical": true, "pie": "Irene, a caballito de Estela"}
+  - {"n": 27, "archivo": "fotos/27.jpg", "hora": "11:53", "vertical": true, "pie": "Aquí ya no hay quien se ponga serio"}
+  - {"n": 28, "archivo": "fotos/28.jpg", "hora": "11:54", "vertical": true, "pie": "Con Irene, a la pata coja"}
+  - {"n": 29, "archivo": "fotos/29.jpg", "hora": "11:55", "vertical": true, "pie": "Final de la ópera"}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "12:12", "vertical": true, "pie": "La sala grande. Las lucecitas son la pasarela"}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "12:14", "vertical": true, "pie": "Una aguja de piedra"}
+  - {"n": 32, "archivo": "fotos/32.jpg", "pie": "Irene contando algo, Estela riéndose y Hugo atentísimo"}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "13:00", "vertical": true, "pie": "Outfit de montañero esta vez"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "14:20", "vertical": true, "pie": "Bún chả: fideos, albóndigas, ensalada y caldo", "x": 76, "y": 21, "pin": "34–37", "lat": 17.610014, "lon": 106.311787}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "14:23", "pie": "Curry de pollo"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "14:24", "vertical": true, "pie": "Dumplings al vapor"}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "14:30", "vertical": true, "pie": "El phở, con un dumpling de visita"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "14:57", "vertical": true, "pie": "Kung-fu del loto", "x": 82, "y": 33, "pin": "38–47", "lat": 17.610256, "lon": 106.310266}
+  - {"n": 39, "archivo": "fotos/39.jpg", "hora": "14:57", "pie": "Irene, impresionada. Yo, en mi papel"}
+  - {"n": 40, "archivo": "fotos/40.jpg", "hora": "15:02", "pie": "Estela, entre lotos"}
+  - {"n": 41, "archivo": "fotos/41.jpg", "hora": "15:02", "pie": "Hugo, paciencia infinita. Irene, haciendo el tonto con su gorro"}
+  - {"n": 42, "archivo": "fotos/42.jpg", "hora": "15:03", "vertical": true, "pie": "Café de coco"}
+  - {"n": 43, "archivo": "fotos/43.jpg", "hora": "15:14", "vertical": true, "pie": "Matcha con crema y galleta Biscoff"}
+  - {"n": 44, "archivo": "fotos/44.jpg", "hora": "15:15", "vertical": true, "pie": "Té con leche y perlas de tapioca"}
+  - {"n": 45, "archivo": "fotos/45.jpg", "hora": "15:15", "vertical": true, "pie": "Helado de chocolate con almendras y coco tostado"}
+  - {"n": 46, "archivo": "fotos/46.jpg", "hora": "16:01", "vertical": true, "pie": "Los cuatro, en el espejo"}
+  - {"n": 47, "archivo": "fotos/47.jpg", "hora": "16:01", "pie": "El oso, muy formal. Los del espejo, no tanto"}
+  - {"n": 48, "archivo": "fotos/48.jpg", "hora": "16:27", "pie": "El río, con las barcas azules aparcadas", "x": 74, "y": 45, "pin": "48", "lat": 17.613197, "lon": 106.31309}
+  - {"n": 49, "archivo": "fotos/49.jpg", "hora": "20:36", "pie": "Estela, delante de la vitrina. Irene, asomando", "x": 80, "y": 57, "pin": "49–54", "lat": 17.610233, "lon": 106.310905}
+  - {"n": 50, "archivo": "fotos/50.jpg", "hora": "20:37", "pie": "Tenían hasta tiramisú"}
+  - {"n": 51, "archivo": "fotos/51.jpg", "vertical": true, "pie": "La de Irene: carne picada y salchichas"}
+  - {"n": 52, "archivo": "fotos/52.jpg", "vertical": true, "pie": "La de champiñones"}
+  - {"n": 53, "archivo": "fotos/53.jpg", "vertical": true, "pie": "La avena de Hugo"}
+  - {"n": 54, "archivo": "fotos/54.jpg", "vertical": true, "pie": "Las berenjenas. Detrás, la cazuela de arroz, todavía llena"}
+
+cuerpo:
+  - {"texto": "Hoy tocaba ir al Paraíso, y al Paraíso mejor ir desayunado. En el hotel nos montamos tres bánh mì: dos de huevo revuelto y el de Estela, de huevo frito. Irene pidió fruta con yogur, se comió el plátano y repartió el resto. No le faltaba razón: el mango estaba insípido, la pitahaya es insípida de por sí y el lichi estaba más verde que el pepino de mi bánh mì. Los tres cafés, mejorables."}
+  - {"fotos": [1, 2]}
+  - {"texto": "A las 9:47 cogimos un Grab hacia Paradise Cave, Động Thiên Đường en vietnamita. Fueron 36 minutos y 271.440 dongs, con lluvia, montes por todas partes y un Buda de madera en el salpicadero velando por nosotros."}
+  - {"fotos": [3, 4]}
+  - {"texto": "Con las entradas en la mano, un cochecito nos acercó hasta el pie del monte. Desde ahí, otra vez escalones: unos 500, dicen, por mitad de la selva. Después de los 583 de ayer, ya somos profesionales."}
+  - {"fotos": [5, 6]}
+  - {"fotos": [7, 8]}
+  - {"texto": "Y arriba, la entrada al Paraíso: un agujero entre las rocas. Curiosamente, se baja."}
+  - {"fotos": [9, 10, 11]}
+  - {"texto": "La cueva la descubrieron unos espeleólogos británicos en 2005 y mide 31,4 kilómetros. En la entrada tienen los récords colgados en la pared: las estalactitas más singulares y la pasarela de madera más larga de Vietnam. Por esa pasarela fuimos nosotros."}
+  - {"fotos": [12, 13, 14]}
+  - {"texto": "Parada para la foto de familia."}
+  - {"fotos": [15, 16]}
+  - {"texto": "Es difícil explicar lo grande que es esto. Lo mejor es buscar a la persona que sale en cada foto."}
+  - {"fotos": [17, 18]}
+  - {"fotos": [19, 20]}
+  - {"fotos": [21, 22]}
+  - {"texto": "Hay carteles que piden, por favor, no trepar, no sentarse y no apoyarse en la barandilla. Cinco minutos después de leer este:"}
+  - {"fotos": [23, 24]}
+  - {"texto": "Y a partir de aquí, la cosa degeneró."}
+  - {"fotos": [25, 26, 27]}
+  - {"fotos": [28, 29]}
+  - {"texto": "Aún quedaba cueva. Más de una hora por ahí abajo, y con la boca abierta casi todo el rato."}
+  - {"fotos": [30, 31]}
+  - {"texto": "A la salida, un descanso en los bancos."}
+  - {"fotos": [32, 33]}
+  - {"texto": "El mismo conductor que nos llevó nos esperó hasta que salimos y nos trajo de vuelta. Menos mal, porque aquello está muy lejos y allí no hay nada más."}
+  - {"texto": "Comimos en el pueblo, en Madam Van: dos bún chả, rollitos fritos, curry de pollo, dumplings al vapor y un phở. Con dos zumos y el agua, 695.000 dongs."}
+  - {"texto": "**Aviso:** a partir de aquí vienen muchas fotos de comida. Tiene su explicación: salvo la excursión de la mañana a la cueva, hoy no hemos hecho mucho más. El tiempo es muy malo, está lloviendo y hace frío. Así que estamos aprovechando Phong Nha para descansar un poco también."}
+  - {"fotos": [34, 35]}
+  - {"fotos": [36, 37]}
+  - {"texto": "El postre, en Mót Kafé, un café lleno de flores de loto y de tinajas que te desean prosperidad. También tienen un sombrero cónico azul de flores, y claro, había que probárselo."}
+  - {"fotos": [38, 39]}
+  - {"fotos": [40, 41]}
+  - {"texto": "Café de coco para Estela, matcha para mí, té con perlas para Hugo y helado de chocolate para Irene."}
+  - {"fotos": [42, 43]}
+  - {"fotos": [44, 45]}
+  - {"texto": "Y antes de irnos, foto en el rincón navideño del café. Tiene árbol, espejo, un muñeco de nieve con chistera y un oso gigante con pajarita."}
+  - {"fotos": [46, 47]}
+  - {"texto": "Volvimos al hotel dando un paseo por el barrio que tenemos al lado del río."}
+  - {"fotos": [48]}
+  - {"texto": "En el hotel, sorpresa: toda la ropa de la cama, húmeda. Nadie la había mojado, es la humedad que hay en el ambiente. Aun así, siesta. Toda la tarde, y pasando un poco de frío."}
+  - {"texto": "Antes de cenar compramos cuatro bollos en una pastelería que los otros días siempre pillábamos cerrada: uno de taro, uno de coco, una tartaleta de yema como las portuguesas y un brazo de gitano de maracuyá."}
+  - {"fotos": [49, 50]}
+  - {"texto": "Y a cenar, justo al lado de donde habíamos comido, al Phong Nha Coffee Station. Tuvieron el primer horno de leña de Phong Nha, así que cayeron dos pizzas."}
+  - {"texto": "**Parte de bajas.** Mientras llegaba la cena había hambre, y fuimos dando bocaditos a los bollos. La tartaleta, que era la más pequeña, no lo superó. Del brazo de gitano queda un cuarto, del de taro un poco y del de coco casi nada."}
+  - {"fotos": [51, 52]}
+  - {"texto": "**Hugo, corresponsal gastronómico.** Tenía capricho de avena, porque no la comía desde que salimos de casa, y se pidió un *overnight oatmeal* con pitahaya, plátano y mango. Estela y yo compartimos unas berenjenas muy buenas. Él también las probó, por rigor informativo."}
+  - {"fotos": [53, 54]}
+  - {"texto": "Con las berenjenas venía una cazuela de arroz blanco, y entre las pizzas y todo lo demás dejamos más de la mitad. A Hugo le daba cosa, porque el arroz blanco es su pasión. Así que una cucharada. Bueno, otra. Venga, tercera. Y se lo acabó."}
+  - {"texto": "Según él, era lo justo después de 10.000 escalones y un millón de pasos. El móvil dice 14.634."}
