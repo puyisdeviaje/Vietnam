@@ -1,15 +1,90 @@
-# Día 9 · 27 dic · Traslado a Ninh Bình
+# Día 9 · 27 dic · De Phong Nha a Ninh Bình
 dia: 9
 fecha: 2026-12-27
 lugar: Ninh Bình
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "A Ninh Bình, en cápsula"
+publicado: true
+extracto: "La última vuelta por el río, un autobús con camas y luces de discoteca, un anfitrión sacado de Up y Hugo, el camello del desierto."
+tarjeta: fotos/portada.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
 alojamiento: "Nep's Homestay"
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 13500
+  km: {pie: 6.6, bici: 0, coche: 4.8, bus: 378, barco: 0, tren: 0, avion: 0}
+  contadores: {pho: 1, banh_mi: 2, seven_eleven: 0, alojamientos: 1, grab: 1, centros_comerciales: 0, cafes: 3, matchas: 1}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "10:30", "pie": "La puerta de Phong Nha", "x": 48, "y": 92, "pin": "1–21", "lat": 17.606771, "lon": 106.300822}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "10:31", "vertical": true, "pie": "De obras en el río. Parece que montan un escenario de bambú"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "10:52", "pie": "Irene, riéndose. Yo, a lo mío"}
+  - {"n": 4, "archivo": "fotos/04.jpg", "hora": "10:53", "pie": "El río Son, con la flota aparcada"}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "10:53", "vertical": true, "pie": "Yo, en plena explicación"}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "10:55", "vertical": true, "pie": "Con el río detrás"}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "10:56", "pie": "Irene, posando en serio"}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "10:57", "vertical": true, "pie": "La orilla, un domingo por la mañana"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "10:58", "vertical": true, "pie": "Estela, al sol"}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "10:58", "pie": "Irene y Estela"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "10:59", "pie": "El vigilante, de servicio"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "hora": "10:59", "pie": "Irene, estudiando la hamaca"}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "10:59", "pie": "Irene, dando su opinión"}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "11:00", "vertical": true, "pie": "El fotógrafo, por duplicado"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "11:01", "pie": "Mirando el río. La bola oscura del árbol creemos que es un hormiguero"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "11:02", "vertical": true, "pie": "Irene, haciendo amigos"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "11:03", "pie": "Una de las barcas de las cuevas"}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "11:04", "pie": "Un pollo en la edad del pavo"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "11:15", "vertical": true, "pie": "Estela, por la calle principal"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "11:17", "pie": "Una polilla, o eso creemos, vestida de fiesta"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "11:21", "pie": "De vuelta, con mensaje en la espalda"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "12:13", "pie": "Mót Kafé, todo para mí", "x": 69, "y": 82, "pin": "22–23", "lat": 17.610192, "lon": 106.310349}
+  - {"n": 23, "archivo": "fotos/23.jpg", "vertical": true, "pie": "El matcha, en la parada del autobús. La cueva del fondo es un póster"}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "12:54", "pie": "Mi cabina, con luces de discoteca", "x": 71, "y": 92, "pin": "24–27", "lat": 17.609599, "lon": 106.31482}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "12:55", "vertical": true, "pie": "El pasillo, desde mi ventana"}
+  - {"n": 26, "archivo": "fotos/26.jpg", "vertical": true, "pie": "Hugo, asomado. Irene, grabando"}
+  - {"n": 27, "archivo": "fotos/27.jpg", "pie": "Estela, instalada"}
+  - {"n": 28, "archivo": "fotos/28.jpg", "pie": "Un lago, desde la cabina", "x": 36, "y": 28, "pin": "28–29", "lat": 19.668954, "lon": 105.669169}
+  - {"n": 29, "archivo": "fotos/29.jpg", "pie": "Los arrozales, al atardecer"}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "19:29", "vertical": true, "pie": "La piscina, en verde", "x": 62, "y": 5, "pin": "30–31", "lat": 20.233305, "lon": 105.942329}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "19:30", "vertical": true, "pie": "Y quince segundos después, en azul"}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "20:30", "vertical": true, "pie": "La mano de Estela, la mía y una hoja", "x": 62, "y": 14, "pin": "32–39", "lat": 20.237699, "lon": 105.939062}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "20:32", "vertical": true, "pie": "Estela y otra hoja, para que se vea el tamaño"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "20:56", "pie": "Tofu con piña. Con palillos queda mejor"}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "21:00", "pie": "Rollitos de carne en hoja. Los pepinos, en forma de corazón"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "21:03", "pie": "Langostinos rebozados"}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "21:04", "vertical": true, "pie": "Ensalada de papaya con pollo"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "21:07", "vertical": true, "pie": "Fideos salteados con huevo"}
+  - {"n": 39, "archivo": "fotos/39.jpg", "hora": "21:28", "vertical": true, "pie": "Hugo, el camello del desierto"}
+
+cuerpo:
+  - {"texto": "Último día en Phong Nha, y sin madrugar: nos levantamos sobre las ocho y desayunamos con calma en el hotel. Dos bánh mì, un crepe de plátano, un phở para Hugo, tres cafés y un agua."}
+  - {"texto": "Con las maletas ya hechas, nos fuimos a dar la última vuelta por la zona del río. Y por fin hacía mejor tiempo, así que ya no me dio palo sacar la cámara. La llevaba Hugo, y por eso solo sale en los cristales."}
+  - {"fotos": [1, 2]}
+  - {"fotos": [3, 4]}
+  - {"fotos": [5, 6]}
+  - {"fotos": [7, 8]}
+  - {"fotos": [9, 10]}
+  - {"texto": "Por el camino también había vecinos."}
+  - {"fotos": [11, 12, 13]}
+  - {"fotos": [14, 15, 16]}
+  - {"fotos": [17, 18]}
+  - {"texto": "De vuelta al hotel, parada en un minimarket a por provisiones para el autobús. Recogimos las maletas, y todavía hubo tiempo de pasar por el sitio de los bollos. A estas alturas ya somos de la casa."}
+  - {"fotos": [19, 20, 21]}
+  - {"texto": "Yo tenía otra cuenta pendiente: el matcha de Mót Kafé, el café de los lotos de ayer. La parada del autobús estaba justo al lado, así que cayó otro."}
+  - {"fotos": [22, 23]}
+  - {"texto": "El autobús no era un autobús cualquiera. Era de cabinas: cuatro individuales, todas en el piso de arriba, con cama, cortina, pantalla y luces de colores. 2.583.000 dongs los cuatro."}
+  - {"texto": "Tenía que salir a la una y media, pero a las 12:52 ya estábamos en marcha. Menos mal que ya habíamos subido."}
+  - {"fotos": [24, 25]}
+  - {"fotos": [26, 27]}
+  - {"texto": "Fueron 378 kilómetros hacia el norte en unas cinco horas, tumbados y mirando por la ventana."}
+  - {"texto": "Desde la carretera vimos en algunos arrozales una especie de miniinvernaderos. Son, casi seguro, semilleros de arroz. Los tapan con plástico para que el frío no estropee los brotes y, cuando han crecido un poco, los trasplantan a las parcelas inundadas."}
+  - {"fotos": [28, 29]}
+  - {"texto": "Llegamos a Ninh Bình a las 17:47, y un Grab nos llevó al alojamiento, Nep's Homestay, por 80.080 dongs. El sitio es muy guay. El dueño es muy simpático y muy joven, de 25 o 26 años, y es clavadito a Russell, el niño explorador de *Up*."}
+  - {"texto": "Tiene piscina exterior, y la piscina cambia de color."}
+  - {"fotos": [30, 31]}
+  - {"texto": "Cenamos cerca del alojamiento, en Family Garden. Muy bonito, y con unas alocasias impresionantes."}
+  - {"fotos": [32, 33]}
+  - {"texto": "Tofu con piña para mí, ensalada de papaya con pollo para Hugo y langostinos para Estela. Y en la mesa, también, unos rollitos de carne envueltos en hoja y unos fideos con huevo y verduras. Cinco platos para cuatro."}
+  - {"fotos": [34, 35, 36]}
+  - {"fotos": [37, 38]}
+  - {"texto": "A la vuelta había que llevar agua, y Hugo encontró la solución: cuatro botellas en los bolsillos de atrás. Irene le iba metiendo más, hasta que él protestó: «¡Me van a romper los bolsillos!»."}
+  - {"fotos": [39]}
+  - {"texto": "El móvil dice 13.500 pasos. No está mal, para un día con cinco horas de cama."}
