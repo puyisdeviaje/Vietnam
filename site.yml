@@ -44,7 +44,7 @@ calendario:
   - {dia: 7, fecha: "25", mes: dic, titulo: "Dos cuevas y 583 escalones", foto: assets/img/dias/08.jpg}
   - {dia: 8, fecha: "26", mes: dic, titulo: "El Paraíso estaba bajo tierra", foto: assets/img/dias/09.jpg}
   - {dia: 9, fecha: "27", mes: dic, titulo: "A Ninh Bình, en cápsula", foto: assets/img/dias/10.jpg}
-  - {dia: 10, fecha: "28", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/11.jpg}
+  - {dia: 10, fecha: "28", mes: dic, titulo: "A remo, a pedal y 350 escalones", foto: assets/img/dias/11.jpg}
   - {dia: 11, fecha: "29", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/12.jpg}
   - {dia: 12, fecha: "30", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/13.jpg}
   - {dia: 13, fecha: "31", mes: dic, titulo: "Nochevieja en Hanói", foto: assets/img/dias/14.jpg}

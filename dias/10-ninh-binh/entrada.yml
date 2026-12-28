@@ -2,13 +2,169 @@
 dia: 10
 fecha: 2026-12-28
 lugar: Ninh Bình
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "A remo, a pedal y 350 escalones"
+publicado: true
+extracto: "Cuatro bicis que al principio fueron dos, una barca entre montes y cuevas, un caballo con muy buena dentadura y la casa más rara de Vietnam."
+tarjeta: fotos/portada.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
+alojamiento: "Nep's Homestay"
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 12728
+  km: {pie: 5.4, bici: 17.0, coche: 0, bus: 0, barco: 5.6, tren: 0, avion: 0}
+  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0, centros_comerciales: 0, cafes: 3, matchas: 0}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "08:45", "vertical": true, "pie": "La «tarta de fresa» de la carta", "x": 91, "y": 88.5, "pin": "1–2", "lat": 20.233313, "lon": 105.942505}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "09:08", "pie": "Las cuatro, por fin. Hugo, esperando a la prensa"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "10:03", "pie": "Hugo, en el puente de Tràng An", "x": 50, "y": 56.5, "pin": "3–6", "lat": 20.253267, "lon": 105.918266}
+  - {"n": 4, "archivo": "fotos/04.jpg", "pie": "Con su hermana, y con los montes de fondo"}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "10:05", "pie": "Entre banderas"}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "10:11", "vertical": true, "pie": "Estela, encantada. Yo, para el carné"}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "10:18", "pie": "Reman sentados y mirando hacia delante", "x": 29, "y": 56.5, "pin": "7–8", "lat": 20.254276, "lon": 105.914451}
+  - {"n": 8, "archivo": "fotos/08.jpg", "pie": "La primera cueva. El techo queda ahí mismo"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "pie": "El templo de Cao Sơn, con su monte detrás", "x": 22, "y": 62.5, "pin": "9–19", "lat": 20.251556, "lon": 105.913263}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "10:29", "vertical": true, "pie": "El jarrón le saca una cabeza. Pero la «Limited Edition» es ella"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "10:31", "vertical": true, "pie": "Cao Sơn, con todo su ejército detrás"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "pie": "Un dragón y un fénix, cara a cara en el tejado"}
+  - {"n": 13, "archivo": "fotos/13.jpg", "pie": "La merienda de los dioses: pomelos, pitahayas y dos torres de galletas"}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "10:37", "pie": "Y un billete en el plato, por si acaso"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "vertical": true, "pie": "Hugo, con la tortuga. En Hanói los estudiantes les tocaban la cabeza para aprobar"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "10:42", "pie": "El patio, desde dentro"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "10:43", "vertical": true, "pie": "Irene, haciendo sonar el cuenco"}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "10:43", "vertical": true, "pie": "Porcelana de templo: unos señores bebiendo en el campo y dos niños que les traen la tinaja. El poema viene a decir: «Tres mil copas, y los refinados disfrutan a sus anchas»"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "10:44", "vertical": true, "pie": "Hugo, en la portada de su primer disco"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "10:47", "vertical": true, "pie": "Estela, a los remos", "x": 43, "y": 65.5, "pin": "20–24", "lat": 20.250808, "lon": 105.914659}
+  - {"n": 21, "archivo": "fotos/21.jpg", "vertical": true, "pie": "Y yo, ganándome el jornal"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "10:49", "pie": "Dentro de la cueva. Ella, muy digna. Yo, no tanto"}
+  - {"n": 23, "archivo": "fotos/23.jpg", "pie": "El de delante, entre bombillas"}
+  - {"n": 24, "archivo": "fotos/24.jpg", "pie": "Y la salida"}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "10:53", "pie": "Aquí uno se siente pequeño", "x": 21, "y": 68.5, "pin": "25–28", "lat": 20.247444, "lon": 105.913887}
+  - {"n": 26, "archivo": "fotos/26.jpg", "hora": "10:55", "vertical": true, "pie": "Un pabellón en medio del agua"}
+  - {"n": 27, "archivo": "fotos/27.jpg", "hora": "10:58", "pie": "El mismo, de cerca"}
+  - {"n": 28, "archivo": "fotos/28.jpg", "hora": "10:59", "pie": "Otra cueva: 320 metros"}
+  - {"n": 29, "archivo": "fotos/29.jpg", "pie": "De la oscuridad, a la luz", "x": 33, "y": 84, "pin": "29–33", "lat": 20.245522, "lon": 105.908721}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "11:14", "pie": "Un peñón, y debajo, hormiguitas de color naranja"}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "11:15", "pie": "Nenúfares, en la orilla"}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "11:16", "vertical": true, "pie": "Estela, en su salsa"}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "11:20", "pie": "En una casa de barro y cañas"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "pie": "Hugo, bajo los árboles", "x": 8, "y": 72.5, "pin": "34–37", "lat": 20.246004, "lon": 105.9048}
+  - {"n": 35, "archivo": "fotos/35.jpg", "pie": "El templo de Suối Tiên, con su grulla"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "pie": "Quý Minh y su mujer, creemos"}
+  - {"n": 37, "archivo": "fotos/37.jpg", "vertical": true, "pie": "Yo, muy bien escondido"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "11:45", "vertical": true, "pie": "Primer intento. Irene, muy sorprendida", "x": 21, "y": 78.5, "pin": "38–43", "lat": 20.244827, "lon": 105.908879}
+  - {"n": 39, "archivo": "fotos/39.jpg", "hora": "11:45", "pie": "Segundo intento. Mejor"}
+  - {"n": 40, "archivo": "fotos/40.jpg", "hora": "11:48", "pie": "Y muy formales, de verdad"}
+  - {"n": 41, "archivo": "fotos/41.jpg", "pie": "Sin prisa"}
+  - {"n": 42, "archivo": "fotos/42.jpg", "hora": "11:49", "pie": "Montes azules"}
+  - {"n": 43, "archivo": "fotos/43.jpg", "vertical": true, "pie": "Irene, haciendo su turno"}
+  - {"n": 44, "archivo": "fotos/44.jpg", "pie": "Hugo, revisándole la dentadura. El caballo, encantado", "x": 43, "y": 72.5, "pin": "44–47", "lat": 20.247738, "lon": 105.914548}
+  - {"n": 45, "archivo": "fotos/45.jpg", "pie": "Los reyes Trần, en fila"}
+  - {"n": 46, "archivo": "fotos/46.jpg", "pie": "Las chozas de cono"}
+  - {"n": 47, "archivo": "fotos/47.jpg", "pie": "Y una bien grande"}
+  - {"n": 48, "archivo": "fotos/48.jpg", "pie": "La hora punta. Lo del fondo es un tejado de paja gigantesco, todavía en obras", "x": 53, "y": 69.5, "pin": "48", "lat": 20.249264, "lon": 105.917317}
+  - {"n": 49, "archivo": "fotos/49.jpg", "hora": "12:58", "vertical": true, "pie": "El comité de bienvenida", "x": 56, "y": 62.5, "pin": "49–52", "lat": 20.25263, "lon": 105.917991}
+  - {"n": 50, "archivo": "fotos/50.jpg", "pie": "Irene y Hugo, señalando a la culpable"}
+  - {"n": 51, "archivo": "fotos/51.jpg", "vertical": true, "pie": "Y uno grande hecho de pequeños"}
+  - {"n": 52, "archivo": "fotos/52.jpg", "pie": "Farolillos, desde abajo"}
+  - {"n": 53, "archivo": "fotos/53.jpg", "pie": "Irene, en su hamaca. La almohada es el plumas de Hugo", "x": 21, "y": 38.5, "pin": "53–58", "lat": 20.267488, "lon": 105.914874}
+  - {"n": 54, "archivo": "fotos/54.jpg", "hora": "14:14", "vertical": true, "pie": "La hamburguesa de Estela"}
+  - {"n": 55, "archivo": "fotos/55.jpg", "hora": "14:15", "vertical": true, "pie": "Los dos bún chả"}
+  - {"n": 56, "archivo": "fotos/56.jpg", "hora": "14:40", "pie": "Hugo, vestido para comer"}
+  - {"n": 57, "archivo": "fotos/57.jpg", "pie": "Y Hugo, vestido para pescar"}
+  - {"n": 58, "archivo": "fotos/58.jpg", "pie": "Los nenúfares del estanque"}
+  - {"n": 59, "archivo": "fotos/59.jpg", "pie": "El río, llegando a Hoa Lư", "x": 34, "y": 15.5, "pin": "59–61", "lat": 20.284253, "lon": 105.908579}
+  - {"n": 60, "archivo": "fotos/60.jpg", "pie": "En el puente de Hoa Lư"}
+  - {"n": 61, "archivo": "fotos/61.jpg", "vertical": true, "pie": "La puerta de la vieja capital. Irene, con un gorro que nos suena"}
+  - {"n": 62, "archivo": "fotos/62.jpg", "pie": "El camino del templo", "x": 10, "y": 8, "pin": "62–70", "lat": 20.285708, "lon": 105.905989}
+  - {"n": 63, "archivo": "fotos/63.jpg", "vertical": true, "pie": "Hugo, al otro lado del umbral. Hay que saltarlo"}
+  - {"n": 64, "archivo": "fotos/64.jpg", "hora": "16:11", "vertical": true, "pie": "El suelo del palacio, del siglo X"}
+  - {"n": 65, "archivo": "fotos/65.jpg", "pie": "Irene, al sol"}
+  - {"n": 66, "archivo": "fotos/66.jpg", "pie": "Hugo, contra el mismo muro"}
+  - {"n": 67, "archivo": "fotos/67.jpg", "pie": "Hugo y Estela, con los nenúfares"}
+  - {"n": 68, "archivo": "fotos/68.jpg", "vertical": true, "pie": "El monte, en el estanque"}
+  - {"n": 69, "archivo": "fotos/69.jpg", "hora": "16:28", "vertical": true, "pie": "La «cama del dragón»: una losa de piedra tallada, tesoro nacional"}
+  - {"n": 70, "archivo": "fotos/70.jpg", "pie": "Los cinco colores son los cinco elementos. Y los caracteres, 太平, «gran paz»: el nombre que eligió el rey Đinh para su reinado"}
+  - {"n": 71, "archivo": "fotos/71.jpg", "pie": "Arriba. Hugo e Irene, enteros", "x": 12, "y": 16, "pin": "71–78", "lat": 20.283422, "lon": 105.907193}
+  - {"n": 72, "archivo": "fotos/72.jpg", "pie": "Y nosotros, disimulando"}
+  - {"n": 73, "archivo": "fotos/73.jpg", "pie": "Incienso para el rey"}
+  - {"n": 74, "archivo": "fotos/74.jpg", "pie": "Irene, poniendo el suyo"}
+  - {"n": 75, "archivo": "fotos/75.jpg", "pie": "La cúpula, desde el mirador"}
+  - {"n": 76, "archivo": "fotos/76.jpg", "pie": "La misma, más cerca"}
+  - {"n": 77, "archivo": "fotos/77.jpg", "pie": "La aguja, hacia el otro lado"}
+  - {"n": 78, "archivo": "fotos/78.jpg", "pie": "Y de cerca"}
+  - {"n": 79, "archivo": "fotos/79.jpg", "hora": "18:58", "vertical": true, "pie": "Carambola y pipas de girasol con sabor a coco", "x": 72, "y": 94, "pin": "79–82", "lat": 20.235044, "lon": 105.941461}
+  - {"n": 80, "archivo": "fotos/80.jpg", "hora": "21:32", "vertical": true, "pie": "De mango y coco"}
+  - {"n": 81, "archivo": "fotos/81.jpg", "hora": "21:32", "vertical": true, "pie": "El de plátano y, detrás, el de muchas cosas"}
+  - {"n": 82, "archivo": "fotos/82.jpg", "hora": "21:50", "pie": "La cena"}
+
+cuerpo:
+  - {"texto": "Hoy no había prisa por madrugar. Las bicis nos las traían al alojamiento, y no iban a llegar temprano. A las nueve menos cuarto habían aparecido dos de cuatro, así que desayunamos con calma."}
+  - {"texto": "Primero hubo que descifrar la carta, que estaba escrita a mano y era bastante críptica. Estela sacó un bánh cuốn: rollitos de masa de arroz con un caldito para mojar y salchicha vietnamita. Yo, un sándwich de huevo. Irene y Hugo pidieron «tarta de fresa», y lo que vino fue un sándwich de mermelada con plátano, crema de cacahuete, lechuga y perejil. Bonita combinación. Y de fruta, sandía para todos, que estaba buena."}
+  - {"fotos": [1]}
+  - {"texto": "Las otras dos bicis llegaron poco después. Eso sí, tres de chico y una de chica, que no era lo que habíamos contratado, y a Estela y a Irene les iban altísimas. Pedimos que nos cambiaran una. Son eléctricas, así que lo de presumir de piernas lo dejo para más tarde."}
+  - {"fotos": [2]}
+  - {"texto": "En poco más de un cuarto de hora estábamos en **Tràng An**. Las bicis se quedan en un aparcamiento, las entradas las compramos por internet y las imprimimos allí mismo, en una máquina. Todo muy bien organizado, y enseguida a la barca."}
+  - {"fotos": [3, 4]}
+  - {"fotos": [5, 6]}
+  - {"texto": "Hay varias rutas, y elegimos la 2 porque era la que más templos tenía. Se va por el río, de islita en islita, y por debajo de los montes."}
+  - {"texto": "Nos chocó que remen hacia delante. Es incomodísimo, pero es la única manera que tienen de ver por dónde van."}
+  - {"fotos": [7, 8]}
+  - {"texto": "La primera parada es el templo de **Cao Sơn**. Según el panel, Cao Sơn y su hermano pequeño, Quý Minh, eran hijos de campesinos y fortísimos. Un día estaban peleándose con un tigre a mano limpia cuando los vio Tản Viên, el yerno del rey, que andaba de caza. Le cayeron tan bien que se hicieron hermanos jurados. Ganaron una guerra juntos, los dos hermanos subieron al cielo, y hoy los tres son las tres cumbres del monte Ba Vì."}
+  - {"fotos": [9, 10]}
+  - {"fotos": [11, 12]}
+  - {"texto": "Lo que más gracia nos hace son las ofrendas. Hay fruta, flores y billetes, pero también galletas de marca, y hemos visto Coca-Cola y Pepsi. Nos recordó al Día de Muertos de México."}
+  - {"fotos": [13, 14, 15]}
+  - {"fotos": [16, 17]}
+  - {"fotos": [18, 19]}
+  - {"texto": "De vuelta en la barca, remamos bastante. Nos daba un poco de palo el palizón que se estaba pegando la señora."}
+  - {"fotos": [20, 21, 22]}
+  - {"fotos": [23, 24]}
+  - {"fotos": [25, 26, 27]}
+  - {"fotos": [28, 29, 30]}
+  - {"fotos": [31, 32, 33]}
+  - {"texto": "El segundo templo, **Suối Tiên**, es el del hermano pequeño, el otro del tigre."}
+  - {"fotos": [34, 35]}
+  - {"fotos": [36, 37]}
+  - {"texto": "Para Estela, la barca está siendo de lo mejor del viaje. Y además hizo muy buen día."}
+  - {"fotos": [38, 39, 40]}
+  - {"fotos": [41, 42, 43]}
+  - {"texto": "La última parada, **Vũ Lâm**, tiene la mejor historia. En el siglo XIII, cuando los mongoles invadieron el país, los reyes Trần dejaron vacía la capital y se escondieron aquí: los montes por murallas, los ríos por caminos y las cuevas por palacios. Los caballos mongoles, que venían de comerse medio mundo, ni trepaban, ni cruzaban el barro, ni nadaban."}
+  - {"texto": "Uno de aquellos reyes, después de la primera guerra, le dejó el trono a su hijo con 40 años y se vino aquí a hacerse monje."}
+  - {"fotos": [44, 45]}
+  - {"texto": "Justo detrás hay unas chozas de paja en forma de cono. En 2017 montaron en esta misma zona el poblado de *Kong: La Isla Calavera*, con unas cuarenta como estas, y en 2019 anunciaron que lo desmontaban. No sabemos si estas son las de entonces. Pero la forma es la misma, y el sitio también."}
+  - {"fotos": [46, 47, 48]}
+  - {"texto": "Fueron dos horas y cuarenta minutos, paradas incluidas. En el embarcadero nos esperaban unas carpas con mucha hambre y un edificio lleno de farolillos."}
+  - {"fotos": [49, 50]}
+  - {"fotos": [51, 52]}
+  - {"texto": "Otra vez en bici, diez minutos, hasta el **Forest Sunset**, un restaurante con estanque, hamacas y cabañas de paja."}
+  - {"fotos": [53]}
+  - {"texto": "Dos bún chả, una hamburguesa de pollo para Estela y, para Hugo, un bún gà, que son fideos con pollo. Eso creemos, porque la conversación fue así: «Bucha. No, bunga. No, bunga no, ya no sí». Y cuatro batidos: dos de plátano, uno de mango y uno de plátano y maracuyá."}
+  - {"fotos": [54, 55, 56]}
+  - {"texto": "Después cayeron diez minutitos de siesta al sol. Hugo se puso a pescar, que las cañas eran gratis."}
+  - {"fotos": [57, 58]}
+  - {"texto": "Por la tarde pedaleamos hasta **Hoa Lư**, la capital de Vietnam hace mil años, del 968 al 1010. La puso aquí el rey Đinh, que según la leyenda de niño cuidaba búfalos y jugaba a las batallas con banderas de junco."}
+  - {"fotos": [59, 60, 61]}
+  - {"texto": "Se puede entrar con las bicis, y la vimos de arriba abajo. Los templos de ahora son del siglo XVII, construidos encima de los palacios de aquella época."}
+  - {"texto": "Las puertas no llegan al suelo: hay que pasar por encima de un umbral bien alto. Dicen que es para que no entren los malos espíritus."}
+  - {"fotos": [62, 63]}
+  - {"fotos": [64, 65, 66]}
+  - {"fotos": [67, 68]}
+  - {"fotos": [69, 70]}
+  - {"texto": "Nos quedaba el postre: el monte **Mã Yên**. Unos 350 escalones, empinados y bastante altos, nada que ver con los escaloncitos de la cueva del otro día. Aquí la bici eléctrica no ayuda."}
+  - {"texto": "Arriba está la tumba del rey Đinh. Hugo e Irene le pusieron incienso."}
+  - {"fotos": [71, 72]}
+  - {"fotos": [73, 74]}
+  - {"texto": "Y desde allí arriba se ven dos edificios que no pegan nada con el resto."}
+  - {"texto": "El de la cúpula se parece al Vaticano, y no es casualidad: está inspirado en San Pedro. Pero no es una iglesia. **Es una casa.** Se la hizo un empresario del cemento, y es tan alta como un edificio de 18 pisos."}
+  - {"fotos": [75, 76]}
+  - {"texto": "El otro sí que es una iglesia, la de Lãng Vân. Dicen que es la más grande de Vietnam: caben 5.000 personas, la torre mide unos 110 metros y la inauguraron hace un año, en diciembre de 2025."}
+  - {"fotos": [77, 78]}
+  - {"texto": "O sea, que desde la tumba de un rey de hace mil años se ven un palacio y una iglesia que no tienen ni diez."}
+  - {"texto": "Volvimos pedaleando y llegamos justo antes de que se hiciera de noche. La madre del dueño, que es un encanto, nos dio toallas y nos invitó a probar la carambola. Y en la entrada nos quedamos un rato, con una cervecita y unas pipas de girasol con sabor a coco. Existen."}
+  - {"fotos": [79]}
+  - {"texto": "Cenamos en **Tom Bob**, a cuatro pasos del alojamiento, con el UNO en la mesa. De beber, smoothies: dos de mango y coco, uno de plátano y otro de muchas cosas. Que llevaba plátano, café, sirope de chocolate, leche de coco… y más cosas, no sé."}
+  - {"fotos": [80, 81]}
+  - {"texto": "Y de cenar, rollitos frescos de gambas y de pollo, tofu con tomate, un filete empanado con patatas y un bol de arroz para todos."}
+  - {"fotos": [82]}
+  - {"texto": "Cuando volvimos, a las diez y media de la noche, allí estaba el chaval de las bicis con la que había que cambiar. Había dicho que vendría hacía no sé cuántas horas. Y en vez de llamarnos y decir «ya estoy por aquí», ahí seguía, esperando, el zagal."}
+  - {"texto": "El móvil dice 12.728 pasos. Y eso que buena parte del día la pasamos sentados: en la barca, en la bici o en la hamaca."}
