@@ -57,6 +57,12 @@
 {% for b in e.cuerpo %}
   {% if b.texto %}
   <div class="texto">{{ b.texto | md }}</div>
+  {% elif b.nota %}
+  <aside class="nota">
+    <p class="nota__etiqueta">{{ b.etiqueta or 'Nota histórica' }}</p>
+    <h3 class="nota__titulo">{{ b.nota }}</h3>
+    {{ b.historia | md }}
+  </aside>
   {% elif b.asalto %}
   <h2 class="asalto"><span class="asalto__n">Asalto {{ b.asalto }}</span>{{ b.titulo }}</h2>
   {% elif b.cartel %}

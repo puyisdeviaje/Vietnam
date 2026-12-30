@@ -113,6 +113,10 @@ a:hover{color:var(--acento-hover)}
 .texto p:first-child{font-size:21px;color:var(--texto)}
 .texto blockquote{margin:0 0 22px;padding:20px 24px;border-left:3px solid var(--acento,#ff8a5b);background:rgba(255,255,255,.04);border-radius:0 12px 12px 0}
 .texto blockquote p,.texto blockquote p:first-child{margin:0;font-size:18px;font-style:italic;color:var(--texto-2)}
+.nota{width:100%;max-width:812px;margin:0 auto;padding:26px 28px 10px;background:#1A211E;border:1px solid var(--linea);border-top:3px solid var(--acento);border-radius:0 0 12px 12px}
+.nota__etiqueta{margin:0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.nota__titulo{margin:8px 0 14px;font-family:var(--display);font-weight:700;font-size:24px;line-height:1.2;color:var(--texto)}
+.nota p:not(.nota__etiqueta){margin:0 0 16px;font-size:17px;line-height:1.65;color:var(--texto-2)}
 .cuerpo{display:flex;flex-direction:column;gap:56px;padding-top:56px;padding-bottom:24px}
 .foto{margin:0;scroll-margin-top:24px}
 .foto img{width:100%;border-radius:6px;cursor:zoom-in}

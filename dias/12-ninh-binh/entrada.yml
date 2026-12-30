@@ -2,13 +2,214 @@
 dia: 12
 fecha: 2026-12-30
 lugar: Ninh Bình
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "Gritos al cielo y 72 tortugas"
+publicado: true
+extracto: "Un parque entero para cuatro, una olla de diez toneladas, un beso a un monstruo, un baño de pies con solera y una moraleja."
+tarjeta: fotos/portada.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
+alojamiento: "Nep's Homestay"
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 20221
+  km: {pie: 9.4, bici: 0, coche: 33.5, bus: 15.0, barco: 0, tren: 0, avion: 0}
+  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 2, centros_comerciales: 0, cafes: 6, matchas: 0, tortugas: 72}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "08:22", "pie": "No veo, no oigo, no hablo. Y el cuarto, a lo suyo", "x": 80, "y": 14, "pin": "1–2", "lat": 20.291207, "lon": 105.878508}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "08:22", "pie": "El dios de la riqueza, con su lingote. Las gafas son del conductor"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "08:50", "pie": "Aquí ya han cambiado de año", "x": 14, "y": 60, "pin": "3–4", "lat": 20.267077, "lon": 105.862232}
+  - {"n": 4, "archivo": "fotos/04.jpg", "hora": "09:13", "pie": "Hora punta"}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "09:21", "vertical": true, "pie": "Mirar es gratis", "x": 56, "y": 74.5, "pin": "5–22", "lat": 20.25808, "lon": 105.878573}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "09:24", "pie": "La Gran Perola, con tres garbanzos"}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "09:24", "pie": "De cerca. En el panel cuentan lo del tigre"}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "09:25", "vertical": true, "pie": "La puerta de la Tierra. Y otra que barre, como Irene ayer"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "09:28", "vertical": true, "pie": "La segunda puerta es la de los Hombres. La cruza una mujer"}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "09:31", "pie": "Esos dos puntitos son Hugo e Irene"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "09:32", "pie": "Los mandarines y los pomelos"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "hora": "09:33", "pie": "Hugo, con la perola para la paella del domingo"}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "09:37", "vertical": true, "pie": "El tejado y el monte"}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "09:38", "vertical": true, "pie": "Irene mira al horizonte"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "09:38", "pie": "Los reyes, con más pomelos"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "09:40", "vertical": true, "pie": "Hugo mira a la cámara"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "09:44", "pie": "La puerta del Cielo"}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "09:45", "pie": "¿Y todo eso hay que subirlo?"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "09:49", "vertical": true, "pie": "Lo que se ve al llegar al cielo"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "09:49", "vertical": true, "pie": "Estela, recién llegada al cielo"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "09:50", "vertical": true, "pie": "Relaciones diplomáticas"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "09:50", "vertical": true, "pie": "Los dos, de la mano"}
+  - {"n": 23, "archivo": "fotos/23.jpg", "hora": "09:51", "vertical": true, "pie": "Las puertas y, en medio, Estela", "x": 65, "y": 84.5, "pin": "23–33", "lat": 20.257794, "lon": 105.880333}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "09:52", "vertical": true, "pie": "La piedra sagrada"}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "09:57", "vertical": true, "pie": "Buscad a Irene"}
+  - {"n": 26, "archivo": "fotos/26.jpg", "hora": "09:59", "pie": "Dos guardianes y dos aspirantes al puesto"}
+  - {"n": 27, "archivo": "fotos/27.jpg", "hora": "09:59", "vertical": true, "pie": "El que manda allí arriba"}
+  - {"n": 28, "archivo": "fotos/28.jpg", "hora": "09:59", "pie": "Una pared entera de gente rezando. Y un conejo"}
+  - {"n": 29, "archivo": "fotos/29.jpg", "hora": "10:00", "vertical": true, "pie": "La banda"}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "10:02", "pie": "Los casamenteros"}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "10:03", "pie": "El Emperador de Jade, con su departamento de contabilidad"}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "10:05", "vertical": true, "pie": "Todo esto, para nosotros"}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "10:10", "pie": "Hugo y Estela, en el balcón"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "10:11", "pie": "El altar del Cielo", "x": 73, "y": 75, "pin": "34–38", "lat": 20.257625, "lon": 105.882167}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "10:14", "vertical": true, "pie": "No estábamos solos del todo"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "10:15", "vertical": true, "pie": "Hugo y yo, con las vistas"}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "10:16", "vertical": true, "pie": "Hugo baja las escaleras así"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "10:22", "pie": "A la sombra"}
+  - {"n": 39, "archivo": "fotos/39.jpg", "hora": "10:44", "pie": "Estela e Irene ya se saben los pasos", "x": 88, "y": 79, "pin": "39–50", "lat": 20.256722, "lon": 105.886626}
+  - {"n": 40, "archivo": "fotos/40.jpg", "hora": "10:44", "pie": "Los zancos, en primer plano, a la espera"}
+  - {"n": 41, "archivo": "fotos/41.jpg", "hora": "10:49", "pie": "Hugo apunta. Irene supervisa"}
+  - {"n": 42, "archivo": "fotos/42.jpg", "hora": "10:50", "pie": "El tejado lleva la cuenta de los fallos"}
+  - {"n": 43, "archivo": "fotos/43.jpg", "hora": "10:56", "pie": "El barquero"}
+  - {"n": 44, "archivo": "fotos/44.jpg", "hora": "11:00", "pie": "Estela, en la luna"}
+  - {"n": 45, "archivo": "fotos/45.jpg", "hora": "11:10", "vertical": true, "pie": "El canal"}
+  - {"n": 46, "archivo": "fotos/46.jpg", "hora": "11:18", "vertical": true, "pie": "No los encontraréis nunca"}
+  - {"n": 47, "archivo": "fotos/47.jpg", "hora": "11:18", "pie": "También sirve de paraguas"}
+  - {"n": 48, "archivo": "fotos/48.jpg", "hora": "11:26", "vertical": true, "pie": "Estela, subida a un banco. Yo, no"}
+  - {"n": 49, "archivo": "fotos/49.jpg", "hora": "11:33", "pie": "Uy"}
+  - {"n": 50, "archivo": "fotos/50.jpg", "hora": "11:50", "pie": "El baile de los bambús: las cañas se abren y se cierran, y tú saltas"}
+  - {"n": 51, "archivo": "fotos/51.jpg", "hora": "12:40", "pie": "Hugo e Irene, a contraluz", "x": 41, "y": 25.5, "pin": "51–53", "lat": 20.280592, "lon": 105.868337}
+  - {"n": 52, "archivo": "fotos/52.jpg", "hora": "12:42", "pie": "Estela y la bolsa"}
+  - {"n": 53, "archivo": "fotos/53.jpg", "hora": "12:42", "vertical": true, "pie": "Banderas budistas, la hoz y el martillo, todo en el mismo pasillo"}
+  - {"n": 54, "archivo": "fotos/54.jpg", "hora": "12:50", "vertical": true, "pie": "Hugo, trabajando", "x": 43, "y": 32, "pin": "54–63", "lat": 20.275568, "lon": 105.866045}
+  - {"n": 55, "archivo": "fotos/55.jpg", "hora": "12:54", "pie": "El Buda de las cien toneladas"}
+  - {"n": 56, "archivo": "fotos/56.jpg", "hora": "12:59", "pie": "La ofrenda: un castillo de latas de Coca-Cola"}
+  - {"n": 57, "archivo": "fotos/57.jpg", "hora": "12:59", "pie": "A la derecha, el de la sonrisa"}
+  - {"n": 58, "archivo": "fotos/58.jpg", "hora": "13:01", "vertical": true, "pie": "Hugo, al fondo a la derecha"}
+  - {"n": 59, "archivo": "fotos/59.jpg", "hora": "13:01", "pie": "La grulla, con su loto en el pico"}
+  - {"n": 60, "archivo": "fotos/60.jpg", "hora": "13:23", "pie": "Irene coge la torre"}
+  - {"n": 61, "archivo": "fotos/61.jpg", "hora": "13:23", "pie": "Deseos y oraciones, en tela"}
+  - {"n": 62, "archivo": "fotos/62.jpg", "hora": "13:29", "pie": "Irene la endereza"}
+  - {"n": 63, "archivo": "fotos/63.jpg", "hora": "13:32", "vertical": true, "pie": "El Buda, a la sombra del árbol"}
+  - {"n": 64, "archivo": "fotos/64.jpg", "hora": "13:44", "pie": "El método", "x": 45, "y": 38.5, "pin": "64–66", "lat": 20.27328, "lon": 105.865287}
+  - {"n": 65, "archivo": "fotos/65.jpg", "hora": "13:45", "pie": "Hugo va delante"}
+  - {"n": 66, "archivo": "fotos/66.jpg", "hora": "13:45", "pie": "Y estas son las de un lado"}
+  - {"n": 67, "archivo": "fotos/67.jpg", "hora": "13:50", "pie": "La sala de los Tres Budas. Los de la escalera son los míos", "x": 46.5, "y": 45, "pin": "67–74", "lat": 20.274059, "lon": 105.864972}
+  - {"n": 68, "archivo": "fotos/68.jpg", "hora": "13:51", "pie": "¿Y ahora por dónde?"}
+  - {"n": 69, "archivo": "fotos/69.jpg", "hora": "13:52", "pie": "El del futuro, de muy buen humor"}
+  - {"n": 70, "archivo": "fotos/70.jpg", "hora": "13:54", "vertical": true, "pie": "Un ramo de orquídeas"}
+  - {"n": 71, "archivo": "fotos/71.jpg", "hora": "13:56", "vertical": true, "pie": "El presente, en el centro"}
+  - {"n": 72, "archivo": "fotos/72.jpg", "hora": "14:00", "pie": "Estela, a juego"}
+  - {"n": 73, "archivo": "fotos/73.jpg", "hora": "14:05", "vertical": true, "pie": "Los tres, en fila"}
+  - {"n": 74, "archivo": "fotos/74.jpg", "hora": "14:08", "pie": "Irene, con su varita de incienso"}
+  - {"n": 75, "archivo": "fotos/75.jpg", "hora": "14:37", "pie": "Mesa para cuatro. Había", "x": 48.5, "y": 51.5, "pin": "75–78", "lat": 20.274141, "lon": 105.866762}
+  - {"n": 76, "archivo": "fotos/76.jpg", "hora": "14:50", "pie": "Berenjena para una boda"}
+  - {"n": 77, "archivo": "fotos/77.jpg", "hora": "15:41", "pie": "Hugo y Estela. El vaso es el café"}
+  - {"n": 78, "archivo": "fotos/78.jpg", "hora": "15:48", "pie": "La cara de Estela lo explica todo"}
+  - {"n": 79, "archivo": "fotos/79.jpg", "hora": "16:26", "pie": "Las tres Diosas Madre, dentro del monte", "x": 45, "y": 58, "pin": "79–80", "lat": 20.270983, "lon": 105.866868}
+  - {"n": 80, "archivo": "fotos/80.jpg", "hora": "16:45", "vertical": true, "pie": "A este no le di un beso"}
+  - {"n": 81, "archivo": "fotos/81.jpg", "hora": "16:55", "vertical": true, "pie": "La que vale por diez", "x": 28, "y": 60, "pin": "81–85", "lat": 20.269252, "lon": 105.864622}
+  - {"n": 82, "archivo": "fotos/82.jpg", "hora": "16:56", "pie": "Irene, a por el sol"}
+  - {"n": 83, "archivo": "fotos/83.jpg", "hora": "16:57", "pie": "Hugo, entre los discípulos de Buda"}
+  - {"n": 84, "archivo": "fotos/84.jpg", "hora": "16:57", "vertical": true, "pie": "Las cinco de la tarde"}
+  - {"n": 85, "archivo": "fotos/85.jpg", "hora": "17:22", "pie": "Quince minutos. La bolsa, en brazos"}
+  - {"n": 86, "archivo": "fotos/86.jpg", "hora": "17:45", "vertical": true, "pie": "Los cuatro, con la torre", "x": 20, "y": 36, "pin": "86–93", "lat": 20.27598, "lon": 105.863877}
+  - {"n": 87, "archivo": "fotos/87.jpg", "hora": "17:47", "vertical": true, "pie": "Trece plantas"}
+  - {"n": 88, "archivo": "fotos/88.jpg", "hora": "17:48", "pie": "Irene la vuelve a coger"}
+  - {"n": 89, "archivo": "fotos/89.jpg", "hora": "17:57", "vertical": true, "pie": "La sala de los Tres Budas, desde la torre"}
+  - {"n": 90, "archivo": "fotos/90.jpg", "vertical": true, "pie": "El techo de la planta 13"}
+  - {"n": 91, "archivo": "fotos/91.jpg", "pie": "La luz que quedaba"}
+  - {"n": 92, "archivo": "fotos/92.jpg", "vertical": true, "pie": "La foto es del guarda de la puerta, que se aburría. Las calzas son obligatorias"}
+  - {"n": 93, "archivo": "fotos/93.jpg", "hora": "18:10", "pie": "Adiós, torre"}
+  - {"n": 94, "archivo": "fotos/94.jpg", "hora": "21:14", "pie": "El falafel, en medio, para que nadie se despiste", "x": 93, "y": 22.5, "pin": "94", "lat": 20.235607, "lon": 105.941153}
+
+cuerpo:
+  - {"texto": "Del desayuno no hay nada que contar, lo mismo de siempre. Apuntad cuatro cafés y seguimos."}
+  - {"texto": "A las ocho y veinte, un Grab hacia **Bái Đính**, un conjunto de pagodas gigante que está a unos diecisiete kilómetros. El conductor lleva el templo puesto. En el salpicadero conté ocho monjes, dos ranas y un dios."}
+  - {"texto": "Al llegar nos pidió que lo valorásemos. Y cuando fui a hacerlo, **lo pulsó todo él**: cinco estrellas, gran carisma, coche muy limpio. Se ve que el dios de la riqueza no está ahí de adorno."}
+  - {"fotos": [1, 2]}
+  - {"texto": "En la taquilla hay tantas combinaciones de billetes que parece la carta de una hamburguesería. Cogimos el pack 5, que lleva las pagodas y un valle que se llama **Thung Ui**. 400.000 dongs por cabeza."}
+  - {"texto": "En la entrada, un cartel avisa de las aglomeraciones y de los carteristas."}
+  - {"fotos": [3]}
+  - {"texto": "A Thung Ui te llevan en autobús. En uno grande, como los de línea, **para nosotros cuatro**. Esto está preparado para que vengan millones de personas y estamos solos. Es lo que tiene madrugar. Irene aprovechó para recuperar sueño."}
+  - {"fotos": [4]}
+  - {"texto": "Lo primero que te encuentras es una tienda de trajes tradicionales, para pasearte por el valle disfrazado. Salimos vestidos igual que entramos."}
+  - {"fotos": [5]}
+  - {"texto": "En Thung Ui se hacían los **ritos** al cielo. Yo entendí **gritos**. Y con gritos se ha quedado."}
+  - {"texto": "Hay que cruzar tres puertas enormes: la de la Tierra, la de los Hombres y la del Cielo. Y nada más pasar la primera, en medio del patio, una olla. La bauticé como **el templo de la Gran Perola**. Le calculé cinco metros de alto y mide cuatro y medio."}
+  - {"fotos": [6, 7]}
+  - {"nota": "El rey que se convertía en tigre", "etiqueta": "Nota histórica", "historia": "La Gran Perola tiene dueño: el monje **Nguyễn Minh Không**, patrón de los que funden bronce y de la medicina tradicional. En 1136 lo llamaron para curar al rey, que tenía una enfermedad rara: se estaba convirtiendo en tigre. Lo curó.\n\nBuscando hierbas para él encontró una cueva en el monte, y allí fundó la primera pagoda de Bái Đính. La perola es de 2019, mide cuatro metros y medio y pesa casi diez toneladas."}
+  - {"fotos": [8, 9, 10]}
+  - {"fotos": [11, 12]}
+  - {"nota": "El Valle del Uf", "etiqueta": "Nota histórica", "historia": "Dicen que para entrar en este valle había que trepar los montes, y que al llegar arriba a todo el mundo se le escapaba lo mismo: «Ui, mệt quá!». O sea, «¡uf, qué cansancio!». Y con **Ui** se quedó.\n\nEn el año 968, después de juntar todo el país, el rey Đinh vino aquí a contárselo al cielo y a la tierra, y se proclamó emperador. Es el mismo que de niño jugaba con banderas de junco. De aquel altar no queda nada a la vista: lo que se visita se rehízo en 2018."}
+  - {"fotos": [13, 14]}
+  - {"fotos": [15, 16]}
+  - {"texto": "La tercera puerta es la del Cielo. Con sus escaleras, claro."}
+  - {"fotos": [17, 18]}
+  - {"fotos": [19, 20]}
+  - {"texto": "En la puerta hay unos guardianes con cara de pocos amigos. Hice lo que pude."}
+  - {"fotos": [21, 22, 23]}
+  - {"texto": "En el centro está la piedra sagrada. El cuadrado es la tierra, el círculo es el cielo y el punto del medio, donde se juntan con los hombres."}
+  - {"fotos": [24]}
+  - {"texto": "Dentro del templo hay estatuas gigantes a los dos lados. Irene y Estela pidieron trabajo."}
+  - {"fotos": [25, 26, 27]}
+  - {"fotos": [28, 29, 30]}
+  - {"nota": "Los del hilo rojo", "etiqueta": "Quién es quién", "historia": "El del ovillo es **Ông Tơ**, y ella, **Bà Nguyệt**. Son los que deciden quién se casa con quién. Atan a los dos con un hilo rojo que no se ve, y ya puedes irte a vivir a la otra punta del mundo.\n\nVienen de un cuento chino de hace más de mil años, y allí era un solo señor, un viejo que leía a la luz de la luna. Un joven no se lo creyó, y el viejo le señaló a una niña del mercado: «Esa». Catorce años después se casó con ella, sin saber que era la misma.\n\nAl pasar a Vietnam, al casamentero lo casaron."}
+  - {"fotos": [31]}
+  - {"nota": "Los contables del cielo", "etiqueta": "Quién es quién", "historia": "El señor dorado es el **Emperador de Jade**, el que manda allí arriba. En la mano lleva una bolita con el yin y el yang, y en la hebilla pone 王, «rey».\n\nA sus lados se sientan los que llevan las cuentas. **Nam Tào** apunta quién nace, y **Bắc Đẩu**, quién se muere."}
+  - {"texto": "Desde arriba se ve lo que falta: una avenida entera y, al fondo, el altar. Esto es como **un parque de atracciones religioso**, y nos habían dejado las llaves."}
+  - {"fotos": [32, 33, 34]}
+  - {"fotos": [35, 36, 37]}
+  - {"texto": "A las diez y pico ya hacía mucho calor, y paramos en un lago. Hay barcas. Pero después de Tràng An y de Tam Cốc nos dimos por navegados."}
+  - {"fotos": [38]}
+  - {"texto": "Y entonces llegamos a **la zona de los juegos**, que es una pasada. Había un grupo bailando, y Estela e Irene se metieron en la fila. También hay unos zancos de bambú. Hugo lo intentó. Dejémoslo en que lo intentó."}
+  - {"fotos": [39, 40]}
+  - {"texto": "El juego estrella es un saquito atado a una cuerda, que hay que colar por un aro en lo alto de un poste. **Lo colamos tres: Hugo, Irene y yo.** Estela también dejó el suyo muy arriba. En el tejado de al lado, con los otros diez."}
+  - {"fotos": [41, 42]}
+  - {"nota": "El saquito que da suerte", "etiqueta": "Nota histórica", "historia": "El juego se llama **ném còn**. Se hace girar el saquito por la cuerda y se lanza hacia el aro del poste. Lo juegan varios pueblos del norte, como los mường y los thái, sobre todo por Año Nuevo.\n\nTiene su miga: el saquito es el yang y el aro es el yin, y el que lo cuela tiene suerte todo el año. Los de verdad van rellenos de semillas, para pedir buena cosecha, y el poste puede medir quince metros.\n\nLos zancos se llaman **cà kheo**, y cuentan que recuerdan a cómo cruzaban los pantanos los antepasados de los mường."}
+  - {"texto": "Así que tres tenemos la suerte del año asegurada. Estela tendrá que vivir de la nuestra."}
+  - {"texto": "Detrás de los juegos hay un canal con norias de bambú y un camino entre plataneras."}
+  - {"fotos": [43, 44, 45]}
+  - {"texto": "En el camino apareció una hoja de platanera enorme. Y con una hoja así, pues ya se sabe."}
+  - {"fotos": [46, 47, 48]}
+  - {"fotos": [49, 50]}
+  - {"texto": "A mediodía, otro autobús y a **Bái Đính**. Thung Ui nos había encantado. Lo de Bái Đính es más complicado: es muy grande, hay muchos números y muchos autobuses que no sabes adónde van. Y como es temporada baja, hay sitios en los que estás solo y no tienes a quién preguntar. Con más gente harías como todo el mundo: ¿adónde va Vicente?"}
+  - {"fotos": [51]}
+  - {"texto": "Un momento para **la bolsa**. Ayer fue rosa. La de hoy es verde, va llena de abrigos y sale en media entrada."}
+  - {"fotos": [52, 53]}
+  - {"texto": "La primera sala es para el Buda grande. A los lados hay dos grullas de bronce, cada una encima de una tortuga. Y Hugo, donde ve una tortuga, tiene trabajo."}
+  - {"fotos": [54]}
+  - {"nota": "La grulla y la tortuga", "etiqueta": "Nota histórica", "historia": "En muchos templos hay una grulla de pie encima de una tortuga, una pareja a cada lado del altar. La grulla es el cielo y la tortuga, la tierra. Las dos significan larga vida.\n\nCuentan que en una inundación la tortuga llevó a la grulla a cuestas, y que luego, en una sequía, la grulla llevó volando a la tortuga hasta el agua. Desde entonces van juntas."}
+  - {"fotos": [55, 56, 57]}
+  - {"nota": "El sermón más corto", "etiqueta": "Nota histórica", "historia": "El Buda del centro levanta un capullo de loto. Cuentan que un día reunió a sus discípulos para darles un sermón y, en vez de hablar, levantó una flor y se quedó callado.\n\nNadie entendía nada. Solo uno sonrió: **Mahakasyapa**, el señor mayor, dorado y muy flaco que está a su lado. Dicen que de esa sonrisa nació el zen."}
+  - {"fotos": [58, 59]}
+  - {"texto": "De camino a la siguiente sala se ve todo el rato la torre. Y la torre da mucho juego."}
+  - {"fotos": [60, 61]}
+  - {"fotos": [62, 63]}
+  - {"nota": "El nieto del árbol de Buda", "etiqueta": "Nota histórica", "historia": "Este árbol tiene pedigrí. Buda alcanzó la iluminación sentado debajo de una higuera, en la India. Hace unos 2.300 años, un esqueje viajó a Sri Lanka, y allí sigue vivo: es el árbol más viejo plantado por una persona del que se conoce la fecha. El de Bái Đính es un esqueje de ese. O sea, el nieto.\n\nSe le dan vueltas en el sentido de las agujas del reloj, pensando cosas buenas. El cartel dice que sirve para soltar los enfados."}
+  - {"texto": "Y llegamos al **pasillo de las tortugas**. Cada una lleva encima una lápida de piedra, y hay una por cada pueblo de Vietnam: **54**. Hugo e Irene las tocaron todas. Una por una."}
+  - {"fotos": [64, 65, 66]}
+  - {"nota": "Cómo se cuentan las tortugas", "etiqueta": "Reglamento", "historia": "1. Vale la que toque cualquiera de los cuatro.\n2. Se cuenta por tortuga, no por toque. Si la tocan dos, es una.\n3. Las gigantes valen por diez.\n\nEl día quedó así: 2 de bronce con el Buda grande, 54 en el pasillo, 6 en la sala de los Tres Budas y una gigante. **Total, 72.** Ayer íbamos por seis."}
+  - {"fotos": [67, 68, 69]}
+  - {"fotos": [70, 71]}
+  - {"fotos": [72, 73]}
+  - {"nota": "Pasado, presente y futuro", "etiqueta": "Quién es quién", "historia": "Los tres budas gigantes son tres épocas. Mirándolos de frente, a la izquierda está el pasado, **A Di Đà**. En el centro, el presente: **Thích Ca**, el Buda histórico, el del árbol. Y a la derecha, el futuro: **Di Lặc**, el que todavía tiene que venir.\n\nEl gordito que se ríe y que está en todas partes es también Di Lặc. El futuro, por lo visto, será bien comido y de buen humor."}
+  - {"fotos": [74]}
+  - {"texto": "Para comer, Bái Đính tampoco está muy preparado. Hay un par de sitios, y el nuestro era el salón de bodas de un hotel: enorme, con mesas giratorias y vacío. Miramos las opiniones: **1,7 sobre 5**. Nos sentamos sin muchas esperanzas."}
+  - {"fotos": [75]}
+  - {"texto": "Pedimos demasiada berenjena, y las raciones eran muy grandes. La nota me parece dura: estaba pasable. Nos ha dado de comer, nos ha alimentado y ya está. En la carta, por cierto, hay un plato que se llama «tofu haciendo surf»."}
+  - {"fotos": [76]}
+  - {"texto": "En el sitio de al lado, dos cafés blancos. Para quitarnos el sueño, bien. Para disfrutarlos, no."}
+  - {"fotos": [77]}
+  - {"texto": "El billete incluía **un baño de pies**. Estela pensaba que le iban a hacer un masajito. La bajada del hype ha sido tremenda: un barreño de madera, agua muy caliente con hierbas, diez minutos, te secas y a otra cosa."}
+  - {"fotos": [78]}
+  - {"texto": "Al terminar, un empleado pasó con un caldero más grande, recogiendo los calditos de cada uno. Adónde van, no lo sabemos. El siguiente se encuentra el cubo vacío, pero ni aclarado ni leches. **Esa madera tiene más solera que una barrica de Jerez.**"}
+  - {"texto": "Con los pies en remojo ya no había excusa, y subimos los trescientos escalones de **la pagoda vieja**. La nueva es de este siglo. La vieja está dentro de una cueva."}
+  - {"fotos": [79]}
+  - {"nota": "Las señoras de la cueva", "etiqueta": "Quién es quién", "historia": "La pagoda vieja de Bái Đính no tiene paredes: está dentro del monte. Hay una cueva luminosa, para los budas, y otra oscura, para las **Diosas Madre**, las de la religión popular vietnamita. La de rojo manda en el cielo, la de blanco en el agua y la de verde en los bosques.\n\nLos cinco señores serios de delante son sus mandarines. Ellas mandan y ellos hacen los recados."}
+  - {"fotos": [80]}
+  - {"texto": "Y bajando, entre los bambús, apareció la **tortuga gigante**. Hugo propuso que contara por diez. Aprobado."}
+  - {"fotos": [81, 82]}
+  - {"fotos": [83, 84]}
+  - {"texto": "Y aquí viene **la moraleja del día**."}
+  - {"texto": "Queríamos ir a la estupa, que es la torre grande. Bajamos seiscientos metros de escaleras hasta el Pozo de la Perla, convencidos de que allí paraba el autobús. Y paraba uno, pero solo va a la salida. Para subirte te rompen la pulsera, y ya no vuelves a entrar. ¿La solución? Subir otra vez los seiscientos metros. Una faena."}
+  - {"texto": "Protestamos. Que lo de los autobuses estaba muy mal organizado. La chica de las pulseras escribió a alguien y nos dijo que esperásemos quince minutos."}
+  - {"texto": "En ese rato llegó otra familia, equivocada como nosotros. No protestó, y la mandaron para arriba andando. Luego llegó un señor con pinta de irlandés, que hablaba un inglés que daba gusto. Protestó un poquito. Y al autobús, con nosotros."}
+  - {"texto": "O sea: **quien no llora no mama**. Si protestas, te lo solucionan. Y si no, subes escaleras."}
+  - {"fotos": [85]}
+  - {"texto": "Y así llegamos a **la estupa**. A última hora, encendida y con foto de todos."}
+  - {"fotos": [86, 87, 88]}
+  - {"texto": "Se visitan las plantas 12 y 13, con unas calzas para no manchar el suelo. Dicen que las vistas son muy buenas. Nosotros vimos las luces, que de día no se ven."}
+  - {"fotos": [89, 90]}
+  - {"nota": "La planta 13", "etiqueta": "Nota histórica", "historia": "La torre mide 100 metros y presume de récord: la estupa más alta de Asia, según el Libro de Récords de Asia. En la última planta guardan reliquias de Buda que llegaron en 2008 desde la India, Tailandia y Myanmar.\n\nEl techo también cuenta su historia: una flor de loto en el centro, filas de budas sentados y, debajo, una de budas tumbados. No están echando la siesta. Es el momento en que Buda alcanza el nirvana."}
+  - {"fotos": [91, 92, 93]}
+  - {"texto": "Diez horas después de entrar, otro Grab. Ya llegando vimos por la ventanilla a nuestra amiga del **Tom Bob**, la que nos regala plátanos todas las noches. La saludamos desde el coche y nos reconoció."}
+  - {"texto": "Así que tercera noche seguida en el Tom Bob. Nada más entrar nos dijo: «Por fin tengo sopa de champiñones». Y pedimos dos, una para Estela y otra para mí. A medias, una ensalada de falafel con aguacate, zanahoria, lechuga y calabaza. Hugo, un bún chả. Irene, unos espaguetis carbonara. Agua, una cerveza y nada de postre."}
+  - {"fotos": [94]}
+  - {"texto": "**Balance del día:** 72 tortugas, seis cafés y ningún masaje."}
