@@ -29,6 +29,7 @@ contadores:
   - {clave: centros_comerciales, nombre: Centros comerciales visitados}
   - {clave: cafes, nombre: Cafés tomados}
   - {clave: matchas, nombre: Matchas tomados}
+  - {clave: tortugas, nombre: Tortugas de la suerte tocadas}
 
 # Los 18 días de la cuadrícula 4×5 (casilla 1: mapa del viaje; casilla 20: el viaje en números).
 # El día 1 junta el 18 y el 19 de diciembre (viaje de ida).
@@ -45,7 +46,7 @@ calendario:
   - {dia: 8, fecha: "26", mes: dic, titulo: "El Paraíso estaba bajo tierra", foto: assets/img/dias/09.jpg}
   - {dia: 9, fecha: "27", mes: dic, titulo: "A Ninh Bình, en cápsula", foto: assets/img/dias/10.jpg}
   - {dia: 10, fecha: "28", mes: dic, titulo: "A remo, a pedal y 350 escalones", foto: assets/img/dias/11.jpg}
-  - {dia: 11, fecha: "29", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/12.jpg}
+  - {dia: 11, fecha: "29", mes: dic, titulo: "Un ribazo, un Replegator y seis tortugas", foto: assets/img/dias/12.jpg}
   - {dia: 12, fecha: "30", mes: dic, titulo: "Ninh Bình", foto: assets/img/dias/13.jpg}
   - {dia: 13, fecha: "31", mes: dic, titulo: "Nochevieja en Hanói", foto: assets/img/dias/14.jpg}
   - {dia: 14, fecha: "1", mes: ene, titulo: "Año Nuevo en Hanói", foto: assets/img/dias/15.jpg}

@@ -2,13 +2,187 @@
 dia: 11
 fecha: 2026-12-29
 lugar: Ninh Bình
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "Un ribazo, un Replegator y seis tortugas"
+publicado: true
+extracto: "Barcas que se reman con los pies, una bici con ideas propias, catorce caballos de papel, un crítico gastronómico sin piedad y un recuento de tortugas."
+tarjeta: fotos/portada.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
+alojamiento: "Nep's Homestay"
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 10438
+  km: {pie: 1.3, bici: 24.7, coche: 0, bus: 0, barco: 6.7, tren: 0, avion: 0}
+  contadores: {pho: 0, banh_mi: 4, seven_eleven: 0, alojamientos: 0, grab: 0, centros_comerciales: 0, cafes: 8, matchas: 1, tortugas: 6}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "09:17", "pie": "Estela, al mando. Yo, de respaldo", "x": 57, "y": 71, "pin": "1–5", "lat": 20.21754, "lon": 105.935695}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "09:18", "pie": "Un señor con calcetines verdes nos lleva de paseo con los pies"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "09:20", "pie": "La colada, en el río"}
+  - {"n": 4, "archivo": "fotos/04.jpg", "hora": "09:22", "pie": "Así se rema aquí"}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "09:24", "vertical": true, "pie": "Y así, con estilo"}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "09:26", "pie": "Bajo el puente", "x": 61, "y": 48.5, "pin": "6–11", "lat": 20.223052, "lon": 105.933939}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "09:26", "pie": "Reunión de barqueras"}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "09:28", "pie": "Tumbas con vistas al río"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "09:30", "pie": "Nenúfares, por duplicado"}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "09:31", "pie": "La otra barca, camino del siguiente monte"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "09:35", "pie": "Cara de no estar remando"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "hora": "09:41", "pie": "La primera, muy formal", "x": 47, "y": 38.5, "pin": "12–16", "lat": 20.229291, "lon": 105.927304}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "09:42", "pie": "Las que iban con prisa"}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "09:43", "pie": "Y el resto de la familia"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "09:43", "pie": "Una pareja, buscando el almuerzo"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "09:49", "pie": "Las del ático"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "09:51", "pie": "Hacia los montes", "x": 9.5, "y": 42, "pin": "17–20", "lat": 20.231562, "lon": 105.920291}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "09:53", "pie": "Un árbol con flequillo"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "09:55", "pie": "La salida de una cueva"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "09:56", "pie": "Barquero con salacot"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "10:03", "pie": "Irene, entre nenúfares", "x": 9.5, "y": 35.5, "pin": "21–25", "lat": 20.232895, "lon": 105.918819}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "10:04", "vertical": true, "pie": "Estela y yo, en la pasarela"}
+  - {"n": 23, "archivo": "fotos/23.jpg", "hora": "10:05", "pie": "Aquí estamos los cuatro. Hay que buscar a Hugo"}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "10:08", "vertical": true, "pie": "El que mejor posó"}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "10:09", "pie": "La pausa"}
+  - {"n": 26, "archivo": "fotos/26.jpg", "hora": "10:12", "vertical": true, "pie": "Irene y su barquero, en plena forma los dos", "x": 31, "y": 36.5, "pin": "26–29", "lat": 20.23058, "lon": 105.924196}
+  - {"n": 27, "archivo": "fotos/27.jpg", "hora": "10:13", "pie": "Dentro de la cueva, el equipo de limpieza"}
+  - {"n": 28, "archivo": "fotos/28.jpg", "hora": "10:25", "pie": "Despegue"}
+  - {"n": 29, "archivo": "fotos/29.jpg", "hora": "10:29", "pie": "Nosotros, a oscuras. El pie, a lo suyo"}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "10:52", "pie": "El embarcadero de Tam Cốc, a la vuelta", "x": 73, "y": 68, "pin": "30–32", "lat": 20.216492, "lon": 105.938971}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "11:09", "vertical": true, "pie": "El «garlic bread» es el de la estrella. El del queso, sí"}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "11:10", "vertical": true, "pie": "Sal, huevo y coco, en tazas pintadas"}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "12:19", "pie": "Hugo, intentando no reírse", "x": 44, "y": 76.5, "pin": "33–37", "lat": 20.219712, "lon": 105.932637}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "12:19", "vertical": true, "pie": "Estela, sin novedad en el manillar"}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "12:19", "pie": "La zapatilla, el calcetín nuevo y, asomando, la bolsa"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "12:21", "pie": "Yo, de galán"}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "12:22", "pie": "Hugo, domando la suya"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "12:32", "pie": "Un cementerio entre montes", "x": 62, "y": 54.5, "pin": "38–40", "lat": 20.223541, "lon": 105.933422}
+  - {"n": 39, "archivo": "fotos/39.jpg", "hora": "12:41", "vertical": true, "pie": "El río de la mañana, visto desde la orilla"}
+  - {"n": 40, "archivo": "fotos/40.jpg", "hora": "12:44", "pie": "Modelo exclusivo"}
+  - {"n": 41, "archivo": "fotos/41.jpg", "hora": "12:54", "pie": "Posado familiar, y una vecina que no pensaba frenar", "x": 32, "y": 71, "pin": "41–44", "lat": 20.218075, "lon": 105.933886}
+  - {"n": 42, "archivo": "fotos/42.jpg", "hora": "12:54", "pie": "Segundo intento"}
+  - {"n": 43, "archivo": "fotos/43.jpg", "hora": "13:03", "pie": "Puente con tres figurantes"}
+  - {"n": 44, "archivo": "fotos/44.jpg", "hora": "13:06", "vertical": true, "pie": "Hugo, sacando músculo. Estela, de pesa"}
+  - {"n": 45, "archivo": "fotos/45.jpg", "hora": "13:21", "pie": "Campos inundados", "x": 24, "y": 65.5, "pin": "45–46", "lat": 20.219626, "lon": 105.921919}
+  - {"n": 46, "archivo": "fotos/46.jpg", "hora": "13:22", "vertical": true, "pie": "Tráfico denso"}
+  - {"n": 47, "archivo": "fotos/47.jpg", "hora": "13:32", "vertical": true, "pie": "El estanque de Bích Động", "x": 9.5, "y": 60, "pin": "47–61", "lat": 20.21756, "lon": 105.916079}
+  - {"n": 48, "archivo": "fotos/48.jpg", "hora": "13:34", "vertical": true, "pie": "Una higuera con más años que todos nosotros juntos, seguramente"}
+  - {"n": 49, "archivo": "fotos/49.jpg", "hora": "13:34", "pie": "La bici ideal: sin acelerador"}
+  - {"n": 50, "archivo": "fotos/50.jpg", "hora": "13:36", "vertical": true, "pie": "Voluntaria"}
+  - {"n": 51, "archivo": "fotos/51.jpg", "hora": "13:38", "pie": "Huevos de caracol. Rosas, como la bolsa"}
+  - {"n": 52, "archivo": "fotos/52.jpg", "hora": "13:39", "vertical": true, "pie": "Los caracoles, en oferta"}
+  - {"n": 53, "archivo": "fotos/53.jpg", "hora": "13:44", "vertical": true, "pie": "Irene, hablándole claro a un león"}
+  - {"n": 54, "archivo": "fotos/54.jpg", "hora": "13:47", "vertical": true, "pie": "Tejados entre las rocas"}
+  - {"n": 55, "archivo": "fotos/55.jpg", "hora": "13:49", "pie": "Budas y orquídeas"}
+  - {"n": 56, "archivo": "fotos/56.jpg", "hora": "13:51", "pie": "La pagoda, debajo del monte"}
+  - {"n": 57, "archivo": "fotos/57.jpg", "hora": "13:55", "vertical": true, "pie": "La cueva. Irene, para la escala"}
+  - {"n": 58, "archivo": "fotos/58.jpg", "hora": "13:57", "vertical": true, "pie": "Un templo dentro de otro"}
+  - {"n": 59, "archivo": "fotos/59.jpg", "hora": "13:59", "vertical": true, "pie": "Los dioses siguen a dieta de galletas"}
+  - {"n": 60, "archivo": "fotos/60.jpg", "hora": "14:01", "vertical": true, "pie": "La recompensa"}
+  - {"n": 61, "archivo": "fotos/61.jpg", "hora": "14:26", "pie": "Faltaba el de pollo, que venía de camino"}
+  - {"n": 62, "archivo": "fotos/62.jpg", "hora": "15:09", "pie": "Papel, papel y papel", "x": 25, "y": 51.5, "pin": "62–69", "lat": 20.224177, "lon": 105.92989}
+  - {"n": 63, "archivo": "fotos/63.jpg", "hora": "15:10", "pie": "La caballería, en formación"}
+  - {"n": 64, "archivo": "fotos/64.jpg", "hora": "15:12", "pie": "La puerta de Thái Vi"}
+  - {"n": 65, "archivo": "fotos/65.jpg", "hora": "15:14", "vertical": true, "pie": "Irene, de guía. La bolsa, de complemento"}
+  - {"n": 66, "archivo": "fotos/66.jpg", "hora": "15:15", "vertical": true, "pie": "Y nosotros, en bici"}
+  - {"n": 67, "archivo": "fotos/67.jpg", "hora": "15:16", "vertical": true, "pie": "No es chino. Los gusanitos de al lado, tampoco sabemos de quién son"}
+  - {"n": 68, "archivo": "fotos/68.jpg", "hora": "15:16", "pie": "Algo pasa, pero no sabemos qué"}
+  - {"n": 69, "archivo": "fotos/69.jpg", "hora": "15:20", "pie": "Los generales. El elefante está detrás, haciéndose el tímido"}
+  - {"n": 70, "archivo": "fotos/70.jpg", "hora": "16:02", "pie": "Lo que se ve desde el sillín", "x": 28, "y": 46, "pin": "70–75", "lat": 20.22612, "lon": 105.930248}
+  - {"n": 71, "archivo": "fotos/71.jpg", "hora": "16:02", "pie": "Agua a la izquierda, agua a la derecha, y en medio, Irene con acelerador"}
+  - {"n": 72, "archivo": "fotos/72.jpg", "hora": "16:11", "pie": "Estela, a contraluz"}
+  - {"n": 73, "archivo": "fotos/73.jpg", "hora": "16:12", "pie": "Los tres"}
+  - {"n": 74, "archivo": "fotos/74.jpg", "hora": "16:12", "pie": "El rey Đinh jugaba de niño con banderas de junco. Nosotros, de mayores"}
+  - {"n": 75, "archivo": "fotos/75.jpg", "hora": "16:16", "pie": "Hay cosas que no necesitan pie de foto"}
+  - {"n": 76, "archivo": "fotos/76.jpg", "hora": "16:24", "pie": "Montes, por duplicado", "x": 40, "y": 61.5, "pin": "76–79", "lat": 20.222927, "lon": 105.930807}
+  - {"n": 77, "archivo": "fotos/77.jpg", "hora": "16:33", "vertical": true, "pie": "Hugo, en la portada de su segundo disco"}
+  - {"n": 78, "archivo": "fotos/78.jpg", "hora": "16:39", "pie": "Irene, seca y contenta"}
+  - {"n": 79, "archivo": "fotos/79.jpg", "hora": "16:41", "vertical": true, "pie": "Cambio de «look»"}
+  - {"n": 80, "archivo": "fotos/80.jpg", "hora": "17:18", "pie": "La final. Al fondo, una furgoneta que se cree un BMW", "x": 63, "y": 60.5, "pin": "80–82", "lat": 20.220028, "lon": 105.935202}
+  - {"n": 81, "archivo": "fotos/81.jpg", "hora": "17:27", "vertical": true, "pie": "Las pruebas del caso"}
+  - {"n": 82, "archivo": "fotos/82.jpg", "hora": "17:28", "vertical": true, "pie": "La tercera, de mango y plátano"}
+  - {"n": 83, "archivo": "fotos/83.jpg", "hora": "17:49", "vertical": true, "pie": "Estela y su guardia personal", "x": 23.5, "y": 57, "pin": "83", "lat": 20.224233, "lon": 105.929865}
+  - {"n": 84, "archivo": "fotos/84.jpg", "hora": "21:11", "pie": "Los cuatro rollitos, cuando aún eran cuatro", "x": 49, "y": 30.5, "pin": "84–85", "lat": 20.235599, "lon": 105.941101}
+  - {"n": 85, "archivo": "fotos/85.jpg", "hora": "21:29", "vertical": true, "pie": "El superviviente"}
+
+cuerpo:
+  - {"texto": "El desayuno, con repetición de la jugada: otra vez el sándwich de fresa que en la carta llaman «cake» y que lleva veinte cosas dentro, dos de huevo y, para Hugo, los rollitos de masa de arroz que ayer se comió su madre. Novedad en el marcador: cuatro cafés. Irene se ha apuntado al equipo."}
+  - {"texto": "A las nueve menos cuarto, bicis y a **Tam Cốc**. Consejo para el que venga: el primer aparcamiento no es el bueno. El bueno es el segundo."}
+  - {"fotos": [1]}
+  - {"texto": "Aquí las barcas son de dos en dos y muy planitas, y la espalda se entera. Pero lo mejor está al otro lado: **los barqueros reman con los pies**. Recostados, con las manos libres, como quien pedalea en el sofá."}
+  - {"fotos": [2, 3]}
+  - {"fotos": [4, 5]}
+  - {"texto": "Se parece mucho a lo de ayer, montes, río y cuevas por las que se pasa agachando un poco la cabeza. La diferencia son las flores. Hay nenúfares rosas a miles. Nosotros llevamos todo el día llamándolos lotos."}
+  - {"fotos": [6, 7, 8]}
+  - {"fotos": [9, 10, 11]}
+  - {"texto": "Y donde hay nenúfares hay cigüeñas. Solas, en pareja, en bandada o en el ático. Llegó un momento en que dejamos de contarlas."}
+  - {"fotos": [12, 13, 14]}
+  - {"fotos": [15, 16]}
+  - {"fotos": [17, 18]}
+  - {"fotos": [19, 20]}
+  - {"texto": "A mitad de camino se para en una pasarela que cruza el campo de nenúfares. Y aquí, foto de familia."}
+  - {"fotos": [21, 22]}
+  - {"fotos": [23, 24]}
+  - {"texto": "Las barqueras también descansan. Y hacen lo que hace todo el mundo: mirar el móvil."}
+  - {"fotos": [25]}
+  - {"texto": "Lo de la propina se pide sin rodeos. A Irene le tocó: «Madame, tip, tip». Se giró y contestó, muy educada: «No, I don't have». También intentaron vendernos bordados e imanes de nevera. A pesar de todo, tan amigos."}
+  - {"fotos": [26, 27]}
+  - {"fotos": [28, 29]}
+  - {"fotos": [30]}
+  - {"texto": "Después de hora y media de no hacer nada había que reponer fuerzas. **La Maison Douceur**, una pastelería en el mismo Tam Cốc: dos croissants de almendra, una napolitana de chocolate y un *garlic bread* que resultó ir relleno de crema de queso."}
+  - {"texto": "Hugo detesta el queso. Le quitó un poquito de dentro y se lo comió, que no es lo mismo que perdonarlo. «Yo soy un crítico gastronómico», avisó. Guardad la frase, que luego vuelve."}
+  - {"texto": "Y tres cafés más: el mío con sal, el de Hugo con huevo y el de Estela con coco."}
+  - {"fotos": [31, 32]}
+  - {"texto": "Y llegamos al momento del día. Irene nos ha dado permiso para contarlo."}
+  - {"texto": "Las bicis son eléctricas y llevan acelerador. Irene tiene la costumbre de maniobrar con la suya sin apagarla. Fue a coger la llave, rozó el puño y, según su declaración, «¡brum!». La bici salió disparada hacia el **ribazo**, y el ribazo tenía agua. «Yo pensaba que me moría.»"}
+  - {"texto": "Balance: Irene, entera. La bici, a remojo, con algas colgando del manillar. Y la zapatilla, dentro del barro y de otro color. Hugo, muerto de risa. Los del pueblo, también."}
+  - {"texto": "La limpiamos en un baño y, casualidades de la vida, al lado vendían calcetines. Fue entonces cuando salió a la luz el calcetín viejo, con un **tomate** que le dejaba al aire el talón entero. Calcetín nuevo, y una bolsa de plástico rosa encima para no mojárselo con la zapatilla. Con la bolsa se quedó el resto del día, y ya nos parecía que iba conjuntada."}
+  - {"texto": "También se dio contra un árbol, en una curva. No sabemos por qué. «Estaba en otro mundo.»"}
+  - {"fotos": [33, 34, 35]}
+  - {"fotos": [36, 37]}
+  - {"texto": "El resto del paseo fue más tranquilo. Fuimos por los campos, parando cada dos por tres para hacer fotos."}
+  - {"fotos": [38, 39, 40]}
+  - {"fotos": [41, 42]}
+  - {"fotos": [43, 44]}
+  - {"texto": "Aquí en diciembre los arrozales son lagos."}
+  - {"fotos": [45, 46]}
+  - {"texto": "Para comer llegamos a la **pagoda de Bích Động**, que está metida entre las rocas. Muy bonita y muy concurrida: parecía Euro Disney."}
+  - {"fotos": [47, 48, 49]}
+  - {"texto": "Unos van a las pagodas a rezar y otros a hacer fotos. Irene cogió una escoba enorme y se puso a barrer las hojas. Para ayudar a la gente, dice."}
+  - {"texto": "Y ya que estaba, hizo amigos. Se puso a hablar con dos turistas muy majos y les ofreció unos caracoles que acababa de coger: «¿Queréis caracoles?». «No.» Las cigüeñas de esta mañana le habrían dicho que sí, que viven de eso."}
+  - {"fotos": [50, 51, 52]}
+  - {"texto": "Hugo subió unos ochenta escalones, y luego lo acompañó su hermana. Estela y yo nos quedamos abajo, y la cámara subió en nuestra representación."}
+  - {"texto": "Hay varios templos, uno encima de otro, y una cueva con más templos dentro."}
+  - {"fotos": [53, 54, 55]}
+  - {"fotos": [56, 57, 58]}
+  - {"fotos": [59, 60]}
+  - {"texto": "Y abajo, junto al estanque, cuatro bánh mì: dos de salchicha, uno de cerdo y uno de pollo. De beber, Irene un batido de avena y plátano, yo uno de aguacate y Hugo un matcha. Estela, un café con coco que tiene su mérito: es **el café número 50 del viaje**."}
+  - {"fotos": [61]}
+  - {"texto": "Por la tarde, **Thái Vi**. ¿Os acordáis del rey que derrotó a los mongoles, le dejó el trono a su hijo con 40 años y se hizo monje? Pues se vino a vivir aquí."}
+  - {"texto": "El patio estaba tomado por un ejército de papel: caballos casi de tamaño real, carros, un palanquín, generales con bigotazos y un elefante amarillo con pestañas. Son ofrendas. Se montan con todo el mimo del mundo y luego se queman, para que les lleguen a los de arriba."}
+  - {"fotos": [62, 63, 64]}
+  - {"texto": "Conté los caballos: catorce. Y luego vimos una lápida con «la gloriosa obra de los 14 reyes Trần». Igual es casualidad. Yo digo que no."}
+  - {"fotos": [65, 66]}
+  - {"texto": "La lápida tiene truco. Parece chino, pero son palabras vietnamitas, con nuestras letras, amontonadas para que parezcan caracteres chinos."}
+  - {"texto": "Y ahora, **las tortugas**. Al lado hay otra lápida sobre el caparazón de una tortuga de piedra, que aquí significa larga vida y mucho aguante. Es el mismo formato que vimos en el Templo de la Literatura de Hanói, donde los estudiantes les tocaban la cabeza para aprobar. Entonces, para salir en una tortuga había que sacarse el examen más difícil del país. En esta salen los que pusieron dinero para arreglar el templo, con la familia al completo y la dirección de casa."}
+  - {"texto": "Hugo calcula que lleva **seis tortugas tocadas** en lo que va de viaje. Pregunta si con eso aprueba el curso. Por si acaso, desde hoy tienen contador propio en las estadísticas. (En esta familia la palabra «tortuga» tiene dos sentidos. El contador es del primero. El segundo no lo vamos a explicar.)"}
+  - {"fotos": [67, 68, 69]}
+  - {"texto": "Nos dijeron que a las seis había ceremonia. Quedaban más de dos horas, así que nos fuimos a dar vueltas con las bicis por los caminos de alrededor. Que son estos. Ahora se entiende mejor lo de Irene."}
+  - {"fotos": [70, 71, 72]}
+  - {"fotos": [73, 74, 75]}
+  - {"fotos": [76, 77]}
+  - {"fotos": [78, 79]}
+  - {"texto": "La merienda, en **The Forest Coffee**, que tiene ping-pong, futbolín y un billar. Partida entre Hugo e Irene. Ganó Irene, según Irene. Ganó Hugo, según Hugo. «Es un mentiroso, he ganado yo.» El caso sigue abierto."}
+  - {"fotos": [80]}
+  - {"texto": "De lo que comimos no voy a opinar yo, que para eso hay un profesional en la familia."}
+  - {"texto": "**La crítica del día, por Hugo** · ★★★☆☆"}
+  - {"texto": "> Hemos venido mi familia y yo a tomar algo por la tarde, el restaurante estaba completamente vacío. Pedimos un hot chocolate, un yellow smoothie bowl, un chocolate and peanut butter smoothie bowl y un mix fruit smoothie bowl. De smoothie bowl tiene poco ya que lo que nos sirvieron fue una sopa de hielo helada con los toppings apenas flotando en ella. En mi opinión los smoothie bowls tienen que ser más espesos. En traer estas cuatro cositas tardaron 20 minutos sin ningún cliente más, pero hay que decir que nos avisaron previamente de esto. El establecimiento cuenta con una mesa de ping pong, un futbolín y una mesa de billar la cual está un poco averiada."}
+  - {"texto": "Un poco pedante el chico, pero lo queremos igual. Y tiene público: en tres horas llevaba dos corazones."}
+  - {"fotos": [81, 82]}
+  - {"texto": "A las seis menos diez estábamos en Thái Vi, los primeros. Y los únicos. Los caballos formados, los generales en su sitio, la fruta en su pirámide… y no había ni Blas. «Esto pinta mal.» Alguno propuso prenderle fuego nosotros."}
+  - {"texto": "Entonces llegó un hombre en moto: «Today, close». Resulta que la ceremonia era un acto privado, y nos cerró la puerta en las narices. O sea, que Blas sí que estaba. Era el de la puerta."}
+  - {"fotos": [83]}
+  - {"texto": "Para consolarnos, otra vez al **Tom Bob**, por insistencia de Estela. Patatas fritas para ir abriendo boca, y Dobble y UNO en la mesa. Luego, dos bún chả para Irene y Hugo, tofu con tomate para mí, que repetí, y cuatro rollitos fritos vegetarianos para Estela. También repitió «chocoleches», que es como hemos bautizado al smoothie de muchas cosas de ayer."}
+  - {"texto": "Hoy ha nacido un superhéroe: **Replegator**. Hugo se comió el arroz que quedaba en la mesa y luego medio bún chả de Irene. A ella se le había caído dentro un trocito de rollito (no lo escupió, lo dejó caer, que conste en acta). El trocito se lo comió ella, y el resto del plato, Replegator, sin hacer preguntas. Antes ese puesto era mío."}
+  - {"texto": "De los cuatro rollitos, Estela se comió dos, Irene uno, y el último nos lo repartimos el viejo Replegator y el nuevo."}
+  - {"fotos": [84]}
+  - {"texto": "Lo único que no pilló fue mi postre: un crumble de manzana con su bola de helado."}
+  - {"fotos": [85]}
+  - {"texto": "Al despedirnos, la camarera nos regaló cuatro plátanos. En este viaje el plátano va ganando de calle la clasificación de smoothies, así que lo tomamos como un premio a la fidelidad."}
+  - {"texto": "Y volvimos andando con escolta. Una perrita nos siguió desde el restaurante hasta la puerta del alojamiento. Hugo le explicó por el camino que no esperase nada, que con Replegator en la mesa no quedan sobras. A Estela le hizo bastante menos gracia que a nosotros."}
+  - {"texto": "El móvil dice 10.438 pasos. Lo que caminó la bici de Irene por su cuenta no está incluido."}
