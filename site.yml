@@ -48,7 +48,7 @@ calendario:
   - {dia: 10, fecha: "28", mes: dic, titulo: "A remo, a pedal y 350 escalones", foto: assets/img/dias/11.jpg}
   - {dia: 11, fecha: "29", mes: dic, titulo: "Un ribazo, un Replegator y seis tortugas", foto: assets/img/dias/12.jpg}
   - {dia: 12, fecha: "30", mes: dic, titulo: "Gritos al cielo y 72 tortugas", foto: assets/img/dias/13.jpg}
-  - {dia: 13, fecha: "31", mes: dic, titulo: "Nochevieja en Hanói", foto: assets/img/dias/14.jpg}
+  - {dia: 13, fecha: "31", mes: dic, titulo: "Nos metimos en un jardín", foto: assets/img/dias/14.jpg}
   - {dia: 14, fecha: "1", mes: ene, titulo: "Año Nuevo en Hanói", foto: assets/img/dias/15.jpg}
   - {dia: 15, fecha: "2", mes: ene, titulo: "Bahía de Ha Long", foto: assets/img/dias/16.jpg}
   - {dia: 16, fecha: "3", mes: ene, titulo: "Bahía de Ha Long", foto: assets/img/dias/17.jpg}

@@ -2,14 +2,139 @@
 dia: 13
 fecha: 2026-12-31
 lugar: Hanói
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
-alojamiento: "The Nelson Private Residences"
+titulo: "Nos metimos en un jardín"
+publicado: true
+extracto: "Un dragón que hizo dar media vuelta a dos valientes, un paso de cebra con moraleja, un coche rosa y los fuegos desde la azotea."
+tarjeta: fotos/portada.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
 estadisticas:
   pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 0}
-fotos: []
-cuerpo: []
+  km: {pie: 8.5, bici: 0, coche: 108.8, bus: 0, barco: 0, tren: 0, avion: 0}
+  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 2, centros_comerciales: 0, cafes: 4, matchas: 0, tortugas: 0}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "08:51", "vertical": true, "pie": "El estanque, al pie del monte", "x": 56.5, "y": 84.0, "pin": "1", "lat": 20.229425, "lon": 105.935175}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "08:58", "pie": "La cueva del baile. El que baila soy yo", "x": 49.5, "y": 90.0, "pin": "2", "lat": 20.228392, "lon": 105.934771}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "09:10", "vertical": true, "pie": "Yo, el águila y la niebla", "x": 43.0, "y": 84.5, "pin": "3–5", "lat": 20.229571, "lon": 105.93467}
+  - {"n": 4, "archivo": "fotos/04.jpg", "hora": "09:10", "vertical": true, "pie": "Estela me cuenta algo. El águila también escucha"}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "09:11", "pie": "Los estanques de lotos, a mitad de subida"}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "09:17", "pie": "Las pasarelas, desde el mirador", "x": 41.0, "y": 77.5, "pin": "6–22", "lat": 20.229905, "lon": 105.934286}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "09:18", "pie": "El dragón de piedra, tumbado en la cresta"}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "09:19", "vertical": true, "pie": "Hugo, con la escalera del dragón detrás"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "09:23", "pie": "Rocas que pinchan"}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "09:24", "pie": "Calzado de alta montaña"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "09:26", "pie": "Irene. Detrás, la escalera del segundo mirador"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "hora": "09:29", "pie": "Los cuatro, en el primer mirador"}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "09:38", "vertical": true, "pie": "El primer mirador, visto desde el segundo. Estela y yo somos dos de esos puntitos"}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "09:40", "pie": "Hugo, segundo mirador"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "09:43", "pie": "Irene. Primera pista: la chaqueta"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "09:43", "pie": "Irene, con la chaqueta"}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "09:44", "pie": "Hugo, con la chaqueta"}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "09:44", "pie": "Hugo. Misma chaqueta, mismo sitio"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "09:45", "pie": "El pico de la pagoda, con toda la escalera"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "09:49", "pie": "El valle, por el otro lado"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "09:52", "pie": "Irene, camino del dragón"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "10:01", "vertical": true, "pie": "Irene, precavida y responsable"}
+  - {"n": 23, "archivo": "fotos/23.jpg", "hora": "10:22", "pie": "Nenúfares, y una isla que flota", "x": 56.0, "y": 77.0, "pin": "23–26", "lat": 20.230492, "lon": 105.936044}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "10:23", "pie": "Foto seria de familia"}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "10:25", "pie": "Los lotos, al salir"}
+  - {"n": 26, "archivo": "fotos/26.jpg", "hora": "10:25", "pie": "Estela y Hugo, bajo la buganvilla"}
+  - {"n": 27, "archivo": "fotos/27.jpg", "hora": "13:44", "vertical": true, "pie": "Videollamada a tres, a 12 por hora", "x": 21.1, "y": 44.5, "pin": "27", "lat": 21.008093, "lon": 105.808729}
+  - {"n": 28, "archivo": "fotos/28.jpg", "hora": "15:02", "pie": "La ley de Kirchhoff, en directo", "x": 36.0, "y": 31.5, "pin": "28–30", "lat": 21.015672, "lon": 105.816071}
+  - {"n": 29, "archivo": "fotos/29.jpg", "hora": "15:03", "vertical": true, "pie": "Hugo, debajo de la maraña"}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "15:05", "vertical": true, "pie": "Un paso de cebra en Hanói. Fijaos dónde acaba"}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "15:24", "pie": "El curry de Estela y los dos ramen: arriba el picante de Hugo, abajo el mío", "x": 23.0, "y": 33.5, "pin": "31–39", "lat": 21.016702, "lon": 105.816623}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "15:30", "pie": "Lo de Irene"}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "15:33", "pie": "Lo de Irene también"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "16:00", "pie": "Rosa y con el techo color crema"}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "16:11", "vertical": true, "pie": "Torres, solares y árboles"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "16:11", "vertical": true, "pie": "Casitas, un lago y el metro elevado"}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "17:27", "pie": "La cinta de correr tiene vistas"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "pie": "Irene, calentando"}
+  - {"n": 39, "archivo": "fotos/39.jpg", "pie": "Hugo, muy concentrado"}
+  - {"n": 40, "archivo": "fotos/40.jpg", "hora": "19:19", "vertical": true, "pie": "Nigiris de salmón y gunkan de algas", "x": 37.0, "y": 37.0, "pin": "40–47", "lat": 21.015396, "lon": 105.815843}
+  - {"n": 41, "archivo": "fotos/41.jpg", "hora": "19:23", "pie": "Arroz con salmón, aguacate y huevas"}
+  - {"n": 42, "archivo": "fotos/42.jpg", "hora": "19:24", "vertical": true, "pie": "Gambas rebozadas"}
+  - {"n": 43, "archivo": "fotos/43.jpg", "hora": "19:41", "vertical": true, "pie": "Rolls de aguacate"}
+  - {"n": 44, "archivo": "fotos/44.jpg", "hora": "19:52", "vertical": true, "pie": "Arroz con salmón, huevo y algas"}
+  - {"n": 45, "archivo": "fotos/45.jpg", "hora": "19:54", "pie": "Rolls de salmón, con dos salsas"}
+  - {"n": 46, "archivo": "fotos/46.jpg", "hora": "20:01", "vertical": true, "pie": "Rolls de algas con huevas"}
+  - {"n": 47, "archivo": "fotos/47.jpg", "hora": "20:16", "pie": "Estela, Irene y Hugo, estudiando la carta"}
+  - {"n": 48, "archivo": "fotos/48.jpg", "hora": "22:28", "vertical": true, "pie": "La acera, para las motos", "x": 69.6, "y": 25.2, "pin": "48", "lat": 21.025051, "lon": 105.850337}
+
+cuerpo:
+  - {"texto": "Último desayuno en Ninh Bình. Cuatro cafés, los rollitos de arroz de Estela, bocadillo de huevo para Irene y para mí, y Hugo, un pancake con crema de cacahuete, mermelada y plátano."}
+  - {"texto": "A las ocho y media salimos andando hacia **Hang Múa**, que es el monte de al lado. 150.000 dongs por cabeza. Hugo e Irene ya pagan como adultos: para entrar de niño hay que medir menos de 1,30. Era pronto y no había casi nadie. Y de los que había, muchísimos españoles y algún italiano."}
+  - {"fotos": [1]}
+  - {"texto": "Abajo hay una cueva que se llama la cueva del baile. Pues habrá que bailar."}
+  - {"fotos": [2]}
+  - {"nota": "La cueva del baile", "etiqueta": "Nota histórica", "historia": "**Hang Múa** quiere decir eso, «cueva del baile». Cuentan que un rey de la dinastía Trần venía aquí a ver bailar a las damas de la corte, mientras le levantaban el templo de **Thái Vi**. El mismo en el que estuvimos anteayer.\n\nEl monte se llama **Ngọa Long**, el dragón tumbado. Y arriba del todo hay uno de piedra, tumbado también."}
+  - {"texto": "Al primer mirador subimos los cuatro. Son unos cuatrocientos escalones. Por el camino hay un águila y un banco, para hacer como que miras el paisaje."}
+  - {"fotos": [3]}
+  - {"fotos": [4]}
+  - {"fotos": [5]}
+  - {"texto": "Y arriba, las vistas. Lo que dejaba ver la niebla."}
+  - {"fotos": [6]}
+  - {"fotos": [7]}
+  - {"fotos": [8]}
+  - {"fotos": [9]}
+  - {"fotos": [10]}
+  - {"fotos": [11]}
+  - {"fotos": [12]}
+  - {"texto": "El segundo mirador está más alto, pero hay que bajar hasta la bifurcación y volver a subir. Estela y yo nos quedamos en el primero. Subieron Hugo e Irene, con la cámara."}
+  - {"fotos": [13]}
+  - {"fotos": [14, 15, 16]}
+  - {"fotos": [17, 18]}
+  - {"texto": "Sí, es la misma chaqueta. Se la fueron pasando."}
+  - {"fotos": [19, 20]}
+  - {"texto": "Y queda un tercer nivel: **el dragón**, que está en lo más alto. Para llegar hasta él hay que trepar por unas rocas que pinchan y resbalan. Agarres hay muchos, pero es muy estrecho, se pasa de uno en uno y empezaba a llegar gente."}
+  - {"texto": "Lo empezaron, vieron que aquello era meterse en un jardín y **se dieron la vuelta**."}
+  - {"fotos": [21]}
+  - {"fotos": [22]}
+  - {"texto": "«Nosotros hemos sido precavidos y responsables», dice Hugo. Yo dejo aquí las fotos de su hermana."}
+  - {"texto": "Bajando se cruzaron con una señora con mucha prisa, que no les dejaba pasar. Y venían preocupados por si estábamos preocupados: «La que nos va a caer es buena». No les cayó nada. Hugo todavía está extrañado."}
+  - {"fotos": [23]}
+  - {"nota": "La isla que flota", "etiqueta": "Botánica", "historia": "Eso del medio parece **jacinto de agua**. No tiene las raíces en el suelo: las lleva colgando, y va donde lo lleve la corriente. Lo habíamos visto bajar por los ríos y no sabíamos qué era.\n\nEs de Sudamérica y se ha extendido por medio mundo. En España lo llaman camalote, y en el Guadiana es una plaga."}
+  - {"fotos": [24]}
+  - {"fotos": [25, 26]}
+  - {"texto": "Duchas a la carrera y maletas. Queríamos pasar por una panadería, pero no dio tiempo: el coche venía a las doce menos cuarto y a las once y media ya estaba en la puerta."}
+  - {"texto": "Dos horas hasta **Hanói**. Y al llegar, el conductor en **una videollamada a tres**, con el móvil metido en el posavasos."}
+  - {"fotos": [27]}
+  - {"nota": "La ciudad entre ríos", "etiqueta": "Nota histórica", "historia": "**Hà Nội** significa «dentro de los ríos». El nombre se lo puso el emperador Minh Mạng en 1831.\n\nEl grande es el **río Rojo**, que baja desde China y pasa por el este. Por el otro lado van el Nhuệ y el Đáy. Y por en medio, los pequeños: el Tô Lịch, el Kim Ngưu, el Lừ y el Sét, que hoy hacen sobre todo de desagüe.\n\nViniendo de Ninh Bình se entra por el sur, así que el río Rojo ni lo cruzamos."}
+  - {"texto": "Dejamos las maletas y nos fuimos a buscar comida. En los callejones hay las mismas marañas de cables que se ven por toda Tailandia. **Parece mentira que se cumpla la ley de Kirchhoff.**"}
+  - {"fotos": [28]}
+  - {"fotos": [29]}
+  - {"nota": "Las telarañas", "etiqueta": "Nota histórica", "historia": "Aquí a los cables los llaman **telarañas**. La ciudad lleva años enterrándolos, calle a calle. A esta no le ha tocado.\n\nLa pancarta roja da la bienvenida al XIV Congreso del Partido Comunista y a la primavera del año del Caballo. El congreso fue en enero de 2026. O sea, que lleva casi un año colgada."}
+  - {"texto": "Y aquí, la moraleja del día."}
+  - {"fotos": [30]}
+  - {"texto": "Es lo que supone intentar cruzar en Hanói por un paso de cebra: **te metes en un jardín**."}
+  - {"texto": "Comimos en un japonés, el **Kokoro Ramen**. Kokoro quiere decir «corazón». Estela pidió un curry con arroz, huevo y gambas rebozadas. Hugo, el ramen picante, que creo que se llama tantanmen. Yo, el tonkotsu. E Irene, sushi. Bien de precio, y a las cuatro habíamos acabado."}
+  - {"fotos": [31]}
+  - {"fotos": [32, 33]}
+  - {"texto": "A la salida, un coche rosa. Me recordó a los **K-cars** japoneses. Por aquí se ven muchos, pero en rosa me hizo gracia."}
+  - {"fotos": [34]}
+  - {"nota": "El coche rosa", "etiqueta": "Ficha técnica", "historia": "Es un **VinFast VF 3**, eléctrico y vietnamita. Cuando salió, en 2024, reservaron 27.649 en 66 horas. Y en 2026 ha sido el modelo más vendido del país, por lo menos hasta noviembre.\n\nTiene su explicación. Cuesta desde 302 millones de dongs, unos 10.000 euros, y la recarga es gratis hasta 2029, con un tope de diez al mes. Para mucha gente es el paso de la moto al coche.\n\nEn Japón no sería un K-car: de largo vale, pero le sobran veinte centímetros de ancho. Y el rosa viene de fábrica."}
+  - {"texto": "Desde una azotea se entiende mejor dónde estamos. **Esta ciudad es un caos.** Rascacielos sin acabar, bloques de pisos, casitas incrustadas entre medias, algún barrio cutre. De todo hay. Es menos elegante que Bangkok o Kuala Lumpur, que también tienen su caos, pero de otra manera."}
+  - {"video": "video/azotea.mp4", "poster": "video/azotea.jpg", "pie": "Hanói, desde una azotea", "hora": "16:11"}
+  - {"texto": "Y luego está el aire: niebla mezclada con contaminación, a ras de calle. No mola nada. A las tres de la tarde el índice de contaminación estaba en 208, «muy insalubre». Para vivir, no. El centro ya es otra cosa: ambiente, motos y mucha diversión."}
+  - {"fotos": [35]}
+  - {"fotos": [36]}
+  - {"nota": "¿Por qué hay tantos lagos?", "etiqueta": "Geografía", "historia": "La culpa es del río Rojo. Fue cambiando de cauce, y cada vez que se movía dejaba un trozo de agua atrás. El más grande, el **lago del Oeste**, es una curva que el río abandonó.\n\nHace cien años había además cientos de estanques, también en el barrio antiguo. Muchos se rellenaron para construir encima. Los que quedan se tragan la lluvia, que aquí no es poca. En 2025 la ciudad protegió 339 más."}
+  - {"texto": "En la azotea hay un gimnasio. Hugo e Irene subieron a entrenar. O a posar."}
+  - {"fotos": [37]}
+  - {"fotos": [38, 39]}
+  - {"texto": "Para la última cena del año, más japonés: **Mei Sushi & Rolls**."}
+  - {"fotos": [40, 41, 42]}
+  - {"fotos": [43, 44]}
+  - {"fotos": [45, 46]}
+  - {"texto": "Y de postre, profiteroles rellenos de crema en **Beard Papa's**, que también es japonés. En el cartel dicen que son los mejores de Japón. Pleno: comida, cena y postre."}
+  - {"fotos": [47]}
+  - {"texto": "Y después, al centro, que era Nochevieja. A las nueve estábamos al lado de la **catedral**, y de ahí, al lago Hoàn Kiếm. En la plaza del este había concierto y a las doce tiraban los fuegos."}
+  - {"texto": "Pero antes hay que llegar. En la calzada están las motos que andan. Y en la acera, las que no."}
+  - {"fotos": [48]}
+  - {"texto": "Y donde no había motos, había gente."}
+  - {"video": "video/motos.mp4", "poster": "video/motos.jpg", "pie": "Intentando avanzar", "hora": "22:31"}
+  - {"texto": "**No aguantamos tanto agobio.** A las once y media cogimos un coche de vuelta. Llegamos con doce minutos de margen, y a la azotea."}
+  - {"texto": "Y desde allí arriba, sin un solo codazo, vimos llegar 2027."}
+  - {"video": "video/fuegos.mp4", "poster": "video/fuegos.jpg", "pie": "Los fuegos, desde la azotea", "hora": "00:02", "sonido": true}
+  - {"texto": "**Balance del día:** dos miradores, un dragón sin domar, cero tortugas y varios jardines. ¡Feliz año!"}

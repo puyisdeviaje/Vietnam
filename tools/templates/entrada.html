@@ -63,6 +63,11 @@
     <h3 class="nota__titulo">{{ b.nota }}</h3>
     {{ b.historia | md }}
   </aside>
+  {% elif b.video %}
+  <figure class="foto foto--video">
+    <video src="{{ b.video }}" poster="{{ b.poster }}" controls playsinline{% if not b.sonido %} muted{% endif %} preload="none" aria-label="{{ b.pie | default('Vídeo') }}"></video>
+    <figcaption><span class="foto__n">▶</span>{% if b.hora %}<span class="foto__hora">{{ b.hora }}</span>{% endif %}<span>{{ b.pie | default('') }}</span></figcaption>
+  </figure>
   {% elif b.asalto %}
   <h2 class="asalto"><span class="asalto__n">Asalto {{ b.asalto }}</span>{{ b.titulo }}</h2>
   {% elif b.cartel %}
