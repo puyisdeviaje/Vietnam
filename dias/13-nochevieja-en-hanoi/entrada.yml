@@ -8,7 +8,7 @@ extracto: "Un dragón que hizo dar media vuelta a dos valientes, un paso de cebr
 tarjeta: fotos/portada.jpg
 mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
 estadisticas:
-  pasos: 0
+  pasos: 17902
   km: {pie: 8.5, bici: 0, coche: 108.8, bus: 0, barco: 0, tren: 0, avion: 0}
   contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 2, centros_comerciales: 0, cafes: 4, matchas: 0, tortugas: 0}
 
