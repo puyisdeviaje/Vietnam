@@ -2,7 +2,7 @@
 dia: 1
 fecha: 2026-12-18
 fecha_texto: "Viernes 18 y sábado 19 de diciembre"
-lugar: Zaragoza → Abu Dabi → Hanói
+lugar: Barcelona → Abu Dabi → Hanói
 publicado: true
 extracto: "Coche hasta Barcelona, dos vuelos con barra libre, escala en Abu Dabi y llegada de noche a Hanói: millonarios, Grab en modo GTA y primera cena vietnamita."
 # tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
@@ -12,26 +12,26 @@ restaurante: {nombre: "Hong Hoai's Restaurant", mapa: "https://maps.app.goo.gl/j
 estadisticas:
   pasos: 16940   # viernes 18: 4.100 · sábado 19: 12.840
   # avión: Barcelona–Abu Dabi 5.168 km (ortodrómica) + Abu Dabi–Hanói 5.398 km (pantalla del avión)
-  # coche: Zaragoza–aeropuerto de Barcelona 300 km + Grab Nội Bài–hotel 27,4 km (recibo de Grab)
+  # coche: de casa al aeropuerto de Barcelona 300 km + Grab Nội Bài–hotel 27,4 km (recibo de Grab)
   km: {pie: 0, bici: 0, coche: 327, bus: 0, barco: 0, tren: 0, avion: 10566}
   contadores: {pho: 2, banh_mi: 0, seven_eleven: 1, alojamientos: 1, grab: 1, centros_comerciales: 0, cafes: 6}
 
 # Horas: en España hasta la foto 5, en Abu Dabi de la 6 a la 12 y en Hanói desde la 13.
 # Pines del mapa agrupados en tres zonas: Barcelona, Abu Dabi y Hanói.
 fotos:
-  - {n: 1, archivo: fotos/01.jpg, hora: "19:43", vertical: true, pie: "Irene y Brownie, el oso gigante del aeropuerto del Prat", x: 19.5, y: 30.5, pin: "1–5", lat: 41.2971, lon: 2.0785}
+  - {n: 1, archivo: fotos/01.jpg, hora: "19:43", vertical: true, pie: "Irene y Brownie, el oso gigante del aeropuerto del Prat", x: 18.4, y: 30.2, pin: "1–5", lat: 41.2971, lon: 2.0785}
   - {n: 2, archivo: fotos/02.jpg, hora: "19:56", vertical: true, pie: "Hugo, con su outfit de aeropuerto. Obviamente."}
   - {n: 3, archivo: fotos/03.jpg, hora: "21:32", vertical: true, pie: "Estela ya instalada en el primer avión"}
   - {n: 4, archivo: fotos/04.jpg, hora: "23:08", vertical: true, pie: "El carrito de Etihad: barra libre"}
   - {n: 5, archivo: fotos/05.jpg, hora: "23:14", vertical: true, pie: "Una Heineken a 10.000 metros"}
-  - {n: 6, archivo: fotos/06.jpg, hora: "06:33", vertical: true, pie: "Modo dormir: capucha y antifaz", x: 51.6, y: 52, pin: "6–12", lat: 24.4330, lon: 54.6511}
+  - {n: 6, archivo: fotos/06.jpg, hora: "06:33", vertical: true, pie: "Modo dormir: capucha y antifaz", x: 50.5, y: 51.7, pin: "6–12", lat: 24.4330, lon: 54.6511}
   - {n: 7, archivo: fotos/07.jpg, hora: "06:53", pie: "Llegando a Abu Dabi"}
   - {n: 8, archivo: fotos/08.jpg, hora: "07:21", vertical: true, pie: "El panel de salidas: EY430 a Hanói, puerta C34"}
   - {n: 9, archivo: fotos/09.jpg, hora: "07:26", vertical: true, pie: "Hugo cruzando la terminal de Abu Dabi"}
   - {n: 10, archivo: fotos/10.jpg, hora: "07:39", vertical: true, pie: "Puerta C34, embarque abierto"}
   - {n: 11, archivo: fotos/11.jpg, hora: "07:53", vertical: true, pie: "«People of Determination Male Washroom»"}
   - {n: 12, archivo: fotos/12.jpg, hora: "08:15", vertical: true, pie: "Estela, Irene y Hugo embarcando hacia Hanói"}
-  - {n: 13, archivo: fotos/13.jpg, hora: "13:27", pie: "Estela y el carrito de bebidas, segunda ronda", x: 85, y: 55, pin: "13–25", lat: 21.2212, lon: 105.8072}
+  - {n: 13, archivo: fotos/13.jpg, hora: "13:27", pie: "Estela y el carrito de bebidas, segunda ronda", x: 84, y: 54.7, pin: "13–25", lat: 21.2212, lon: 105.8072}
   - {n: 14, archivo: fotos/14.jpg, hora: "16:40", pie: "5.398 km y 5 h 28 min desde Abu Dabi. Ya casi estamos"}
   - {n: 15, archivo: fotos/15.jpg, hora: "19:19", pie: "Irene y Hugo, ya en suelo vietnamita"}
   - {n: 16, archivo: fotos/16.jpg, hora: "19:19", vertical: true, pie: "Saliendo del aeropuerto de Nội Bài"}
@@ -53,7 +53,7 @@ fotos:
 
 cuerpo:
   - texto: |
-      Ya estamos de viaje. El viernes 18 salimos de Zaragoza a las 15:30 y a las 18:30 estábamos en el aeropuerto de Barcelona: tres horitas justas, parando solo para coger un café. Allí tuvimos que esperar cinco minutillos a que llegara el señor que nos recogía el coche para el parking. Esta vez, por lo menos, no parecía un mafioso reggaetonero.
+      Ya estamos de viaje. El viernes 18 salimos de casa a las 15:30 y a las 18:30 estábamos en el aeropuerto de Barcelona: tres horitas justas, parando solo para coger un café. Allí tuvimos que esperar cinco minutillos a que llegara el señor que nos recogía el coche para el parking. Esta vez, por lo menos, no parecía un mafioso reggaetonero.
 
       Por cierto, en el selfie que nos hicimos los cuatro en el coche, como el móvil espeja la foto, la familia política se pensó que conducía Estela en lugar de yo… y por eso no la llamaron. Es un truco que tenemos que volver a repetir.
 

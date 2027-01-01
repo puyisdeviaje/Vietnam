@@ -80,7 +80,7 @@ def main(carpeta, codigos, titulo, antes=None, despues=None, invertir=False, km_
     etiquetas = list(zip([AEROPUERTOS[c][0] for c in codigos], pos))
     for cual, r, coords in extra:
         ext = coords[0] if cual == 'antes' else coords[-1]
-        etiquetas.append(('Zaragoza', ext))
+        etiquetas.append(('Casa', ext))
     pines = {}
     for t, (lo, la) in etiquetas:
         x, y = px(lo, la, z)
@@ -89,7 +89,7 @@ def main(carpeta, codigos, titulo, antes=None, despues=None, invertir=False, km_
         d.ellipse((x - 12, y - 12, x + 12, y + 12), fill='white')
         d.ellipse((x - 7, y - 7, x + 7, y + 7), fill='#F2B33D')
         tw = d.textlength(t, font=f)
-        if t == 'Zaragoza':   # encima y a la izquierda, para no pisar Barcelona
+        if t == 'Casa':   # encima y a la izquierda, para no pisar Barcelona
             tx, ty = x - tw - 24, y - 64
         else:
             tx, ty = min(max(x - tw / 2, 10), W - tw - 10), y + 20
@@ -100,8 +100,8 @@ def main(carpeta, codigos, titulo, antes=None, despues=None, invertir=False, km_
         ins = render([(coords, '#5DB8F5')], 'sat', W=560, H=360, pad=50)
         d2 = ImageDraw.Draw(ins)
         fi = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 22)
-        d2.rounded_rectangle((12, 12, 24 + d2.textlength('Zaragoza – aeropuerto de Barcelona', font=fi), 48), 6, fill=(15, 20, 18))
-        d2.text((18, 16), 'Zaragoza – aeropuerto de Barcelona', font=fi, fill='white')
+        d2.rounded_rectangle((12, 12, 24 + d2.textlength('De casa al aeropuerto', font=fi), 48), 6, fill=(15, 20, 18))
+        d2.text((18, 16), 'De casa al aeropuerto', font=fi, fill='white')
         bx, by = 40, H - 360 - 60
         d.rectangle((bx - 4, by - 4, bx + 564, by + 364), fill='white')
         img.paste(ins, (bx, by))

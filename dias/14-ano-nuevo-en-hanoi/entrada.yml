@@ -2,13 +2,183 @@
 dia: 14
 fecha: 2027-01-01
 lugar: Hanói
-publicado: false
-extracto: ""
-# tarjeta: fotos/xx.jpg            # foto propia para la portada (opcional)
-# mapa: {imagen: mapa.jpg, ruta: ruta.geojson, km_pie: 0, km_vehiculo: 0, vehiculo: En bus}
+titulo: "Unos en el sillín y otros en el tubo de escape"
+publicado: true
+extracto: "El primer día del año, entero por Hanói: un mapa de 1490, una chaqueta muy buscada, nueve bánh mì y un cartel que conviene leer antes de tocar nada."
+tarjeta: fotos/portada.jpg
+mapa: {imagen: mapa.jpg, ruta: ruta.geojson}
 estadisticas:
-  pasos: 0
-  km: {pie: 0, bici: 0, coche: 0, bus: 0, barco: 0, tren: 0, avion: 0}
-  contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 0}
-fotos: []
-cuerpo: []
+  pasos: 23300
+  km: {pie: 11.8, bici: 0, coche: 11.6, bus: 0, barco: 0, tren: 0, avion: 0}
+  contadores: {pho: 0, banh_mi: 9, seven_eleven: 1, alojamientos: 0, grab: 2, centros_comerciales: 0, cafes: 3, matchas: 2, tortugas: 0}
+
+fotos:
+  - {"n": 1, "archivo": "fotos/01.jpg", "hora": "09:31", "vertical": true, "pie": "1 de enero, nueve y media de la mañana"}
+  - {"n": 2, "archivo": "fotos/02.jpg", "hora": "09:36", "vertical": true, "pie": "Hugo, debajo de las banderas"}
+  - {"n": 3, "archivo": "fotos/03.jpg", "hora": "09:37", "vertical": true, "pie": "La plaza, con gimnasio incluido"}
+  - {"n": 4, "archivo": "fotos/04.jpg", "hora": "10:52", "vertical": true, "pie": "El khánh, una campana plana de bronce", "x": 18.3, "y": 31.8, "pin": "4–11", "lat": 21.043068, "lon": 105.836507}
+  - {"n": 5, "archivo": "fotos/05.jpg", "hora": "10:55", "vertical": true, "pie": "El guardián del norte"}
+  - {"n": 6, "archivo": "fotos/06.jpg", "hora": "10:57", "pie": "El horno donde se queman las ofrendas de papel"}
+  - {"n": 7, "archivo": "fotos/07.jpg", "hora": "10:59", "vertical": true, "pie": "Hanói en 1490. El norte, arriba"}
+  - {"n": 8, "archivo": "fotos/08.jpg", "hora": "10:59", "pie": "El patio"}
+  - {"n": 9, "archivo": "fotos/09.jpg", "hora": "11:03", "vertical": true, "pie": "Hugo e Irene, en el templo"}
+  - {"n": 10, "archivo": "fotos/10.jpg", "hora": "11:03", "pie": "Estela, con el incienso"}
+  - {"n": 11, "archivo": "fotos/11.jpg", "hora": "11:07", "pie": "En la bandera pone «guardar el norte»"}
+  - {"n": 12, "archivo": "fotos/12.jpg", "hora": "11:11", "pie": "El lago del Oeste", "x": 18.4, "y": 24.1, "pin": "12–15", "lat": 21.045985, "lon": 105.836545}
+  - {"n": 13, "archivo": "fotos/13.jpg", "hora": "11:14", "pie": "Hugo e Irene"}
+  - {"n": 14, "archivo": "fotos/14.jpg", "hora": "11:17", "pie": "«Orgullosos de ser vietnamitas. La primavera de la nueva era»"}
+  - {"n": 15, "archivo": "fotos/15.jpg", "hora": "11:22", "pie": "La puerta de Trấn Quốc"}
+  - {"n": 16, "archivo": "fotos/16.jpg", "hora": "12:00", "vertical": true, "pie": "Cửa Bắc, por dentro", "x": 28.4, "y": 39.0, "pin": "16", "lat": 21.041563, "lon": 105.840414}
+  - {"n": 17, "archivo": "fotos/17.jpg", "hora": "12:12", "vertical": true, "pie": "Estela, Hugo e Irene. Otra vez aquí", "x": 37.6, "y": 36.2, "pin": "17–21", "lat": 21.040167, "lon": 105.844938}
+  - {"n": 18, "archivo": "fotos/18.jpg", "hora": "12:15", "vertical": true, "pie": "Estela, con el suyo"}
+  - {"n": 19, "archivo": "fotos/19.jpg", "hora": "12:16", "vertical": true, "pie": "Por dentro"}
+  - {"n": 20, "archivo": "fotos/20.jpg", "hora": "12:18", "vertical": true, "pie": "Irene no lo ve claro"}
+  - {"n": 21, "archivo": "fotos/21.jpg", "hora": "12:21", "pie": "Hugo, Estela e Irene. Encuentra a Irene"}
+  - {"n": 22, "archivo": "fotos/22.jpg", "hora": "12:23", "vertical": true, "pie": "El monumento, por delante", "x": 43.8, "y": 42.6, "pin": "22–24", "lat": 21.040175, "lon": 105.846369}
+  - {"n": 23, "archivo": "fotos/23.jpg", "hora": "12:25", "vertical": true, "pie": "Y por detrás"}
+  - {"n": 24, "archivo": "fotos/24.jpg", "hora": "12:26", "vertical": true, "pie": "La comida, en corro y en taburete"}
+  - {"n": 25, "archivo": "fotos/25.jpg", "hora": "12:28", "vertical": true, "pie": "Calle Hàng Than. La casa más flaca del barrio", "x": 50.2, "y": 36.4, "pin": "25", "lat": 21.040317, "lon": 105.847479}
+  - {"n": 26, "archivo": "fotos/26.jpg", "hora": "13:08", "vertical": true, "pie": "El mercado de Đồng Xuân, de rojo hasta el techo", "x": 45.1, "y": 45.5, "pin": "26–30", "lat": 21.037843, "lon": 105.849172}
+  - {"n": 27, "archivo": "fotos/27.jpg", "hora": "13:14", "vertical": true, "pie": "Irene prueba, Hugo y Estela opinan"}
+  - {"n": 28, "archivo": "fotos/28.jpg", "hora": "13:16", "vertical": true, "pie": "Estela. Estas se quedaron en la tienda"}
+  - {"n": 29, "archivo": "fotos/29.jpg", "hora": "13:22", "vertical": true, "pie": "Irene y Estela. Estas no"}
+  - {"n": 30, "archivo": "fotos/30.jpg", "hora": "13:37", "pie": "El mercado, por fuera"}
+  - {"n": 31, "archivo": "fotos/31.jpg", "hora": "13:38", "vertical": true, "pie": "De todo un poco", "x": 60.2, "y": 42.4, "pin": "31–41", "lat": 21.038454, "lon": 105.849978}
+  - {"n": 32, "archivo": "fotos/32.jpg", "hora": "13:42", "vertical": true, "pie": "Estela, estrenando"}
+  - {"n": 33, "archivo": "fotos/33.jpg", "hora": "13:48", "vertical": true, "pie": "Creo que son atemoyas, primas de la chirimoya"}
+  - {"n": 34, "archivo": "fotos/34.jpg", "hora": "13:49", "vertical": true, "pie": "Cangrejos, en plena acera"}
+  - {"n": 35, "archivo": "fotos/35.jpg", "hora": "13:50", "vertical": true, "pie": "Colirrábanos, brócoli y coliflor"}
+  - {"n": 36, "archivo": "fotos/36.jpg", "hora": "13:56", "pie": "Parece que se vaya a meter en el cuadro"}
+  - {"n": 37, "archivo": "fotos/37.jpg", "hora": "13:56", "pie": "La calle de las cazuelas"}
+  - {"n": 38, "archivo": "fotos/38.jpg", "hora": "13:57", "pie": "Una pausa"}
+  - {"n": 39, "archivo": "fotos/39.jpg", "hora": "13:57", "pie": "La frutera"}
+  - {"n": 40, "archivo": "fotos/40.jpg", "hora": "13:58", "pie": "El comedor"}
+  - {"n": 41, "archivo": "fotos/41.jpg", "hora": "13:58", "pie": "Un descanso"}
+  - {"n": 42, "archivo": "fotos/42.jpg", "hora": "14:00", "vertical": true, "pie": "Hugo, con el gorro nuevo", "x": 50.7, "y": 37.6, "pin": "42–45", "lat": 21.039331, "lon": 105.84903}
+  - {"n": 43, "archivo": "fotos/43.jpg", "hora": "14:03", "vertical": true, "pie": "Irene, con las compras"}
+  - {"n": 44, "archivo": "fotos/44.jpg", "hora": "14:12", "vertical": true, "pie": "Abajo, la parrilla. Arriba, el tren"}
+  - {"n": 45, "archivo": "fotos/45.jpg", "hora": "14:13", "pie": "La parrilla, con ventilador"}
+  - {"n": 46, "archivo": "fotos/46.jpg", "pie": "Todo por 1,3 millones. Lo de en medio venía así de fábrica"}
+  - {"n": 47, "archivo": "fotos/47.jpg", "hora": "14:55", "pie": "Uno de los cuatro, a modo de ejemplo", "x": 48.0, "y": 50.1, "pin": "47", "lat": 21.037007, "lon": 105.84973}
+  - {"n": 48, "archivo": "fotos/48.jpg", "hora": "15:36", "vertical": true, "pie": "Phúc Tân", "x": 71.5, "y": 53.4, "pin": "48", "lat": 21.034867, "lon": 105.855886}
+  - {"n": 49, "archivo": "fotos/49.jpg", "hora": "15:59", "vertical": true, "pie": "Más trabajo para Kirchhoff", "x": 84.3, "y": 70.5, "pin": "49–53", "lat": 21.028339, "lon": 105.860835}
+  - {"n": 50, "archivo": "fotos/50.jpg", "hora": "16:01", "vertical": true, "pie": "Irene y Hugo, en mitad de la calle"}
+  - {"n": 51, "archivo": "fotos/51.jpg", "hora": "16:02", "pie": "Irene y Hugo"}
+  - {"n": 52, "archivo": "fotos/52.jpg", "hora": "16:05", "pie": "Tres en una moto"}
+  - {"n": 53, "archivo": "fotos/53.jpg", "hora": "16:05", "pie": "Otra frutería, con ruedas"}
+  - {"n": 54, "archivo": "fotos/54.jpg", "hora": "16:20", "pie": "Cangrejo real. A 2.650.000 dongs el kilo, unos 88 euros", "x": 85.5, "y": 82.8, "pin": "54–57", "lat": 21.02425, "lon": 105.860934}
+  - {"n": 55, "archivo": "fotos/55.jpg", "vertical": true, "pie": "Langostas"}
+  - {"n": 56, "archivo": "fotos/56.jpg", "vertical": true, "pie": "El cartel"}
+  - {"n": 57, "archivo": "fotos/57.jpg", "vertical": true, "pie": "Y las interesadas"}
+  - {"n": 58, "archivo": "fotos/58.jpg", "hora": "16:54", "pie": "Un té de loto, mi matcha y el chocolate. Y el segundo cruasán del día", "x": 77.0, "y": 76.8, "pin": "58", "lat": 21.024644, "lon": 105.859181}
+  - {"n": 59, "archivo": "fotos/59.jpg", "pie": "La Ópera", "x": 71.6, "y": 83.6, "pin": "59–62", "lat": 21.024501, "lon": 105.857663}
+  - {"n": 60, "archivo": "fotos/60.jpg", "hora": "17:33", "vertical": true, "pie": "Irene. El del ciclo saluda"}
+  - {"n": 61, "archivo": "fotos/61.jpg", "hora": "17:35", "pie": "A ver si así se ve mejor"}
+  - {"n": 62, "archivo": "fotos/62.jpg", "hora": "17:35", "pie": "Mucho mejor"}
+  - {"n": 63, "archivo": "fotos/63.jpg", "hora": "17:45", "pie": "Hugo y el bicho del gorro", "x": 66.1, "y": 75.7, "pin": "63–68", "lat": 21.026377, "lon": 105.856119}
+  - {"n": 64, "archivo": "fotos/64.jpg", "hora": "17:47", "vertical": true, "pie": "Hugo, con los dragones"}
+  - {"n": 65, "archivo": "fotos/65.jpg", "hora": "17:48", "vertical": true, "pie": "Hugo, muy formal"}
+  - {"n": 66, "archivo": "fotos/66.jpg", "hora": "17:49", "vertical": true, "pie": "Estela, encantada con la chaqueta. Hugo opina"}
+  - {"n": 67, "archivo": "fotos/67.jpg", "hora": "17:50", "pie": "Estela y Hugo"}
+  - {"n": 68, "archivo": "fotos/68.jpg", "hora": "17:52", "pie": "Irene, ya sin gafas"}
+  - {"n": 69, "archivo": "fotos/69.jpg", "pie": "El botín de Hugo e Irene"}
+  - {"n": 70, "archivo": "fotos/70.jpg", "hora": "16:03", "pie": "Cuatro en una moto"}
+
+cuerpo:
+  - {"texto": "Primer día del año y día entero en Hanói, sin maletas. Salimos a las nueve y media, y estaba todo lleno de banderas."}
+  - {"fotos": [1, 2]}
+  - {"fotos": [3]}
+  - {"nota": "¿Por qué tantas banderas?", "etiqueta": "Nota histórica", "historia": "El Ayuntamiento ha pedido colgarlas del 31 de diciembre al 7 de enero. Por el Año Nuevo y porque el día 6 hace 81 años de las primeras elecciones generales. La de la estrella es la del país. La de la hoz y el martillo, la del Partido.\n\nLa pancarta grande no felicita a nadie. Dice que hay que prevenir los incendios.\n\nY en la primera foto, arriba a la derecha, hay un altavoz. Parece uno de los **megáfonos del barrio**. En la guerra avisaban de los bombarderos. Ahora, de los cortes de luz y de las vacunas."}
+  - {"texto": "Desayunamos en una cafetería. Estela, un capuchino. Irene y yo, café con crema salada. Y Hugo, un matcha latte. De comer, bizcocho de plátano para todos menos para Estela, que se pidió un cruasán. Duro como una piedra."}
+  - {"texto": "Y de ahí, en Grab, hasta **Quán Thánh**, un templo que está junto al lago del Oeste."}
+  - {"fotos": [4, 5, 6]}
+  - {"nota": "El guardián del norte", "etiqueta": "Nota histórica", "historia": "La ciudad antigua tenía cuatro templos para protegerla, uno por cada punto cardinal. Este es el del **norte**.\n\nDentro está el dios que lo vigila: bronce negro, casi cuatro metros y unas cuatro toneladas, fundido en 1677. Va descalzo y apoya la espada encima de una tortuga. Esa no la tocó nadie."}
+  - {"fotos": [7]}
+  - {"nota": "Una ciudad dibujada con agua", "etiqueta": "Geografía", "historia": "Este mapa está colgado en el templo. Todo lo rayado es agua.\n\nLa franja de la derecha es el **río Rojo**. De ahí sale el **Tô Lịch**, que rodea la muralla por el norte y por el oeste, y hacía de foso. El lago de arriba es el del Oeste, y el templo está ahí mismo, pegado a la orilla. Abajo a la derecha hay uno alargado: es el **Hoàn Kiếm**, el del centro, que entonces estaba unido al río.\n\nLa torrecita negra era una pagoda de doce pisos. Se cayó en 1547. En su sitio está hoy la catedral.\n\nLos franceses taparon el trozo de arriba del Tô Lịch a finales del siglo XIX y le pusieron calles encima. Una de ellas es la avenida por la que bajamos después."}
+  - {"fotos": [8, 9]}
+  - {"fotos": [10, 11]}
+  - {"texto": "El templo está pegado al **lago del Oeste**, así que nos asomamos."}
+  - {"fotos": [12, 13, 14]}
+  - {"texto": "Un poco más allá, en un islote, está la pagoda **Trấn Quốc**, que dicen que es la más antigua de Hanói. Estaba cerrada y no abría hasta la una. No esperamos."}
+  - {"fotos": [15]}
+  - {"texto": "Del lago bajamos andando por **Phan Đình Phùng**, una avenida con unos árboles enormes. Y nos chocó una cosa: hay un montón de casas de estilo francés, con un policía a la entrada y su cabina. Y ningún cartel."}
+  - {"nota": "Las casas con policía en la puerta", "etiqueta": "Nota histórica", "historia": "Las hicieron los franceses para sus altos cargos. Cuando se fueron, en 1954, se las quedó el Estado. Hoy hay oficinas, embajadas y residencias oficiales, y por eso la cabina.\n\nLa del número 80 era de **Henri de Monpezat**, un empresario francés que tenía hasta periódico propio. Uno de sus nietos vivió de niño en Hanói y acabó casándose con Margarita de Dinamarca. O sea, que el rey danés de ahora, Federico X, es bisnieto del señor de esa casa."}
+  - {"texto": "En la misma avenida está la iglesia de **Cửa Bắc**, de 1932. La hizo Ernest Hébrard, otro francés. Entramos, y estaba casi vacía."}
+  - {"fotos": [16]}
+  - {"texto": "Y a las doce y diez cayó otro profiterol. Habían pasado dieciséis horas desde los de Nochevieja. Hugo, de té verde tostado con sésamo negro. Estela, de chocolate. E Irene, un palito de almendra."}
+  - {"fotos": [17]}
+  - {"fotos": [18, 19]}
+  - {"fotos": [20]}
+  - {"fotos": [21]}
+  - {"texto": "Al final de la avenida hay un parque con un monumento. Pone «Hà Nội 1946»."}
+  - {"fotos": [22, 23]}
+  - {"nota": "Hanói, invierno de 1946", "etiqueta": "Nota histórica", "historia": "El 19 de diciembre de 1946 empezó aquí la guerra contra los franceses. Fueron sesenta días peleando casa por casa, sobre todo en el barrio antiguo. Una noche de febrero, los últimos se escaparon en silencio por debajo del puente Long Biên.\n\nEl soldado que está de rodillas lleva una mina en la punta de un palo. Se usaba contra los tanques, y el que la usaba no solía volver. La inscripción dice: «Decididos a morir para que la patria viva».\n\nSe acaban de cumplir ochenta años. Había flores frescas."}
+  - {"fotos": [24]}
+  - {"texto": "Seguimos por **Hàng Than**, que es la calle del *bánh cốm*, un pastelito verde de arroz tierno que se regala en las bodas. En los rótulos te lo ofrecen todo junto: pasteles y boda."}
+  - {"fotos": [25]}
+  - {"texto": "Cerca ya del mercado oigo a una parejita de chavales que va discutiendo, y ella le suelta: «**co**». Y yo: ¡estos son de Aragón! Lo eran, de un pueblo de Teruel. Iban con sus padres, una familia de cuatro, con chico y chica, muy parecida a la nuestra. Acababan el viaje en Hanói, y estuvimos **pillando capazo** cerca de una hora, hablando de viajes. Muy majos. Parecía un episodio de «Aragoneses por el mundo»."}
+  - {"nota": "Para los que no son de allí", "etiqueta": "Diccionario", "historia": "**Co:** se usa para llamar a alguien, como «tío» o «chaval». Distingue a un aragonés a cualquier distancia, también a diez mil kilómetros.\n\n**Pillar capazo:** encontrarte con alguien por la calle y quedarte hablando un buen rato. El capazo es una cesta, y a nosotros nos salió llena."}
+  - {"texto": "Y llegamos al mercado de **Đồng Xuân**. Aquí el año nuevo de verdad es el **Tết**, que cae en febrero, y ya están con los adornos."}
+  - {"fotos": [26]}
+  - {"texto": "Había un puesto de gafas de sol. Irene y Estela salieron con unas cada una, a 150.000 dongs."}
+  - {"fotos": [27, 28]}
+  - {"fotos": [29]}
+  - {"fotos": [30]}
+  - {"nota": "Un mercado encima de un río", "etiqueta": "Nota histórica", "historia": "¿Os acordáis del río del mapa? Pasaba por aquí. En 1889 los franceses rellenaron un trozo del Tô Lịch y un lago entero, y encima pusieron el mercado.\n\nSe quemó casi todo en 1994. Lo de dentro es nuevo, pero la fachada conserva la forma de los arcos.\n\n**Đồng Xuân** quiere decir «campo de primavera». En inglés, Springfield."}
+  - {"texto": "En la calle del mercado cayó lo gordo: una chaqueta para Estela y dos gorros, uno para Hugo y otro para Irene. Todo por un millón de dongs. Creemos que bastante bien de precio."}
+  - {"fotos": [31, 32]}
+  - {"nota": "La chaqueta", "etiqueta": "Moda", "historia": "Adidas sacó este modelo en octubre de 2025, solo para China. Se hizo viral, todo el mundo la quería y acabaron vendiéndola fuera. En Estados Unidos costaba 130 dólares.\n\nLos cierres de nudo se llaman *pankou* y vienen de los trajes tradicionales chinos."}
+  - {"texto": "Alrededor del mercado, la calle es otro mercado."}
+  - {"fotos": [33, 34]}
+  - {"fotos": [35]}
+  - {"nota": "Verduras con acento francés", "etiqueta": "Botánica", "historia": "El colirrábano aquí se llama ***su hào***, y la coliflor, ***súp lơ***. Si lo dices en voz alta, es francés: *chou-rave* y *chou-fleur*.\n\nY el brócoli, la coliflor y el colirrábano son la misma planta. De unos nos comemos la flor y del otro, el tallo."}
+  - {"texto": "Nos quedamos un buen rato por esas calles, mirando."}
+  - {"fotos": [36]}
+  - {"fotos": [37, 38, 39]}
+  - {"fotos": [40, 41]}
+  - {"nota": "La pipa de bambú", "etiqueta": "Costumbres", "historia": "Es una **pipa de agua**, y por aquí es de lo más normal. Se llama *điếu cày*, «pipa de labrador». Lo que se fuma es *thuốc lào*, un tabaco que puede llevar hasta nueve veces más nicotina que el de los cigarrillos. Una calada marea.\n\nEn muchos puestos de té de la calle tienen una para los clientes."}
+  - {"texto": "Cerca del mercado está el **viaducto del tren**, con sus arcos de piedra. Para entonces ya íbamos cargados."}
+  - {"fotos": [42, 43]}
+  - {"texto": "Y justo cuando estaban asando la carne, pasó un tren por encima."}
+  - {"fotos": [44, 45]}
+  - {"nota": "Los arcos del tren", "etiqueta": "Nota histórica", "historia": "Aquí el tren pasa por encima de las calles del barrio antiguo. Las vías las hicieron los franceses hacia 1900, para llegar hasta el puente Long Biên, y las sujetan **131 arcos**. Una de las calles de al lado se llama Gầm Cầu, que es «debajo del puente».\n\nCasi todos los arcos están tapiados. La ciudad quiere abrirlos y hacer un paseo."}
+  - {"texto": "Y aquí están todas las compras de la mañana, en una sola foto."}
+  - {"fotos": [46]}
+  - {"texto": "Comimos tarde, a las tres. Cuatro bánh mì."}
+  - {"fotos": [47]}
+  - {"texto": "Por la tarde, Irene quería ver una tienda de artículos de boxeo que está en **Phúc Tân**. La tienda era muy pequeña y no compró nada. Pero para llegar nos metimos en las calles del Hanói profundo, y ahí se ve más pobreza que en el resto."}
+  - {"texto": "**Por hacerle caso a Irene hemos descubierto cosas.**"}
+  - {"fotos": [48]}
+  - {"nota": "Al otro lado del dique", "etiqueta": "Geografía", "historia": "Phúc Tân es la franja que queda entre el dique y el **río Rojo**. O sea, por la parte de fuera. Cuando el río viene crecido va varios metros por encima de la ciudad, y lo que lo sujeta es el dique.\n\nDurante años fue de los barrios más pobres de Hanói. Medio kilómetro de orilla era un vertedero, y desde 2020 es una calle de arte hecho con botellas, bidones y ruedas viejas."}
+  - {"fotos": [49, 50, 51]}
+  - {"fotos": [52, 53]}
+  - {"texto": "Por ejemplo, un restaurante donde eliges el pescado que te quieres comer. Había cangrejo real, enorme, langostas, lenguados, hasta esturiones."}
+  - {"fotos": [54, 55]}
+  - {"video": "video/marisqueria.mp4", "poster": "video/marisqueria.jpg", "pie": "Aquí eliges lo que te quieres comer", "hora": "16:21"}
+  - {"texto": "Y tortugas de caparazón blando, con un cartel encima."}
+  - {"fotos": [56, 57]}
+  - {"nota": "El cartel", "etiqueta": "Traducción", "historia": "«Prohibido tocar las tortugas. Si las tocas adrede, **te arrancan el dedo de un mordisco**. La tienda no se hace responsable».\n\nLlevamos 78 tortugas tocadas y nos faltan 22 para las cien. Estas no cuentan."}
+  - {"texto": "De ahí a un Highlands Coffee, muy pijo todo él. Me tomé un matcha con nube de coco. Las chicas, un chocolate y un cruasán, también de chocolate."}
+  - {"fotos": [58]}
+  - {"texto": "Y ya de paso, a ver qué pinta tenía el barrio de la **Ópera**. Si esto fuera una moto, serían los faros. Los pillamos apagados."}
+  - {"fotos": [59]}
+  - {"nota": "Una ópera encima de una ciénaga", "etiqueta": "Nota histórica", "historia": "Los franceses la copiaron de la de París y tardaron diez años, de 1901 a 1911. El problema era el suelo: esto era una ciénaga. Hubo que rellenarla, clavar **35.000 postes de bambú** y echar encima casi un metro de hormigón.\n\nAsí que hoy hemos visto una avenida encima de un río, un mercado encima de un lago y una ópera encima de un pantano. Hanói es agua con cosas encima."}
+  - {"texto": "Se hizo de noche. Irene, con las gafas de sol puestas."}
+  - {"fotos": [60, 61, 62]}
+  - {"texto": "Y en la **fuente de los sapos**, que está al lado, sesión de fotos."}
+  - {"fotos": [63]}
+  - {"nota": "El bicho del gorro", "etiqueta": "Paleontología", "historia": "El esqueleto de los gorros es un **arqueópterix**, medio dinosaurio y medio pájaro: tenía plumas y alas, pero también dientes y una cola larga con huesos. Vivió hace unos 150 millones de años.\n\nEl dibujo sale de un fósil de verdad, que está en un museo de Berlín."}
+  - {"fotos": [64]}
+  - {"nota": "La fuente de los sapos", "etiqueta": "Nota histórica", "historia": "Es de 1901, la más antigua de Hanói. Los franceses la dedicaron a un gobernante suyo y guardaron sus restos ahí arriba. O sea, que también era una tumba.\n\nEl parque ya no lleva su nombre. La gente lo llama el jardín **del sapo**, por los cuatro de bronce que echan agua. Los dragones son ocho."}
+  - {"fotos": [65, 66]}
+  - {"fotos": [67, 68]}
+  - {"texto": "Cenamos en el **Bánh Mì Loco**, al lado del mercado nocturno. Otros cuatro. Y como Hugo y yo nos quedamos con hambre, uno más a medias. Mucho mejores que los de mediodía, muy rápidos y muy majos: si dejas una reseña, te regalan un llavero. Con los del mediodía, **nueve bánh mì en un día**."}
+  - {"texto": "Después recorrimos el **mercado nocturno** de arriba abajo, varias veces. Yo buscaba una chaqueta impermeable. Necesito la 3XL, pero la 3XL europea. La 3XL vietnamita me queda pequeña. No compré nada."}
+  - {"texto": "Los demás se apañaron mejor. Hugo, una bufanda y unas gafas. El segundo día del viaje se le escaparon unas en este mismo mercado, así que esa cuenta ya está saldada. Irene, otras gafas, un cinturón y un par de camisetas de deporte."}
+  - {"texto": "Y a las diez menos diez, al lado del lago, había un corro enorme de gente y unos cuantos bailando en medio. Dos de los del medio me sonaban."}
+  - {"video": "video/baile.mp4", "poster": "video/baile.jpg", "pie": "Hugo e Irene, en la pista", "hora": "21:50", "sonido": true}
+  - {"texto": "Última parada, el 7-Eleven, a por el desayuno de mañana. Irene salió con unos calcetines y unos bolígrafos del propio 7-Eleven."}
+  - {"fotos": [69]}
+  - {"texto": "**Balance del día:** 23.300 pasos, récord del viaje por cien pasos. Nueve bánh mì, récord también. Cero tortugas. Y los diez dedos en su sitio."}
+  - {"texto": "Hanói es una moto donde vive gente. **Unos en el sillín y otros en el tubo de escape.**"}
+  - {"fotos": [70]}
