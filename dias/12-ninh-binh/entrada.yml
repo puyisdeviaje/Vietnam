@@ -12,6 +12,7 @@ estadisticas:
   pasos: 20221
   km: {pie: 9.4, bici: 0, coche: 33.5, bus: 15.0, barco: 0, tren: 0, avion: 0}
   contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 0, grab: 2, centros_comerciales: 0, cafes: 6, matchas: 0, tortugas: 72}
+  grab: {recibos: 2, km: 33.48, dongs: 522080}   # importe de los recibos, recargo de tarjeta incluido
 
 fotos:
   - {"n": 1, "archivo": "fotos/01.jpg", "hora": "08:22", "pie": "No veo, no oigo, no hablo. Y el cuarto, a lo suyo", "x": 80, "y": 14, "pin": "1–2", "lat": 20.291207, "lon": 105.878508}

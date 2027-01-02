@@ -11,6 +11,7 @@ estadisticas:
   pasos: 23300
   km: {pie: 11.8, bici: 0, coche: 11.6, bus: 0, barco: 0, tren: 0, avion: 0}
   contadores: {pho: 0, banh_mi: 9, seven_eleven: 1, alojamientos: 0, grab: 2, centros_comerciales: 0, cafes: 3, matchas: 2, tortugas: 0}
+  grab: {recibos: 2, km: 11.6, dongs: 379600}   # importe de los recibos, recargo de tarjeta incluido
 
 fotos:
   - {"n": 1, "archivo": "fotos/01.jpg", "hora": "09:31", "vertical": true, "pie": "1 de enero, nueve y media de la mañana"}

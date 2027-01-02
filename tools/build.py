@@ -80,6 +80,13 @@ def totales(site, entradas):
     for co in site['contadores']:
         t['contadores'][co['clave']] = sum(num(e['estadisticas']['contadores'].get(co['clave'])) for e in entradas)
     t['dias_bici'] = sum(1 for e in entradas if num(e['estadisticas']['km'].get('bici')) > 0)
+    # Grab: solo suman los viajes con recibo (importe y km)
+    g = [e['estadisticas'].get('grab') or {} for e in entradas]
+    gr = {c: sum(num(x.get(c)) for x in g) for c in ('recibos', 'km', 'dongs')}
+    gr['euros'] = gr['dongs'] / site.get('dongs_por_euro', 30000)
+    gr['por_km'] = gr['euros'] / gr['km'] if gr['km'] else 0
+    gr['sin_recibo'] = t['contadores'].get('grab', 0) - gr['recibos']
+    t['grab'] = gr
     t['usados'] = [tr for tr in site['transportes'] if t['km'][tr['clave']] > 0]
     for e in entradas:
         t['dias'].append({'e': e, 'km': sum(num(v) for v in e['estadisticas']['km'].values()),
@@ -96,6 +103,7 @@ def entorno():
             return f"{round(v):,} km".replace(',', '.')
         return f"{v:.1f} km".replace('.', ',')   # 2,4 km
     env.filters['km'] = km
+    env.filters['euros'] = lambda v, d=0: f'{v:.{d}f} €'.replace('.', ',')
     env.filters['entero'] = lambda v: f"{round(float(v or 0)):,}".replace(',', '.')
     env.filters['km_entero'] = env.filters['entero']
     env.filters['foto_por_n'] = lambda n, fotos: next(f for f in fotos if f['n'] == n)

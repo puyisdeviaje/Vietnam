@@ -13,6 +13,7 @@ estadisticas:
   # coche: 2 Grab de 2,76 km (recibos) + 362.2 km del GPX hasta Phong Nha
   km: {pie: 3.5, bici: 0, coche: 367.7, bus: 0, barco: 0, tren: 0, avion: 0}
   contadores: {pho: 0, banh_mi: 1, seven_eleven: 0, alojamientos: 1, grab: 2, centros_comerciales: 0, cafes: 3, matchas: 1}
+  grab: {recibos: 2, km: 5.52, dongs: 89440}   # importe de los recibos, recargo de tarjeta incluido
 
 fotos:
   - {"n": 1, "archivo": "fotos/01.jpg", "hora": "07:36", "vertical": true, "pie": "White coffee. Hoy cayeron tres", "x": 73.2, "y": 82.6, "pin": "1–29", "lat": 15.890385, "lon": 108.352514}

@@ -57,6 +57,25 @@
     {% endfor %}
   </div>
 
+  {% if totales.grab.km %}
+  <h2 class="estad__titulo">Las cuentas del Grab</h2>
+  <div class="estad__contadores">
+    <div class="cifra">
+      <span class="cifra__num">{{ totales.grab.euros | euros }}</span>
+      <span class="cifra__txt">gastados · {{ totales.grab.dongs | entero }} dongs</span>
+    </div>
+    <div class="cifra">
+      <span class="cifra__num">{{ totales.grab.km | km }}</span>
+      <span class="cifra__txt">recorridos</span>
+    </div>
+    <div class="cifra cifra--acento">
+      <span class="cifra__num">{{ totales.grab.por_km | euros(2) }}</span>
+      <span class="cifra__txt">por kilómetro, los cuatro</span>
+    </div>
+  </div>
+  <p class="estad__usados">Sale de {{ totales.grab.recibos | entero }} recibos, con el recargo por pagar con tarjeta extranjera incluido, a {{ site.dongs_por_euro | entero }} dongs el euro.{% if totales.grab.sin_recibo == 1 %} Falta un viaje.{% elif totales.grab.sin_recibo > 1 %} Faltan {{ totales.grab.sin_recibo | entero }} viajes.{% endif %}</p>
+  {% endif %}
+
   {% if totales.dias %}
   <h2 class="estad__titulo">Día a día</h2>
   <div class="tabla-envoltura">

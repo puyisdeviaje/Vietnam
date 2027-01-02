@@ -13,6 +13,7 @@ estadisticas:
   # pie: GPX de OsmAnd · coche: 4 Grab (recibos: 2,58 + 2,49 + 27,34 + 28,36 km) · avión: Hanói–Da Nang en línea recta
   km: {pie: 16.0, bici: 0, coche: 60.8, bus: 0, barco: 0, tren: 0, avion: 628}
   contadores: {pho: 0, banh_mi: 5, seven_eleven: 0, alojamientos: 1, grab: 4, centros_comerciales: 0, cafes: 6, matchas: 2}
+  grab: {recibos: 4, km: 60.77, dongs: 824720}   # importe de los recibos, recargo de tarjeta incluido
 
 fotos:
   - {"n": 1, "archivo": "fotos/01.jpg", "hora": "07:18", "pie": "Hugo en la calle Hàng Gà, primera foto del día", "x": 56.1, "y": 18.6, "pin": "1–12", "lat": 21.037888, "lon": 105.846129}

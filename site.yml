@@ -20,6 +20,7 @@ transportes:
   - {clave: avion, nombre: En avión}
 
 # Contadores curiosos (por día en cada entrada: estadisticas.contadores.<clave>)
+dongs_por_euro: 30000   # cambio redondo para las cuentas del blog
 contadores:
   - {clave: pho,     nombre: Cuencos de phở}
   - {clave: banh_mi, nombre: Bocadillos (bánh mì)}
