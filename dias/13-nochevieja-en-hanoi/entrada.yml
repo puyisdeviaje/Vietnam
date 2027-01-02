@@ -11,6 +11,7 @@ estadisticas:
   pasos: 17902
   km: {pie: 8.5, bici: 0, coche: 108.8, bus: 0, barco: 0, tren: 0, avion: 0}
   contadores: {pho: 0, banh_mi: 0, seven_eleven: 0, alojamientos: 1, grab: 2, centros_comerciales: 0, cafes: 4, matchas: 0, tortugas: 0}
+  grab: {recibos: 2, km: 9.89, dongs: 296400}   # importe de los recibos, recargo de tarjeta incluido
 
 fotos:
   - {"n": 1, "archivo": "fotos/01.jpg", "hora": "08:51", "vertical": true, "pie": "El estanque, al pie del monte", "x": 56.5, "y": 84.0, "pin": "1", "lat": 20.229425, "lon": 105.935175}
